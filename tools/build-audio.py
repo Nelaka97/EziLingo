@@ -46,7 +46,6 @@ def packs():
     for d in load("dialogues"): p[d["id"]] = [l["lv"] for l in d["lines"]]
     p["numbers"] = [number(n) for n in range(101)]
     p["clock"] = [clock(h, m) for h in range(1, 13) for m in range(0, 60, 5)]
-    p["alphabet"] = "ā č ē ģ ī ķ ļ ņ š ū ž".split()
     return {k: list(dict.fromkeys(v)) for k, v in p.items()}
 
 def make(item):

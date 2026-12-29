@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each learner can read and write only their own progress.
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['data', 'savedAt'])
+        && request.resource.data.data is string && request.resource.data.data.size() < 400000
+        && request.resource.data.savedAt is number;
+    }
+    // The weekly board: signed-in learners see it, and everyone writes only their own row.
+    match /weeks/{week}/players/{uid} {
+      allow read: if request.auth != null;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && week.matches('^20[0-9]{2}-[0-9]{2}-[0-9]{2}$')
+        && request.resource.data.keys().hasOnly(['name', 'xp', 'streak', 'hat', 'neck', 'face'])
+        && request.resource.data.keys().hasAll(['name', 'xp', 'streak', 'hat', 'neck', 'face'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 24
+        && request.resource.data.xp is int && request.resource.data.xp >= 0 && request.resource.data.xp < 100000
+        && request.resource.data.streak is int && request.resource.data.streak >= 0 && request.resource.data.streak < 10000
+        && request.resource.data.hat is string && request.resource.data.hat.size() < 20
+        && request.resource.data.neck is string && request.resource.data.neck.size() < 20
+        && request.resource.data.face is string && request.resource.data.face.size() < 20;
+    }
+  }
+}

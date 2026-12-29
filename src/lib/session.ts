@@ -65,3 +65,4 @@ export function challengeSession(unit: number): Queued[] {
   return shuffle([...builds.map(build), ...rest.map((w, i) => choose(w, asks[i % 3])), ...gaps]).map((step) => ({ step }))
 }
 export const starsFor = (share: number) => (share >= 0.95 ? 3 : share >= 0.8 ? 2 : 1)
+export const sentenceSession = (list: Word[]): Queued[] => sample(list.filter(canBuild), 8).map((w) => ({ step: build(w) }))

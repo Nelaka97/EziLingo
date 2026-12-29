@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs'
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { dialogues, grammar, places, topics, words, wordById } from './data'
 import { advance, dueWords, extendStreak, fresh, liveStreak, merge, nextWords, parseState, remainingToday, stopsOf } from './progress'
@@ -6,6 +6,8 @@ import { build, challengeSession, distractors, learnSession, reviewSession } fro
 import { checkTyping, strip, tokens } from './util'
 import { dayNumber, mondayOf, weekday } from './time'
 import { badges } from './badges'
+import { spoken } from './spoken'
+import { clockWords, numberWords } from './numbers'
 
 const clips = (pack: string): Record<string, [number, number]> => {
   const b = readFileSync(`public/audio/${pack}.bin`)
@@ -40,10 +42,13 @@ describe('course content', () => {
       for (const q of g.questions) expect(c[spoken(q.text, q.answer)], q.text).toBeTruthy()
     }
     for (const d of dialogues) { const c = clips(d.id); for (const l of d.lines) expect(c[l.lv], l.lv).toBeTruthy() }
-    for (const p of ['numbers', 'clock']) expect(existsSync(`public/audio/${p}.bin`)).toBe(true)
+    const n = clips('numbers')
+    for (let i = 0; i <= 100; i++) expect(n[numberWords(i)], String(i)).toBeTruthy()
+    const c = clips('clock')
+    for (let h = 1; h <= 12; h++) for (let m = 0; m < 60; m += 5) expect(c[clockWords(h, m)], `${h}:${m}`).toBeTruthy()
+    expect([clockWords(6, 30), clockWords(12, 30), clockWords(7, 25)]).toEqual(['pusseptiņi', 'pusviens', 'septiņi un divdesmit piecas minūtes'])
   })
 })
-import { spoken } from './spoken'
 
 describe('spaced repetition', () => {
   it('moves a word up when due and back to the start when missed', () => {
