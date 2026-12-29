@@ -1,0 +1,81 @@
+## shopping | Veikalā | In the shop | 🛒
+pirkt | to buy | 🛒 | v | pērku, pērc, pērk | Es pērku maizi un pienu. | I am buying bread and milk.
+pārdot | to sell | 🏷️ | v | pārdodu, pārdod, pārdod | Tirgū pārdod dārzeņus. | They sell vegetables at the market.
+maksāt | to cost, to pay | 💶 | v | maksāju, maksā, maksā | Cik maksā siers? | How much does the cheese cost?
+iepirkties | to go shopping | 🛍️ | v | iepērkos, iepērcies, iepērkas | Mēs iepērkamies tirgū. | We shop at the market.
+nauda | money | 💰 | f | | Man nav naudas. | I have no money.
+cena | price | 🏷️ | f | pl=cenas | Cena ir laba. | The price is good.
+čeks | receipt | 🧾 | m | pl=čeki | Vai jums vajag čeku? | Do you need a receipt?
+karte | card, map | 💳 | f | pl=kartes | Es maksāju ar karti. | I am paying by card.
+skaidra nauda | cash | 💵 | f | | Man ir tikai skaidra nauda. | I only have cash.
+maisiņš | bag (for shopping) | 🛍️ | m | pl=maisiņi | Vai jums vajag maisiņu? | Do you need a bag?
+atlaide | discount | 📉 | f | pl=atlaides | Šodien kurpēm ir atlaide. | There is a discount on shoes today.
+kase | checkout, till | 🧮 | f | pl=kases | Lūdzu, maksājiet kasē! | Please pay at the checkout!
+## fruit | Augļi un ogas | Fruit and berries | 🍓
+auglis | fruit | 🍇 | m | pl=augļi | Augļi ir veselīgi. | Fruit is healthy.
+oga | berry | 🫐 | f | pl=ogas | Ezītis lasa ogas. | The little hedgehog is picking berries.
+ābols | apple | 🍎 | m | pl=āboli | Es ēdu ābolu. | I am eating an apple.
+bumbieris | pear | 🍐 | m | pl=bumbieri | Bumbieris ir salds. | The pear is sweet.
+banāns | banana | 🍌 | m | pl=banāni | Kilograms banānu, lūdzu! | A kilogram of bananas, please!
+apelsīns | orange (fruit) | 🍊 | m | pl=apelsīni | Apelsīni ir no Spānijas. | The oranges are from Spain.
+citrons | lemon | 🍋 | m | pl=citroni | Tēja ar citronu, lūdzu! | Tea with lemon, please!
+plūme | plum | 🟣 | f | pl=plūmes | Šīs plūmes ir saldas. | These plums are sweet.
+ķirsis | cherry | 🍒 | m | pl=ķirši | Man garšo ķirši. | I like cherries.
+zemene | strawberry | 🍓 | f | pl=zemenes | Jūnijā ir zemenes. | There are strawberries in June.
+mellene | bilberry | 🫐 | f | pl=mellenes | Mežā aug mellenes. | Bilberries grow in the forest.
+vīnoga | grape | 🍇 | f | pl=vīnogas | Vīnogas ir zaļas. | The grapes are green.
+arbūzs | watermelon | 🍉 | m | pl=arbūzi | Arbūzs ir liels un smags. | The watermelon is big and heavy.
+## veg | Dārzeņi | Vegetables | 🥕
+dārzenis | vegetable | 🥗 | m | pl=dārzeņi | Es katru dienu ēdu dārzeņus. | I eat vegetables every day.
+kartupelis | potato | 🥔 | m | pl=kartupeļi | Divus kilogramus kartupeļu, lūdzu! | Two kilograms of potatoes, please!
+burkāns | carrot | 🥕 | m | pl=burkāni | Zaķim garšo burkāni. | The hare likes carrots.
+gurķis | cucumber | 🥒 | m | pl=gurķi | Gurķis ir zaļš. | The cucumber is green.
+tomāts | tomato | 🍅 | m | pl=tomāti | Tomāti ir sarkani. | The tomatoes are red.
+sīpols | onion | 🧅 | m | pl=sīpoli | Zupā ir sīpoli. | There are onions in the soup.
+ķiploks | garlic | 🧄 | m | pl=ķiploki | Man negaršo ķiploki. | I don't like garlic.
+kāposts | cabbage | 🥬 | m | pl=kāposti | Kāpostu zupa ir garšīga. | Cabbage soup is tasty.
+biete | beetroot | 🍠 | f | pl=bietes | Aukstajā zupā ir bietes. | There is beetroot in the cold soup.
+ķirbis | pumpkin | 🎃 | m | pl=ķirbji | Ķirbis ir oranžs. | The pumpkin is orange.
+sēne | mushroom | 🍄 | f | pl=sēnes | Rudenī mēs lasām sēnes. | In autumn we pick mushrooms.
+salāti | salad, lettuce | 🥗 | m | | Es gatavoju salātus. | I am making a salad.
+## clothes | Apģērbs | Clothes | 👗
+apģērbs | clothes | 👕 | m | pl=apģērbi | Apģērbs ir otrajā stāvā. | Clothes are on the second floor.
+krekls | shirt | 👔 | m | pl=krekli | Šis krekls man ir par mazu. | This shirt is too small for me.
+kleita | dress | 👗 | f | pl=kleitas | Viņai ir zila kleita. | She has a blue dress.
+bikses | trousers | 👖 | f | | Šīs bikses ir par garām. | These trousers are too long.
+svārki | skirt | 🩰 | m | | Svārki ir sarkani. | The skirt is red.
+džemperis | jumper | 🧶 | m | pl=džemperi | Man ir silts džemperis. | I have a warm jumper.
+jaka | jacket | 🧥 | f | pl=jakas | Kur ir mana jaka? | Where is my jacket?
+mētelis | coat | 🧥 | m | pl=mēteļi | Ziemā man vajag mēteli. | In winter I need a coat.
+cepure | hat, cap | 🧢 | f | pl=cepures | Ārā ir auksts, kur ir tava cepure? | It is cold outside, where is your hat?
+šalle | scarf | 🧣 | f | pl=šalles | Šalle ir mīksta. | The scarf is soft.
+cimds | glove, mitten | 🧤 | m | pl=cimdi | Latviešu cimdi ir skaisti. | Latvian mittens are beautiful.
+zeķe | sock | 🧦 | f | pl=zeķes | Man ir siltas zeķes. | I have warm socks.
+kurpe | shoe | 👞 | f | pl=kurpes | Es gribu pirkt jaunas kurpes. | I want to buy new shoes.
+zābaks | boot | 👢 | m | pl=zābaki | Zābaki ir dārgi. | The boots are expensive.
+## stationery | Skolas soma | In the school bag | 🎒
+papīrs | paper | 📄 | m | pl=papīri | Man vajag baltu papīru. | I need white paper.
+pildspalva | pen | 🖊️ | f | pl=pildspalvas | Vai tev ir pildspalva? | Do you have a pen?
+zīmulis | pencil | ✏️ | m | pl=zīmuļi | Zīmulis ir uz grīdas. | The pencil is on the floor.
+burtnīca | exercise book | 📓 | f | pl=burtnīcas | Es rakstu burtnīcā. | I am writing in my exercise book.
+vārdnīca | dictionary | 📕 | f | pl=vārdnīcas | Šī vārdnīca ir laba. | This dictionary is good.
+šķēres | scissors | ✂️ | f | | Šķēres ir plauktā. | The scissors are on the shelf.
+lineāls | ruler | 📏 | m | pl=lineāli | Lineāls ir garš. | The ruler is long.
+līme | glue | 🧴 | f | pl=līmes | Kur ir līme? | Where is the glue?
+dāvana | gift, present | 🎁 | f | pl=dāvanas | Tā ir dāvana mammai. | It is a present for mum.
+kaste | box | 📦 | f | pl=kastes | Kastē ir grāmatas. | There are books in the box.
+apsveikuma kartīte | greeting card | 💌 | f | pl=apsveikuma kartītes | Es pērku apsveikuma kartīti. | I am buying a greeting card.
+rotaļlieta | toy | 🪀 | f | pl=rotaļlietas | Bērnam ir jauna rotaļlieta. | The child has a new toy.
+## amounts | Cik daudz? | How much? | ⚖️
+kilograms | kilogram | ⚖️ | m | pl=kilogrami | Vienu kilogramu ābolu, lūdzu! | One kilogram of apples, please!
+grams | gram | 🪶 | m | pl=grami | Divsimt gramu siera, lūdzu! | Two hundred grams of cheese, please!
+litrs | litre | 🥛 | m | pl=litri | Man vajag litru piena. | I need a litre of milk.
+pudele | bottle | 🍾 | f | pl=pudeles | Pudele ūdens maksā vienu eiro. | A bottle of water costs one euro.
+paka | packet | 📦 | f | pl=pakas | Vienu paku tējas, lūdzu! | One packet of tea, please!
+gabals | piece | 🧩 | m | pl=gabali | Es ēdu gabalu tortes. | I am eating a piece of cake.
+izmērs | size | 📐 | m | pl=izmēri | Kāds ir jūsu izmērs? | What is your size?
+vajadzēt | to need | 🙏 | v | man vajag, tev vajag, viņam vajag | Man vajag jaunu telefonu. | I need a new phone.
+par dārgu | too expensive | 💸 | phr | | Tas ir par dārgu. | That is too expensive.
+tikai | only | ☝️ | adv | | Tas maksā tikai divus eiro. | It costs only two euros.
+vairāk | more | ➕ | adv | | Man vajag vairāk laika. | I need more time.
+mazāk | less | ➖ | adv | | Lūdzu, mazāk cukura! | Less sugar, please!

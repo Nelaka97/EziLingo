@@ -1,0 +1,78 @@
+## food | Ēdiens | Food | 🍞
+ēdiens | food, dish | 🍲 | m | pl=ēdieni | Latviešu ēdiens ir garšīgs. | Latvian food is tasty.
+maize | bread | 🍞 | f | pl=maizes | Maize ir svaiga. | The bread is fresh.
+rupjmaize | rye bread | 🥖 | f | | Man garšo rupjmaize. | I like rye bread.
+sviests | butter | 🧈 | m | | Es ēdu maizi ar sviestu. | I eat bread with butter.
+siers | cheese | 🧀 | m | pl=sieri | Jāņu siers ir dzeltens. | Midsummer cheese is yellow.
+gaļa | meat | 🥩 | f | | Viņa neēd gaļu. | She doesn't eat meat.
+zivs | fish | 🐟 | f | pl=zivis | Zivs ir ļoti svaiga. | The fish is very fresh.
+desa | sausage | 🌭 | f | pl=desas | Desa ir ledusskapī. | The sausage is in the fridge.
+ola | egg | 🥚 | f | pl=olas | Brokastīs es ēdu divas olas. | I eat two eggs for breakfast.
+rīsi | rice | 🍚 | m | | Vista ar rīsiem, lūdzu! | Chicken with rice, please!
+zupa | soup | 🥣 | f | pl=zupas | Zupa ir karsta. | The soup is hot.
+putra | porridge | 🥣 | f | pl=putras | Bērniem garšo putra. | The children like porridge.
+## sweet | Saldumi un piedevas | Sweets and extras | 🍰
+cukurs | sugar | 🍬 | m | | Es dzeru tēju bez cukura. | I drink tea without sugar.
+sāls | salt | 🧂 | f | | Zupā nav sāls. | There is no salt in the soup.
+medus | honey | 🍯 | m | | Lācim garšo medus. | The bear likes honey.
+ievārījums | jam | 🍓 | m | pl=ievārījumi | Vecmāmiņa vāra ievārījumu. | Grandmother is making jam.
+torte | cake | 🎂 | f | pl=tortes | Dzimšanas dienā ir torte. | There is cake on a birthday.
+cepums | biscuit | 🍪 | m | pl=cepumi | Cepumi ir kastē. | The biscuits are in the box.
+šokolāde | chocolate | 🍫 | f | pl=šokolādes | Es pērku šokolādi. | I am buying chocolate.
+saldējums | ice cream | 🍦 | m | pl=saldējumi | Vasarā mēs ēdam saldējumu. | In summer we eat ice cream.
+pankūka | pancake | 🥞 | f | pl=pankūkas | Pankūkas ar ievārījumu, lūdzu! | Pancakes with jam, please!
+pīrāgs | pie, Latvian bacon bun | 🥟 | m | pl=pīrāgi | Šie pīrāgi ir silti. | These pies are warm.
+krējums | cream, sour cream | 🥛 | m | | Zupa ar krējumu ir garšīga. | Soup with sour cream is tasty.
+biezpiens | cottage cheese, curd | 🍚 | m | | Biezpiens ir balts. | Cottage cheese is white.
+## drinks | Dzērieni | Drinks | 🥤
+dzēriens | drink | 🍹 | m | pl=dzērieni | Kāds ir tavs mīļākais dzēriens? | What is your favourite drink?
+ūdens | water | 💧 | m | | Glāzi ūdens, lūdzu! | A glass of water, please!
+kafija | coffee | ☕ | f | pl=kafijas | Kafija ir melna un karsta. | The coffee is black and hot.
+tēja | tea | 🍵 | f | pl=tējas | Man garšo zaļā tēja. | I like green tea.
+piens | milk | 🥛 | m | | Kaķis dzer pienu. | The cat is drinking milk.
+sula | juice | 🧃 | f | pl=sulas | Bērni dzer ābolu sulu. | The children are drinking apple juice.
+alus | beer | 🍺 | m | | Viņš dzer alu. | He is drinking beer.
+vīns | wine | 🍷 | m | pl=vīni | Mēs pērkam sarkano vīnu. | We are buying red wine.
+kefīrs | kefir | 🥛 | m | | Kefīrs ir veselīgs. | Kefir is healthy.
+glāze | glass | 🥛 | f | pl=glāzes | Uz galda ir divas glāzes. | There are two glasses on the table.
+tase | cup | ☕ | f | pl=tases | Es gribu tasi tējas. | I want a cup of tea.
+ledus | ice | 🧊 | m | | Sula ar ledu, lūdzu! | Juice with ice, please!
+## tableware | Pie galda | At the table | 🍽️
+šķīvis | plate | 🍽️ | m | pl=šķīvji | Šķīvis ir balts. | The plate is white.
+karote | spoon | 🥄 | f | pl=karotes | Zupu ēd ar karoti. | You eat soup with a spoon.
+dakšiņa | fork | 🍴 | f | pl=dakšiņas | Man nav dakšiņas. | I don't have a fork.
+nazis | knife | 🔪 | m | pl=naži | Nazis ir ass. | The knife is sharp.
+katls | pot | 🍲 | m | pl=katli | Zupa ir katlā. | The soup is in the pot.
+panna | frying pan | 🍳 | f | pl=pannas | Olas ir uz pannas. | The eggs are in the frying pan.
+krūze | mug | 🍺 | f | pl=krūzes | Šī ir mana krūze. | This is my mug.
+salvete | napkin | 🧻 | f | pl=salvetes | Salvetes ir uz galda. | The napkins are on the table.
+plīts | cooker, stove | 🔥 | f | pl=plītis | Katls ir uz plīts. | The pot is on the stove.
+vārīt | to boil, to cook | ♨️ | v | vāru, vāri, vāra | Es vāru kartupeļus. | I am boiling potatoes.
+cept | to fry, to bake | 🧑‍🍳 | v | cepu, cep, cep | Mamma cep pankūkas. | Mum is frying pancakes.
+griezt | to cut | 🔪 | v | griežu, griez, griež | Viņš griež maizi. | He is cutting the bread.
+## taste | Garša | Taste | 😋
+garšot | to taste good, to like (food) | 😋 | v | man garšo, tev garšo, viņam garšo | Man garšo zivs. | I like fish.
+garšīgs | tasty | 🤤 | adj | f=garšīga | Šī torte ir ļoti garšīga. | This cake is very tasty.
+salds | sweet | 🍭 | adj | f=salda | Medus ir salds. | Honey is sweet.
+skābs | sour | 🍋 | adj | f=skāba | Citrons ir skābs. | A lemon is sour.
+sāļš | salty | 🧂 | adj | f=sāļa | Zupa ir par sāļu. | The soup is too salty.
+rūgts | bitter | ☕ | adj | f=rūgta | Kafija bez cukura ir rūgta. | Coffee without sugar is bitter.
+karsts | hot | 🔥 | adj | f=karsta | Uzmanīgi, tēja ir karsta! | Careful, the tea is hot!
+silts | warm | 🌡️ | adj | f=silta | Piens ir silts. | The milk is warm.
+auksts | cold | 🥶 | adj | f=auksta | Ūdens ir auksts. | The water is cold.
+svaigs | fresh | 🌿 | adj | f=svaiga | Vai zivs ir svaiga? | Is the fish fresh?
+izsalcis | hungry | 🍽️ | adj | f=izsalkusi | Es esmu izsalcis kā vilks. | I am as hungry as a wolf.
+labu apetīti | enjoy your meal | 🥂 | phr | | Lūdzu, labu apetīti! | Here you are, enjoy your meal!
+## cafe | Kafejnīcā | At the café | 🧑‍🍳
+ēdienkarte | menu | 📜 | f | pl=ēdienkartes | Lūdzu, ēdienkarti! | The menu, please!
+pasūtīt | to order | 📝 | v | pasūtu, pasūti, pasūta | Es gribu pasūtīt pusdienas. | I want to order lunch.
+rēķins | bill | 🧾 | m | pl=rēķini | Lūdzu, rēķinu! | The bill, please!
+dzeramnauda | tip | 🪙 | f | | Dzeramnauda ir uz galda. | The tip is on the table.
+galdiņš | (café) table | 🪑 | m | pl=galdiņi | Vai šis galdiņš ir brīvs? | Is this table free?
+brīvs | free, available | 🆓 | adj | f=brīva | Šī vieta ir brīva. | This seat is free.
+vieta | place, seat | 💺 | f | pl=vietas | Šeit ir daudz vietas. | There is a lot of space here.
+veģetārs | vegetarian | 🥦 | adj | f=veģetāra | Vai jums ir veģetāri ēdieni? | Do you have vegetarian dishes?
+deserts | dessert | 🍮 | m | pl=deserti | Desertā ir saldējums. | There is ice cream for dessert.
+bez | without | ⛔ | prep | | Kafiju bez piena, lūdzu! | Coffee without milk, please!
+ar | with, by | 🤝 | prep | | Tēju ar medu, lūdzu! | Tea with honey, please!
+līdzņemšanai | to take away | 🥡 | phr | | Vienu kafiju līdzņemšanai, lūdzu! | One coffee to take away, please!

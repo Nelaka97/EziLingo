@@ -1,0 +1,78 @@
+## transport | Transports | Transport | 🚌
+mašīna | car | 🚗 | f | pl=mašīnas | Mana mašīna ir sarkana. | My car is red.
+autobuss | bus | 🚌 | m | pl=autobusi | Es braucu ar autobusu. | I go by bus.
+tramvajs | tram | 🚋 | m | pl=tramvaji | Liepājā ir tramvajs. | There is a tram in Liepāja.
+trolejbuss | trolleybus | 🚎 | m | pl=trolejbusi | Trolejbuss brauc pa Brīvības ielu. | The trolleybus goes along Brīvības Street.
+vilciens | train | 🚆 | m | pl=vilcieni | Vilciens brauc uz Jūrmalu. | The train is going to Jūrmala.
+lidmašīna | aeroplane | ✈️ | f | pl=lidmašīnas | Lidmašīna lido uz Romu. | The plane is flying to Rome.
+kuģis | ship | 🚢 | m | pl=kuģi | Ostā ir liels kuģis. | There is a big ship in the port.
+prāmis | ferry | ⛴️ | m | pl=prāmji | Prāmis brauc uz Zviedriju. | The ferry goes to Sweden.
+velosipēds | bicycle | 🚲 | m | pl=velosipēdi | Vasarā es braucu ar velosipēdu. | In summer I go by bicycle.
+taksometrs | taxi | 🚕 | m | pl=taksometri | Mēs braucam ar taksometru. | We are going by taxi.
+motocikls | motorcycle | 🏍️ | m | pl=motocikli | Viņam ir jauns motocikls. | He has a new motorcycle.
+kājām | on foot | 🚶 | adv | | Es eju uz skolu kājām. | I go to school on foot.
+## ontheway | Ceļā | On the way | 🛣️
+iela | street | 🛣️ | f | pl=ielas | Es dzīvoju Lāčplēša ielā. | I live in Lāčplēša Street.
+ceļš | road, way | 🛤️ | m | pl=ceļi | Ceļš uz Cēsīm ir skaists. | The road to Cēsis is beautiful.
+tilts | bridge | 🌉 | m | pl=tilti | Kuldīgā ir vecs tilts. | There is an old bridge in Kuldīga.
+stacija | station | 🚉 | f | pl=stacijas | Vilciens ir stacijā. | The train is at the station.
+pietura | stop (bus, tram) | 🚏 | f | pl=pieturas | Autobusa pietura ir tuvu. | The bus stop is near.
+lidosta | airport | 🛫 | f | pl=lidostas | Autobuss brauc uz lidostu. | The bus goes to the airport.
+osta | port | ⚓ | f | pl=ostas | Ventspilī ir liela osta. | There is a big port in Ventspils.
+autoosta | bus station | 🚌 | f | pl=autoostas | Autoosta ir pie tirgus. | The bus station is by the market.
+bulvāris | boulevard | 🌳 | m | pl=bulvāri | Raiņa bulvāris ir centrā. | Rainis Boulevard is in the centre.
+krustojums | crossroads | ✖️ | m | pl=krustojumi | Krustojumā ir luksofors. | There are traffic lights at the crossroads.
+luksofors | traffic lights | 🚦 | m | pl=luksofori | Luksofors ir zaļš. | The traffic light is green.
+adrese | address | 📮 | f | pl=adreses | Kāda ir jūsu adrese? | What is your address?
+## directions | Pa labi, pa kreisi | Directions | 🧭
+pa labi | to the right | ➡️ | adv | | Pie bankas ejiet pa labi! | Go right at the bank!
+pa kreisi | to the left | ⬅️ | adv | | Veikals ir pa kreisi. | The shop is on the left.
+taisni | straight ahead | ⬆️ | adv | | Ejiet taisni līdz baznīcai! | Go straight ahead to the church!
+atpakaļ | back (returning) | ↩️ | adv | | Kad tu brauc atpakaļ? | When are you going back?
+uz | to; on | 🎯 | prep | | Mēs braucam uz Siguldu. | We are going to Sigulda.
+no | from | 📤 | prep | | Vilciens brauc no Rīgas. | The train is coming from Riga.
+līdz | until, as far as | 🏁 | prep | | No mājas līdz darbam ir divi kilometri. | It is two kilometres from home to work.
+pie | at, by, near | 📌 | prep | | Mēs satiekamies pie stacijas. | We are meeting at the station.
+aiz | behind | 🫣 | prep | | Dārzs ir aiz mājas. | The garden is behind the house.
+zem | under | ⬇️ | prep | | Kaķis ir zem galda. | The cat is under the table.
+blakus | next to, beside | ↔️ | adv | | Aptieka ir blakus skolai. | The pharmacy is next to the school.
+starp | between | ⏸️ | prep | | Banka ir starp skolu un parku. | The bank is between the school and the park.
+## moving | Braukt un lidot | Travelling verbs | 🏎️
+braukt | to go (by vehicle), to drive | 🚗 | v | braucu, brauc, brauc | Es braucu uz darbu ar vilcienu. | I go to work by train.
+lidot | to fly | ✈️ | v | lidoju, lido, lido | Rīt mēs lidojam uz Londonu. | Tomorrow we are flying to London.
+gaidīt | to wait | ⏳ | v | gaidu, gaidi, gaida | Es gaidu autobusu. | I am waiting for the bus.
+izkāpt | to get off | 🚏 | v | izkāpju, izkāp, izkāpj | Mēs izkāpjam nākamajā pieturā. | We get off at the next stop.
+iekāpt | to get on | 🚌 | v | iekāpju, iekāp, iekāpj | Viņa iekāpj tramvajā. | She is getting on the tram.
+atbraukt | to arrive (by vehicle) | 🛬 | v | atbraucu, atbrauc, atbrauc | Vilciens atbrauc sešos. | The train arrives at six.
+kavēties | to be late | 🐌 | v | kavējos, kavējies, kavējas | Autobuss atkal kavējas. | The bus is late again.
+steigties | to hurry | 💨 | v | steidzos, steidzies, steidzas | Es steidzos uz staciju. | I am hurrying to the station.
+ātri | quickly, fast | ⚡ | adv | | Vilciens brauc ātri. | The train goes fast.
+lēni | slowly | 🐢 | adv | | Lūdzu, brauc lēni! | Please drive slowly!
+biļete | ticket | 🎫 | f | pl=biļetes | Vienu biļeti līdz Rīgai, lūdzu! | One ticket to Riga, please!
+pasažieris | passenger | 🧳 | m | pl=pasažieri | Autobusā ir daudz pasažieru. | There are many passengers on the bus.
+## ordinal | Pirmais, otrais, trešais | First, second, third | 🥇
+pirmais | first | 🥇 | num | f=pirmā | Šis ir mans pirmais darbs. | This is my first job.
+otrais | second | 🥈 | num | f=otrā | Mēs dzīvojam otrajā stāvā. | We live on the second floor.
+trešais | third | 🥉 | num | f=trešā | Brauciet ar trešo autobusu! | Take the number three bus!
+ceturtais | fourth | #4. | num | f=ceturtā | Ceturtais tramvajs brauc uz Imantu. | The number four tram goes to Imanta.
+piektais | fifth | #5. | num | f=piektā | Šis ir piektais uzdevums. | This is the fifth exercise.
+sestais | sixth | #6. | num | f=sestā | Sestais tramvajs ir klāt. | The number six tram is here.
+septītais | seventh | #7. | num | f=septītā | Viņas birojs ir septītajā stāvā. | Her office is on the seventh floor.
+astotais | eighth | #8. | num | f=astotā | Astotajā martā ir Sieviešu diena. | Women's Day is on the eighth of March.
+devītais | ninth | #9. | num | f=devītā | Šis ir devītais autobuss. | This is the number nine bus.
+desmitais | tenth | #10. | num | f=desmitā | Lasiet desmito lappusi! | Read page ten!
+pēdējais | last | 🔚 | adj | f=pēdējā | Kad brauc pēdējais vilciens? | When does the last train leave?
+nākamais | next | ⏭️ | adj | f=nākamā | Nākamā pietura ir Centrāltirgus. | The next stop is the Central Market.
+## services | Pilsētas vietas | Places you need | 🏤
+aptieka | pharmacy | 💊 | f | pl=aptiekas | Aptieka ir atvērta līdz deviņiem. | The pharmacy is open until nine.
+pasts | post office, post | 📮 | m | pl=pasti | Man jāiet uz pastu. | I have to go to the post office.
+bibliotēka | library | 📚 | f | pl=bibliotēkas | Viņa lasa bibliotēkā. | She is reading in the library.
+lielveikals | supermarket, big store | 🛒 | m | pl=lielveikali | Mēs iepērkamies lielveikalā. | We are shopping in the supermarket.
+frizētava | hairdresser's | 💇 | f | pl=frizētavas | Frizētava ir pirmajā stāvā. | The hairdresser's is on the ground floor.
+policija | police | 🚓 | f | | Lūdzu, zvaniet policijai! | Please call the police!
+poliklīnika | clinic, health centre | 🩺 | f | pl=poliklīnikas | Ārsts ir poliklīnikā. | The doctor is at the clinic.
+bērnudārzs | kindergarten | 🧸 | m | pl=bērnudārzi | Mūsu meita iet bērnudārzā. | Our daughter goes to kindergarten.
+stāvvieta | car park | 🅿️ | f | pl=stāvvietas | Kur ir stāvvieta? | Where is the car park?
+ēka | building | 🏢 | f | pl=ēkas | Tā ir moderna ēka. | It is a modern building.
+atvērts | open | 🔓 | adj | f=atvērta | Vai muzejs ir atvērts? | Is the museum open?
+slēgts | closed | 🔒 | adj | f=slēgta | Svētdien banka ir slēgta. | The bank is closed on Sunday.

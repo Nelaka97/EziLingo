@@ -1,0 +1,12 @@
+1 | Rīga | Rīgā | in Riga | Labdien! | Hello! | Say hello, name jobs and count to twenty | Riga is the capital of Latvia. Its old town is on the UNESCO World Heritage List.
+2 | Jūrmala | Jūrmalā | in Jūrmala | No visas pasaules | From all over the world | Countries, languages and where you live | Jūrmala means "seaside". Its white sand beach is more than 20 kilometres long.
+3 | Ventspils | Ventspilī | in Ventspils | Pilsētā un laukos | In town and in the country | Places, nature, animals and colours | Ventspils is a port on the Baltic Sea, known for its beach and its painted cow sculptures.
+4 | Kuldīga | Kuldīgā | in Kuldīga | Mājas un ģimene | Home and family | Family, rooms and furniture | Kuldīga has one of the widest waterfalls in Europe, Ventas rumba, and an old brick bridge.
+5 | Liepāja | Liepājā | in Liepāja | Ceļā | On the move | Transport, directions and first, second, third | Liepāja is called the city where the wind is born. Trams have run here since 1899.
+6 | Jelgava | Jelgavā | in Jelgava | Ikdiena | Every day | Your daily routine and telling the time | Jelgava Palace is the largest baroque palace in the Baltic states.
+7 | Bauska | Bauskā | in Bauska | Iepirkšanās | Shopping | Food shopping, clothes and prices | Bauska Castle stands where two rivers, the Mūsa and the Mēmele, meet.
+8 | Rēzekne | Rēzeknē | in Rēzekne | Labu apetīti! | Enjoy your meal! | Food, drinks and ordering in a café | Rēzekne is the heart of Latgale, a region known for its lakes, pottery and warm hospitality.
+9 | Daugavpils | Daugavpilī | in Daugavpils | Brīvais laiks | Free time | Hobbies, months and celebrations | Daugavpils is Latvia's second largest city. The painter Mark Rothko was born here.
+10 | Cēsis | Cēsīs | in Cēsis | Es ceļoju | I travel | Hotels, weather and sights | You explore the medieval castle in Cēsis by lantern light.
+11 | Sigulda | Siguldā | in Sigulda | Esi vesels! | Be healthy! | Body, health and sport | A cable car crosses the Gauja valley in Sigulda, 43 metres above the river.
+12 | Valmiera | Valmierā | in Valmiera | Mācības un darbs | Study and work | School, jobs and your future plans | Valmiera is a university town on the banks of the river Gauja.

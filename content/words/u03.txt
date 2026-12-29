@@ -1,0 +1,78 @@
+## town | Pilsētā | In town | 🏙️
+pilsēta | town, city | 🏙️ | f | pl=pilsētas | Kuldīga ir skaista pilsēta. | Kuldīga is a beautiful town.
+galvaspilsēta | capital city | 🏛️ | f | pl=galvaspilsētas | Rīga ir Latvijas galvaspilsēta. | Riga is the capital of Latvia.
+vecpilsēta | old town | 🏘️ | f | pl=vecpilsētas | Mēs ejam uz vecpilsētu. | We are walking to the old town.
+centrs | centre | 🎯 | m | pl=centri | Viesnīca ir pilsētas centrā. | The hotel is in the city centre.
+baznīca | church | ⛪ | f | pl=baznīcas | Tā ir veca baznīca. | That is an old church.
+muzejs | museum | 🖼️ | m | pl=muzeji | Muzejs šodien ir slēgts. | The museum is closed today.
+teātris | theatre | 🎭 | m | pl=teātri | Vakarā mēs ejam uz teātri. | In the evening we are going to the theatre.
+kino | cinema | 🎬 | m | | Sestdien mēs ejam uz kino. | On Saturday we are going to the cinema.
+tirgus | market | 🧺 | m | pl=tirgi | Tirgus ir atvērts katru dienu. | The market is open every day.
+parks | park | 🌳 | m | pl=parki | Bērni spēlējas parkā. | The children are playing in the park.
+laukums | square, playground | ⛲ | m | pl=laukumi | Mēs satiekamies Doma laukumā. | We are meeting in Dome Square.
+piemineklis | monument | 🗽 | m | pl=pieminekļi | Es fotografēju pieminekli. | I am photographing the monument.
+## nature | Dabā | In nature | 🌲
+daba | nature | 🏞️ | f | | Man patīk daba. | I like nature.
+mežs | forest | 🌲 | m | pl=meži | Mežā aug sēnes. | Mushrooms grow in the forest.
+koks | tree | 🌳 | m | pl=koki | Pie mājas ir liels koks. | There is a big tree by the house.
+puķe | flower | 🌷 | f | pl=puķes | Es pērku puķes mammai. | I am buying flowers for mum.
+pļava | meadow | 🌾 | f | pl=pļavas | Pļavā ir daudz puķu. | There are many flowers in the meadow.
+upe | river | 🏞️ | f | pl=upes | Daugava ir liela upe. | The Daugava is a big river.
+ezers | lake | 🛶 | m | pl=ezeri | Vasarā mēs peldamies ezerā. | In summer we swim in the lake.
+jūra | sea | 🌊 | f | pl=jūras | Jūra šodien ir auksta. | The sea is cold today.
+lauki | countryside | 🚜 | m | | Mana vecmāmiņa dzīvo laukos. | My grandmother lives in the countryside.
+saule | sun | ☀️ | f | pl=saules | Saule spīd. | The sun is shining.
+debesis | sky | ☁️ | f | | Debesis ir zilas. | The sky is blue.
+akmens | stone | 🪨 | m | pl=akmeņi | Uz ceļa ir liels akmens. | There is a big stone on the road.
+## animals | Dzīvnieki | Animals | 🦔
+ezis | hedgehog | 🦔 | m | pl=eži | Dārzā dzīvo ezis. | A hedgehog lives in the garden.
+suns | dog | 🐶 | m | pl=suņi | Mans suns ir melns. | My dog is black.
+kaķis | cat | 🐱 | m | pl=kaķi | Kaķis guļ uz gultas. | The cat is sleeping on the bed.
+zirgs | horse | 🐴 | m | pl=zirgi | Zirgs stāv pļavā. | The horse is standing in the meadow.
+govs | cow | 🐮 | f | pl=govis | Govs ēd zāli. | The cow is eating grass.
+putns | bird | 🐦 | m | pl=putni | Putns dzied kokā. | A bird is singing in the tree.
+stārķis | stork | 🐦 | m | pl=stārķi | Stārķis dzīvo pie mājas. | A stork lives near the house.
+zaķis | hare | 🐰 | m | pl=zaķi | Zaķis ātri skrien. | The hare runs fast.
+lācis | bear | 🐻 | m | pl=lāči | Lācis dzīvo mežā. | The bear lives in the forest.
+lapsa | fox | 🦊 | f | pl=lapsas | Es redzu lapsu. | I see a fox.
+vista | hen, chicken | 🐔 | f | pl=vistas | Laukos mums ir vistas. | We have hens in the countryside.
+dzīvnieks | animal | 🐾 | m | pl=dzīvnieki | Kāds ir tavs mīļākais dzīvnieks? | What is your favourite animal?
+## colours | Krāsas | Colours | 🎨
+krāsa | colour | 🎨 | f | pl=krāsas | Kādā krāsā ir tava mašīna? | What colour is your car?
+balts | white | ⚪ | adj | f=balta | Sniegs ir balts. | Snow is white.
+melns | black | ⚫ | adj | f=melna | Man ir melns kaķis. | I have a black cat.
+sarkans | red | 🔴 | adj | f=sarkana | Ābols ir sarkans. | The apple is red.
+dzeltens | yellow | 🟡 | adj | f=dzeltena | Citrons ir dzeltens. | The lemon is yellow.
+zaļš | green | 🟢 | adj | f=zaļa | Mežs ir zaļš. | The forest is green.
+zils | blue | 🔵 | adj | f=zila | Ezers ir zils. | The lake is blue.
+brūns | brown | 🟤 | adj | f=brūna | Lācis ir brūns. | The bear is brown.
+oranžs | orange | 🟠 | adj | f=oranža | Burkāns ir oranžs. | The carrot is orange.
+pelēks | grey | 🐘 | adj | f=pelēka | Šodien debesis ir pelēkas. | Today the sky is grey.
+rozā | pink | 🌸 | adj | | Viņai ir rozā kleita. | She has a pink dress.
+violets | purple | 🟣 | adj | f=violeta | Plūme ir violeta. | The plum is purple.
+## describe | Kāds? Kāda? | What is it like? | 🔍
+liels | big | 🐘 | adj | f=liela | Tas ir liels parks. | It is a big park.
+mazs | small | 🐜 | adj | f=maza | Mans dzīvoklis ir mazs. | My flat is small.
+jauns | new, young | ✨ | adj | f=jauna | Man ir jauns telefons. | I have a new phone.
+vecs | old | 🏚️ | adj | f=veca | Šī ir veca māja. | This is an old house.
+labs | good | 👍 | adj | f=laba | Tas ir labs restorāns. | It is a good restaurant.
+slikts | bad | 👎 | adj | f=slikta | Šodien ir slikts laiks. | The weather is bad today.
+skaists | beautiful | 🌹 | adj | f=skaista | Jūrmala ir ļoti skaista. | Jūrmala is very beautiful.
+augsts | tall, high | 🗼 | adj | f=augsta | Tornis ir augsts. | The tower is tall.
+zems | low | 📉 | adj | f=zema | Galds ir zems. | The table is low.
+garš | long, tall (person) | 📏 | adj | f=gara | Mans brālis ir garš. | My brother is tall.
+īss | short | ✂️ | adj | f=īsa | Tas ir īss teksts. | It is a short text.
+interesants | interesting | 🤩 | adj | f=interesanta | Šī ir interesanta grāmata. | This is an interesting book.
+## see | Redzēt un iet | Seeing and going | 👀
+redzēt | to see | 👀 | v | redzu, redzi, redz | Es redzu ezeru un mežu. | I see a lake and a forest.
+skatīties | to look, to watch | 📺 | v | skatos, skaties, skatās | Mēs skatāmies filmu. | We are watching a film.
+iet | to go (on foot) | 🚶 | v | eju, ej, iet | Es eju uz darbu. | I am walking to work.
+nākt | to come | 🏃 | v | nāku, nāc, nāk | Nāc šurp! | Come here!
+apmeklēt | to visit (a place) | 🏛️ | v | apmeklēju, apmeklē, apmeklē | Tūristi apmeklē muzeju. | Tourists are visiting the museum.
+fotografēt | to photograph | 📷 | v | fotografēju, fotografē, fotografē | Laura fotografē jūru. | Laura is photographing the sea.
+stāvēt | to stand | 🧍 | v | stāvu, stāvi, stāv | Viņš stāv pie loga. | He is standing by the window.
+sēdēt | to sit | 🪑 | v | sēžu, sēdi, sēž | Kaķis sēž uz krēsla. | The cat is sitting on the chair.
+pastaigāties | to take a walk | 🥾 | v | pastaigājos, pastaigājies, pastaigājas | Mēs pastaigājamies parkā. | We are taking a walk in the park.
+satikt | to meet | 🤝 | v | satieku, satiec, satiek | Šodien es satieku draugus. | Today I am meeting friends.
+tālu | far | 🔭 | adv | | Vai tas ir tālu? | Is it far?
+tuvu | near, close | 📌 | adv | | Jūra ir tuvu. | The sea is near.

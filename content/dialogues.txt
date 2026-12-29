@@ -1,0 +1,120 @@
+# d1 | 1 | Pirmā tikšanās | Meeting someone new | 🤝 | Laura
+scene: You are at a party in Riga. Laura comes over to say hello.
+A: Sveiki! Mani sauc Laura. Kā tevi sauc? | Hi! My name is Laura. What is your name?
+B: Sveika, Laura! Mani sauc Alekss. | Hi, Laura! My name is Alekss. || Uz redzēšanos, Laura! | Goodbye, Laura! || Man ir divi suņi. | I have two dogs.
+A: Prieks iepazīties! Vai tu esi students? | Nice to meet you! Are you a student?
+B: Nē, es esmu programmētājs. Un tu? | No, I am a programmer. And you? || Jā, viņa ir studente. | Yes, she is a student. || Nē, es esmu no Rīgas. | No, I am from Riga.
+A: Es esmu skolotāja. Kā tev klājas? | I am a teacher. How are you?
+B: Paldies, labi! | Fine, thank you! || Lūdzu, vienu kafiju! | One coffee, please! || Es esmu skolotājs. | I am a teacher.
+A: Tas ir jauki! Man tagad jāiet. | That's nice! I have to go now.
+B: Atā! Lai veicas! | Bye! Good luck! || Labrīt! | Good morning! || Laipni lūdzam! | Welcome!
+# d2 | 2 | No kurienes tu esi? | Where are you from? | 🌍 | Marko
+scene: You are sitting next to Marko on the first day of a Latvian course.
+A: Labdien! No kurienes jūs esat? | Hello! Where are you from?
+B: Es esmu no Somijas. Un jūs? | I am from Finland. And you? || Es esmu mājās. | I am at home. || Somija ir skaista. | Finland is beautiful.
+A: Es esmu no Itālijas, bet tagad dzīvoju Rīgā. Kur jūs dzīvojat? | I am from Italy, but I live in Riga now. Where do you live?
+B: Es arī dzīvoju Rīgā. | I live in Riga too. || Es strādāju bankā. | I work in a bank. || Viņi dzīvo Cēsīs. | They live in Cēsis.
+A: Vai jūs runājat latviski? | Do you speak Latvian?
+B: Jā, es mazliet runāju latviski. | Yes, I speak a little Latvian. || Jā, es esmu no Latvijas. | Yes, I am from Latvia. || Nē, tas ir restorāns. | No, it is a restaurant.
+A: Kāpēc jūs mācāties latviski? | Why are you learning Latvian?
+B: Tāpēc ka es strādāju Latvijā. | Because I work in Latvia. || Šodien ir pirmdiena. | Today is Monday. || Mans kolēģis ir vācietis. | My colleague is German.
+# d3 | 3 | Pastaiga pa pilsētu | A walk around town | 🏙️ | Ieva
+scene: Ieva is showing you around Ventspils.
+A: Paskaties! Vai tu redzi bāku? | Look! Do you see the lighthouse?
+B: Jā, es redzu! Tā ir augsta. | Yes, I see it! It is tall. || Jā, man garšo zivs. | Yes, I like fish. || Nē, es esmu slims. | No, I am ill.
+A: Kas tev patīk vairāk: jūra vai mežs? | What do you like more: the sea or the forest?
+B: Man vairāk patīk jūra. | I like the sea more. || Jūra ir zila. | The sea is blue. || Mežā ir lācis. | There is a bear in the forest.
+A: Labi, tad ejam uz pludmali! | Good, then let's go to the beach!
+B: Lieliski! Vai tas ir tālu? | Great! Is it far? || Cik ir pulkstenis? | What time is it? || Mana māja ir balta. | My house is white.
+A: Nē, tas ir ļoti tuvu. | No, it is very near.
+B: Labi, ejam kājām! | Good, let's walk! || Labi, lidojam! | Good, let's fly! || Paldies, man negaršo. | Thank you, I don't like the taste.
+# d4 | 4 | Mana ģimene | My family | 👨‍👩‍👧 | Oskars
+scene: Your neighbour Oskars sees a photo on your wall.
+A: Kas ir šajā bildē? | Who is in this picture?
+B: Tā ir mana ģimene. | That is my family. || Tas ir mans krēsls. | That is my chair. || Bilde ir pie sienas. | The picture is on the wall.
+A: Cik jauki! Vai tev ir brāļi vai māsas? | How nice! Do you have brothers or sisters?
+B: Jā, man ir viena māsa. | Yes, I have one sister. || Jā, man ir divi krēsli. | Yes, I have two chairs. || Nē, es esmu brālis. | No, I am a brother.
+A: Cik gadu ir tavai māsai? | How old is your sister?
+B: Viņai ir divdesmit gadu. | She is twenty years old. || Viņa ir ārste. | She is a doctor. || Ir divi gadi. | There are two years.
+A: Un kur dzīvo tavi vecāki? | And where do your parents live?
+B: Viņi dzīvo laukos. | They live in the countryside. || Viņi ir labi. | They are good. || Es dzīvoju dzīvoklī. | I live in a flat.
+# d5 | 5 | Kā tikt uz staciju? | How do I get to the station? | 🚉 | Garāmgājēja
+scene: You are lost in Liepāja and stop a passer-by.
+A: Labdien! Vai varu jums palīdzēt? | Hello! Can I help you?
+B: Jā, lūdzu! Kur ir stacija? | Yes, please! Where is the station? || Jā, es palīdzu mammai. | Yes, I am helping mum. || Nē, tas ir par dārgu. | No, that is too expensive.
+A: Ejiet taisni un tad pa labi. | Go straight ahead and then right.
+B: Vai tas ir tālu? | Is it far? || Cik tas maksā? | How much does it cost? || Kas tas ir? | What is that?
+A: Jā, kājām ir divdesmit minūtes. | Yes, it is twenty minutes on foot.
+B: Vai es varu braukt ar tramvaju? | Can I go by tram? || Vai tramvajs ir sarkans? | Is the tram red? || Man ir divdesmit eiro. | I have twenty euros.
+A: Jā, tramvaja pietura ir blakus bankai. | Yes, the tram stop is next to the bank.
+B: Liels paldies! | Thank you very much! || Labu apetīti! | Enjoy your meal! || Prieks iepazīties! | Nice to meet you!
+# d6 | 6 | Mana diena | My day | ⏰ | Žurnāliste
+scene: A journalist in Jelgava asks people about their daily routine.
+A: Cikos jūs ceļaties? | What time do you get up?
+B: Es ceļos septiņos. | I get up at seven. || Pulkstenis ir septiņi. | It is seven o'clock. || Es eju gulēt vēlu. | I go to bed late.
+A: Ko jūs ēdat brokastīs? | What do you eat for breakfast?
+B: Parasti es ēdu putru. | I usually eat porridge. || Brokastis ir astoņos. | Breakfast is at eight. || Es mazgāju traukus. | I wash the dishes.
+A: Cikos jūs sākat strādāt? | What time do you start work?
+B: Es sāku strādāt deviņos. | I start work at nine. || Es strādāju birojā. | I work in an office. || Es beidzu piektdien. | I finish on Friday.
+A: Un ko jūs darāt vakarā? | And what do you do in the evening?
+B: Vakarā es lasu un atpūšos. | In the evening I read and rest. || No rīta es dzeru kafiju. | In the morning I drink coffee. || Vakar es biju mājās. | Yesterday I was at home.
+# d7 | 7 | Tirgū | At the market | 🧺 | Pārdevēja
+scene: Saturday morning at the market in Bauska.
+A: Labrīt! Ko jūs vēlaties? | Good morning! What would you like?
+B: Vienu kilogramu ābolu, lūdzu! | One kilogram of apples, please! || Labrīt! Es esmu pavārs. | Good morning! I am a cook. || Āboli ir sarkani. | The apples are red.
+A: Lūdzu! Vai vēl kaut ko? | Here you are! Anything else?
+B: Jā, man vajag arī burkānus. | Yes, I need carrots too. || Jā, man ir burkāns. | Yes, I have a carrot. || Nē, es esmu veikalā. | No, I am in a shop.
+A: Protams. Kopā seši eiro. | Of course. Six euros altogether.
+B: Vai es varu maksāt ar karti? | Can I pay by card? || Vai jums ir mazāks izmērs? | Do you have a smaller size? || Cik ir pulkstenis? | What time is it?
+A: Jā, protams. Vai jums vajag maisiņu? | Yes, of course. Do you need a bag?
+B: Nē, paldies. Man ir soma. | No, thank you. I have a bag. || Nē, man ir seši gadi. | No, I am six years old. || Jā, soma ir zila. | Yes, the bag is blue.
+# d8 | 8 | Kafejnīcā | At the café | ☕ | Viesmīlis
+scene: You sit down in a small café in Rēzekne.
+A: Labdien! Lūdzu, ēdienkarte. | Hello! Here is the menu.
+B: Paldies! Kas jums šodien ir garšīgs? | Thank you! What is tasty today? || Paldies! Es esmu izsalcis lācis. | Thank you! I am a hungry bear. || Uz redzēšanos! | Goodbye!
+A: Mums ir ļoti laba biešu zupa. | We have a very good beetroot soup.
+B: Labi, es ņemšu zupu. | Good, I will take the soup. || Labi, zupa ir katlā. | Good, the soup is in the pot. || Man nepatīk mūzika. | I don't like music.
+A: Un ko jūs dzersiet? | And what will you drink?
+B: Tēju ar medu, lūdzu! | Tea with honey, please! || Maizi ar sieru, lūdzu! | Bread with cheese, please! || Es ēdu zivi. | I am eating fish.
+A: Vai garšoja? | Did you like it?
+B: Jā, bija ļoti garšīgi! Lūdzu, rēķinu! | Yes, it was very tasty! The bill, please! || Jā, es ēdīšu rīt. | Yes, I will eat tomorrow. || Nē, es dzīvoju šeit. | No, I live here.
+# d9 | 9 | Ko darīsim sestdien? | Plans for Saturday | 🎟️ | Kārlis
+scene: Kārlis calls you on Thursday evening.
+A: Čau! Ko tu dari sestdien? | Hi! What are you doing on Saturday?
+B: Vēl nezinu. Kāpēc tu jautā? | I don't know yet. Why do you ask? || Sestdiena ir pēc piektdienas. | Saturday is after Friday. || Es biju kino. | I was at the cinema.
+A: Man ir divas biļetes uz koncertu. Vai tu gribi iet? | I have two tickets for a concert. Do you want to go?
+B: Jā, labprāt! Cikos sākas koncerts? | Yes, gladly! What time does the concert start? || Jā, biļete ir uz galda. | Yes, the ticket is on the table. || Nē, es negaršoju. | No, I don't taste.
+A: Koncerts sākas septiņos. | The concert starts at seven.
+B: Lieliski! Kur mēs tiekamies? | Great! Where are we meeting? || Lieliski! Man ir septiņi gadi. | Great! I am seven years old. || Koncerts bija garš. | The concert was long.
+A: Tiekamies pie operas pusseptiņos! | Let's meet at the opera at half past six!
+B: Labi, līdz sestdienai! | Okay, see you on Saturday! || Labi, labrīt! | Okay, good morning! || Apsveicu dzimšanas dienā! | Happy birthday!
+# d10 | 10 | Viesnīcā | Checking in | 🏨 | Administratore
+scene: You arrive at a hotel in Cēsis.
+A: Labvakar! Laipni lūdzam! | Good evening! Welcome!
+B: Labvakar! Man ir rezervēta istaba. | Good evening! I have a room booked. || Labvakar! Man ir auksta zupa. | Good evening! I have cold soup. || Ar labu nakti! | Good night!
+A: Ļoti labi. Kāds ir jūsu uzvārds? | Very good. What is your surname?
+B: Mans uzvārds ir Kalniņš. | My surname is Kalniņš. || Mana māsa ir Anna. | My sister is Anna. || Man ir trīsdesmit gadu. | I am thirty years old.
+A: Paldies. Cik naktis jūs paliksiet? | Thank you. How many nights will you stay?
+B: Divas naktis, lūdzu. | Two nights, please. || Divas kafijas, lūdzu. | Two coffees, please. || Naktī es guļu. | I sleep at night.
+A: Lūdzu, jūsu atslēga. Istaba ir otrajā stāvā. | Here is your key. The room is on the second floor.
+B: Paldies! Cikos ir brokastis? | Thank you! What time is breakfast? || Paldies! Kur ir jūra? | Thank you! Where is the sea? || Atslēga ir maza. | The key is small.
+# d11 | 11 | Pie ārsta | At the doctor's | 🩺 | Ārste
+scene: You don't feel well and visit a doctor in Sigulda.
+A: Labdien! Kas jums sāp? | Hello! What hurts?
+B: Man sāp kakls un galva. | My throat and head hurt. || Mans kakls ir garš. | My neck is long. || Es esmu ārsts. | I am a doctor.
+A: Vai jums ir arī klepus? | Do you have a cough too?
+B: Jā, un man ir drudzis. | Yes, and I have a fever. || Jā, man patīk sports. | Yes, I like sport. || Nē, man ir kaķis. | No, I have a cat.
+A: Jums ir gripa. Dzeriet šīs zāles! | You have the flu. Take this medicine!
+B: Cik reizes dienā? | How many times a day? || Cik maksā biļete? | How much is the ticket? || Kad brauc autobuss? | When does the bus leave?
+A: Trīs reizes dienā. Un daudz guliet! | Three times a day. And sleep a lot!
+B: Labi. Paldies, daktere! | All right. Thank you, doctor! || Labi. Es skrienu parkā. | All right. I am running in the park. || Labu apetīti! | Enjoy your meal!
+# d12 | 12 | Darba intervija | A job interview | 💼 | Direktore
+scene: You have a job interview in Valmiera.
+A: Labdien! Lūdzu, sēdieties! Kur jūs tagad strādājat? | Hello! Please sit down! Where do you work now?
+B: Tagad es strādāju kafejnīcā. | I work in a café now. || Tagad ir desmit. | It is ten now. || Es sēžu uz krēsla. | I am sitting on a chair.
+A: Kādas valodas jūs protat? | What languages do you know?
+B: Es runāju angliski un mazliet latviski. | I speak English and a little Latvian. || Latviešu valoda ir skaista. | Latvian is beautiful. || Man ir trīs valodas grāmatas. | I have three language books.
+A: Kāpēc jūs gribat strādāt pie mums? | Why do you want to work with us?
+B: Man patīk strādāt ar cilvēkiem. | I like working with people. || Es negribu strādāt. | I don't want to work. || Jo šodien ir silts. | Because it is warm today.
+A: Lieliski! Kad jūs varat sākt? | Excellent! When can you start?
+B: Es varu sākt pirmdien. | I can start on Monday. || Es sāku ēst. | I am starting to eat. || Pirmdiena ir pirmā diena. | Monday is the first day.

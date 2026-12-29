@@ -1,0 +1,78 @@
+## travel | Ceļojums | A trip | 🧳
+ceļojums | trip, journey | 🧳 | m | pl=ceļojumi | Ceļojums bija garš. | The journey was long.
+atvaļinājums | holiday (from work) | 🏝️ | m | pl=atvaļinājumi | Man ir atvaļinājums jūlijā. | I have a holiday in July.
+ekskursija | excursion, guided tour | 🚌 | f | pl=ekskursijas | Ekskursija sākas desmitos. | The tour starts at ten.
+gids | guide | 🙋 | m | pl=gidi; f=gide | Gids runā latviski un angliski. | The guide speaks Latvian and English.
+pase | passport | 🛂 | f | pl=pases | Kur ir mana pase? | Where is my passport?
+koferis | suitcase | 🧳 | m | pl=koferi | Koferis ir smags. | The suitcase is heavy.
+mugursoma | backpack | 🎒 | f | pl=mugursomas | Man ir zaļa mugursoma. | I have a green backpack.
+robeža | border | 🚧 | f | pl=robežas | Valka ir pie robežas. | Valka is on the border.
+ārzemes | foreign countries, abroad | 🌐 | f | | Viņi strādā ārzemēs. | They work abroad.
+valsts | country, state | 🏳️ | f | pl=valstis | Latvija ir maza valsts. | Latvia is a small country.
+pasaule | world | 🌍 | f | pl=pasaules | Pasaule ir liela. | The world is big.
+fotoaparāts | camera | 📷 | m | pl=fotoaparāti | Mans fotoaparāts ir jauns. | My camera is new.
+## hotel | Viesnīcā | At the hotel | 🏨
+viesnīca | hotel | 🏨 | f | pl=viesnīcas | Viesnīca ir pie jūras. | The hotel is by the sea.
+viesis | guest (hotel, restaurant) | 🧑‍💼 | m | pl=viesi | Viesis gaida pie durvīm. | The guest is waiting at the door.
+rezervēt | to book | 📲 | v | rezervēju, rezervē, rezervē | Es gribu rezervēt istabu. | I want to book a room.
+divvietīgs | double, for two | 👫 | adj | f=divvietīga | Divvietīgu istabu, lūdzu! | A double room, please!
+vienvietīgs | single, for one | 🧍 | adj | f=vienvietīga | Vienvietīgs numurs ir lētāks. | A single room is cheaper.
+lifts | lift | 🛗 | m | pl=lifti | Lifts nestrādā. | The lift is not working.
+duša | shower | 🚿 | f | pl=dušas | Istabā ir duša. | There is a shower in the room.
+ērts | comfortable | 🛋️ | adj | f=ērta | Gulta ir ļoti ērta. | The bed is very comfortable.
+internets | internet | 📶 | m | | Vai šeit ir internets? | Is there internet here?
+brīvība | freedom | 🗽 | f | | Brīvības piemineklis ir Rīgā. | The Freedom Monument is in Riga.
+izeja | exit | 🚪 | f | pl=izejas | Kur ir izeja? | Where is the exit?
+ieeja | entrance | 🚪 | f | pl=ieejas | Ieeja ir no ielas. | The entrance is from the street.
+## weather | Laiks ārā | The weather | ⛅
+laiks | weather, time | ⛅ | m | pl=laiki | Šodien ir jauks laiks. | The weather is lovely today.
+lietus | rain | 🌧️ | m | | Ārā ir lietus. | It is raining outside.
+līt | to rain | ☔ | v | līst | Šodien līst. | It is raining today.
+sniegs | snow | ❄️ | m | | Sniegs ir balts un auksts. | Snow is white and cold.
+snigt | to snow | 🌨️ | v | snieg | Ziemā bieži snieg. | It often snows in winter.
+vējš | wind | 💨 | m | pl=vēji | Liepājā ir stiprs vējš. | There is a strong wind in Liepāja.
+mākonis | cloud | ☁️ | m | pl=mākoņi | Debesīs ir mākoņi. | There are clouds in the sky.
+grāds | degree | 🌡️ | m | pl=grādi | Ārā ir plus desmit grādi. | It is plus ten degrees outside.
+saulains | sunny | 🌞 | adj | f=saulaina | Rīt būs saulaina diena. | Tomorrow will be a sunny day.
+lietussargs | umbrella | ☂️ | m | pl=lietussargi | Paņem lietussargu! | Take an umbrella!
+ārā | outside | 🏕️ | adv | | Bērni spēlējas ārā. | The children are playing outside.
+negaiss | thunderstorm | ⛈️ | m | pl=negaisi | Vakarā būs negaiss. | There will be a thunderstorm in the evening.
+## sights | Ko redzēt Latvijā | What to see in Latvia | 🏰
+pils | castle, palace | 🏰 | f | pl=pilis | Rundāles pils ir ļoti skaista. | Rundāle Palace is very beautiful.
+pilsdrupas | castle ruins | 🏚️ | f | | Cēsīs ir vecas pilsdrupas. | There are old castle ruins in Cēsis.
+tornis | tower | 🗼 | m | pl=torņi | No torņa mēs redzam jūru. | From the tower we can see the sea.
+pludmale | beach | 🏖️ | f | pl=pludmales | Jūrmalā ir gara pludmale. | There is a long beach in Jūrmala.
+kalns | hill, mountain | ⛰️ | m | pl=kalni | Gaiziņkalns ir augsts kalns. | Gaiziņkalns is a high hill.
+sala | island | 🏝️ | f | pl=salas | Ķīpsala ir sala Rīgā. | Ķīpsala is an island in Riga.
+ūdenskritums | waterfall | 💦 | m | pl=ūdenskritumi | Ventas ūdenskritums ir plats. | The Venta waterfall is wide.
+bāka | lighthouse | 🚨 | f | pl=bākas | Bāka stāv pie jūras. | The lighthouse stands by the sea.
+taka | trail, path | 🥾 | f | pl=takas | Taka iet pa mežu. | The trail goes through the forest.
+dzintars | amber | 🟠 | m | pl=dzintari | Pludmalē var atrast dzintaru. | You can find amber on the beach.
+karogs | flag | flag:lv | m | pl=karogi | Latvijas karogs ir sarkans un balts. | The Latvian flag is red and white.
+skaisti | beautifully; it is beautiful | 🤩 | adv | | Šeit ir ļoti skaisti! | It is very beautiful here!
+## want | Gribu, varu, vajag | Want, can, must | 💪
+gribēt | to want | 🌠 | v | gribu, gribi, grib | Es gribu iet mājās. | I want to go home.
+varēt | to be able, can | 💪 | v | varu, vari, var | Vai jūs varat man palīdzēt? | Can you help me?
+drīkstēt | to be allowed, may | 👌 | v | drīkstu, drīksti, drīkst | Vai šeit drīkst fotografēt? | May one take photos here?
+prast | to know how to | 🧠 | v | protu, proti, prot | Viņa prot peldēt. | She can swim.
+domāt | to think | 💭 | v | domāju, domā, domā | Es domāju, ka tas ir labi. | I think that it is good.
+dot | to give | 🤲 | v | dodu, dod, dod | Lūdzu, dod man karti! | Please give me the map!
+ņemt | to take | 🫴 | v | ņemu, ņem, ņem | Es ņemu lietussargu. | I am taking an umbrella.
+atrast | to find | 🔍 | v | atrodu, atrodi, atrod | Es nevaru atrast atslēgu. | I can't find the key.
+palikt | to stay | ⛺ | v | palieku, paliec, paliek | Mēs paliekam viesnīcā. | We are staying at a hotel.
+atgriezties | to return | 🔙 | v | atgriežos, atgriezies, atgriežas | Viņi atgriežas svētdien. | They return on Sunday.
+ka | that (I think that ...) | 🔗 | conj | | Es zinu, ka tu esi mājās. | I know that you are at home.
+ja | if | 🤔 | conj | | Ja līst, mēs esam mājās. | If it rains, we stay at home.
+## talk | Sarunā | Useful in conversation | 💬
+lēnāk | more slowly | 🐌 | adv | | Lūdzu, runājiet lēnāk! | Please speak more slowly!
+skaļāk | louder | 🔊 | adv | | Lūdzu, runā skaļāk! | Please speak louder!
+pareizi | correct, right | ✅ | adv | | Vai tas ir pareizi? | Is that correct?
+nepareizi | wrong, incorrectly | ❎ | adv | | Tas ir uzrakstīts nepareizi. | It is written incorrectly.
+vai varat atkārtot | can you repeat? | 🔁 | phr | | Vai varat atkārtot, lūdzu? | Can you repeat, please?
+ko tas nozīmē | what does that mean? | 🧐 | phr | | Ko tas nozīmē angliski? | What does it mean in English?
+nezinu | I don't know | 🤷 | phr | | Es nezinu, kur ir stacija. | I don't know where the station is.
+skaidrs | clear, understood | 💡 | adj | f=skaidra | Paldies, viss ir skaidrs. | Thank you, everything is clear.
+palīgā | help! (emergency) | 🆘 | phr | | Palīgā! Zvaniet ārstam! | Help! Call a doctor!
+uzmanīgi | carefully, watch out | ⚠️ | adv | | Uzmanīgi, mašīna! | Watch out, a car!
+patīkami | pleasant, nice | 😊 | adv | | Ļoti patīkami! | Very pleased to meet you!
+nekas īpašs | nothing special | 😐 | phr | | Kas jauns? Nekas īpašs. | What's new? Nothing special.

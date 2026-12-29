@@ -1,0 +1,79 @@
+## family | Ģimene | Family | 👨‍👩‍👧
+ģimene | family | 👨‍👩‍👧 | f | pl=ģimenes | Man ir liela ģimene. | I have a big family.
+māte | mother | 👩 | f | pl=mātes | Mana māte ir ārste. | My mother is a doctor.
+tēvs | father | 👨 | m | pl=tēvi | Mans tēvs dzīvo laukos. | My father lives in the countryside.
+vecāki | parents | 👫 | m | | Mani vecāki dzīvo Valmierā. | My parents live in Valmiera.
+brālis | brother | 👦 | m | pl=brāļi | Man ir jaunāks brālis. | I have a younger brother.
+māsa | sister | 👧 | f | pl=māsas | Vai tev ir māsa? | Do you have a sister?
+dēls | son | 👦 | m | pl=dēli | Mans dēls iet skolā. | My son goes to school.
+meita | daughter | 👧 | f | pl=meitas | Viņu meitai ir seši gadi. | Their daughter is six years old.
+vīrs | husband, man | 🤵 | m | pl=vīri | Viņas vīrs ir pavārs. | Her husband is a cook.
+sieva | wife | 👰 | f | pl=sievas | Mana sieva strādā bankā. | My wife works in a bank.
+bērns | child | 🧒 | m | pl=bērni | Bērns guļ. | The child is sleeping.
+vecmāmiņa | grandmother | 👵 | f | pl=vecmāmiņas | Vecmāmiņa cep pīrāgus. | Grandmother is baking pies.
+vectēvs | grandfather | 👴 | m | pl=vectēvi | Vectēvs lasa avīzi. | Grandfather is reading a newspaper.
+## rooms | Mana māja | My home | 🏠
+māja | house, home | 🏠 | f | pl=mājas | Mūsu māja ir balta. | Our house is white.
+dzīvoklis | flat, apartment | 🏢 | m | pl=dzīvokļi | Mans dzīvoklis ir trešajā stāvā. | My flat is on the third floor.
+istaba | room | 🚪 | f | pl=istabas | Mājā ir četras istabas. | There are four rooms in the house.
+virtuve | kitchen | 🍳 | f | pl=virtuves | Mamma ir virtuvē. | Mum is in the kitchen.
+guļamistaba | bedroom | 🛏️ | f | pl=guļamistabas | Guļamistaba ir maza, bet gaiša. | The bedroom is small but bright.
+viesistaba | living room | 🛋️ | f | pl=viesistabas | Viesistabā ir dīvāns. | There is a sofa in the living room.
+vannasistaba | bathroom | 🛁 | f | pl=vannasistabas | Kur ir vannasistaba? | Where is the bathroom?
+tualete | toilet | 🚽 | f | pl=tualetes | Atvainojiet, kur ir tualete? | Excuse me, where is the toilet?
+balkons | balcony | 🌇 | m | pl=balkoni | Uz balkona ir puķes. | There are flowers on the balcony.
+dārzs | garden | 🌻 | m | pl=dārzi | Dārzā aug āboli. | Apples grow in the garden.
+stāvs | floor, storey | 🛗 | m | pl=stāvi | Es dzīvoju otrajā stāvā. | I live on the second floor.
+grīda | floor (of a room) | 🧹 | f | pl=grīdas | Grīda ir tīra. | The floor is clean.
+## furniture | Mēbeles | Furniture | 🛋️
+galds | table | 🪵 | m | pl=galdi | Uz galda ir lampa. | There is a lamp on the table.
+krēsls | chair | 🪑 | m | pl=krēsli | Krēsls ir pie galda. | The chair is by the table.
+gulta | bed | 🛏️ | f | pl=gultas | Mana gulta ir ērta. | My bed is comfortable.
+skapis | cupboard, wardrobe | 🗄️ | m | pl=skapji | Mētelis ir skapī. | The coat is in the wardrobe.
+dīvāns | sofa | 🛋️ | m | pl=dīvāni | Suns guļ uz dīvāna. | The dog is sleeping on the sofa.
+plaukts | shelf | 📚 | m | pl=plaukti | Grāmatas ir plauktā. | The books are on the shelf.
+spogulis | mirror | 🪞 | m | pl=spoguļi | Spogulis ir pie sienas. | The mirror is on the wall.
+paklājs | carpet, rug | 🧶 | m | pl=paklāji | Kaķis sēž uz paklāja. | The cat is sitting on the rug.
+lampa | lamp | 💡 | f | pl=lampas | Lampa ir jauna. | The lamp is new.
+logs | window | 🪟 | m | pl=logi | Lūdzu, atver logu! | Please open the window!
+durvis | door | 🚪 | f | | Lūdzu, aizver durvis! | Please close the door!
+siena | wall | 🧱 | f | pl=sienas | Virtuvē ir dzeltenas sienas. | There are yellow walls in the kitchen.
+## things | Lietas mājās | Things at home | 🔑
+lieta | thing | 📦 | f | pl=lietas | Tā ir interesanta lieta. | That is an interesting thing.
+atslēga | key | 🔑 | f | pl=atslēgas | Kur ir mana atslēga? | Where is my key?
+telefons | telephone | 📱 | m | pl=telefoni | Telefons ir somā. | The phone is in the bag.
+dators | computer | 💻 | m | pl=datori | Dators ir uz galda. | The computer is on the table.
+televizors | TV set | 📺 | m | pl=televizori | Viesistabā ir liels televizors. | There is a big TV in the living room.
+grāmata | book | 📖 | f | pl=grāmatas | Es lasu grāmatu. | I am reading a book.
+avīze | newspaper | 📰 | f | pl=avīzes | Avīze ir uz krēsla. | The newspaper is on the chair.
+soma | bag | 👜 | f | pl=somas | Mana soma ir smaga. | My bag is heavy.
+pulkstenis | clock, watch | 🕰️ | m | pl=pulksteņi | Pulkstenis ir pie sienas. | The clock is on the wall.
+bilde | picture | 🖼️ | f | pl=bildes | Šī ir skaista bilde. | This is a beautiful picture.
+dvielis | towel | 🧖 | m | pl=dvieļi | Tīrs dvielis ir vannasistabā. | A clean towel is in the bathroom.
+sega | blanket | 🛌 | f | pl=segas | Sega ir silta. | The blanket is warm.
+## mine | Mans un tavs | Mine and yours | 💛
+mans | my (masculine) | 💛 | pron | f=mana | Mans brālis ir students. | My brother is a student.
+tavs | your (masculine) | 🫵 | pron | f=tava | Vai tas ir tavs suns? | Is that your dog?
+mūsu | our | 👫 | pron | | Mūsu dzīvoklis ir centrā. | Our flat is in the centre.
+jūsu | your (polite, or several people) | 👥 | pron | | Kāds ir jūsu vārds? | What is your name?
+vecums | age | 🎂 | m | | Lūdzu, uzrakstiet vecumu! | Please write your age!
+dzimšanas diena | birthday | 🎂 | f | pl=dzimšanas dienas | Šodien ir mana dzimšanas diena. | Today is my birthday.
+čakls | hard-working | 🐝 | adj | f=čakla | Viņa ir ļoti čakla. | She is very hard-working.
+slinks | lazy | 🦥 | adj | f=slinka | Mans kaķis ir slinks. | My cat is lazy.
+dārgs | expensive, dear | 💎 | adj | f=dārga | Šī māja ir dārga. | This house is expensive.
+lēts | cheap | 🏷️ | adj | f=lēta | Dzīvoklis ir lēts. | The flat is cheap.
+viegls | easy, light | 🪶 | adj | f=viegla | Uzdevums ir viegls. | The exercise is easy.
+grūts | difficult | 🧗 | adj | f=grūta | Vai latviešu valoda ir grūta? | Is Latvian difficult?
+## tens | Skaitļi līdz 1000 | Numbers to 1000 | 💯
+trīsdesmit | thirty | #30 | num | | Viņam ir trīsdesmit gadu. | He is thirty years old.
+četrdesmit | forty | #40 | num | | Grāmata maksā četrdesmit eiro. | The book costs forty euros.
+piecdesmit | fifty | #50 | num | | Stundā ir sešdesmit, nevis piecdesmit minūtes. | There are sixty, not fifty minutes in an hour.
+sešdesmit | sixty | #60 | num | | Manam tēvam ir sešdesmit gadu. | My father is sixty years old.
+septiņdesmit | seventy | #70 | num | | Vecmāmiņai ir septiņdesmit gadu. | Grandmother is seventy years old.
+astoņdesmit | eighty | #80 | num | | Līdz Cēsīm ir astoņdesmit kilometri. | It is eighty kilometres to Cēsis.
+deviņdesmit | ninety | #90 | num | | Man ir deviņdesmit centi. | I have ninety cents.
+simts | hundred | #100 | num | pl=simti | Vienā eiro ir simts centu. | There are a hundred cents in a euro.
+divsimt | two hundred | #200 | num | | Līdz Liepājai ir divsimt kilometru. | It is two hundred kilometres to Liepāja.
+tūkstotis | thousand | #1000 | num | pl=tūkstoši | Dators maksā tūkstoti eiro. | The computer costs a thousand euros.
+puse | half | 🌗 | f | pl=puses | Puse no simta ir piecdesmit. | Half of a hundred is fifty.
+daudz | many, much | 🐜 | adv | | Man ir daudz draugu. | I have many friends.

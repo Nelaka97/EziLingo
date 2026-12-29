@@ -1,0 +1,78 @@
+## study | Mācīties | Studying | 📚
+mācīties | to learn, to study | 📚 | v | mācos, mācies, mācās | Es mācos latviešu valodu. | I am learning Latvian.
+studēt | to study (at university) | 🎓 | v | studēju, studē, studē | Viņa studē medicīnu. | She studies medicine.
+mācīt | to teach | 🧑‍🏫 | v | mācu, māci, māca | Skolotāja māca angļu valodu. | The teacher teaches English.
+jautāt | to ask | 🙋 | v | jautāju, jautā, jautā | Students jautā skolotājam. | The student asks the teacher.
+atbildēt | to answer | 💬 | v | atbildu, atbildi, atbild | Lūdzu, atbildi uz jautājumu! | Please answer the question!
+atcerēties | to remember | 🧠 | v | atceros, atceries, atceras | Es atceros šo vārdu. | I remember this word.
+aizmirst | to forget | 🫥 | v | aizmirstu, aizmirsti, aizmirst | Es vienmēr aizmirstu lietussargu. | I always forget my umbrella.
+tulkot | to translate | 🌐 | v | tulkoju, tulko, tulko | Viņš tulko tekstu. | He is translating the text.
+teksts | text | 📃 | m | pl=teksti | Lasiet tekstu! | Read the text!
+vingrinājums | exercise | 📝 | m | pl=vingrinājumi | Šis vingrinājums ir viegls. | This exercise is easy.
+kļūda | mistake | ❌ | f | pl=kļūdas | Tekstā ir viena kļūda. | There is one mistake in the text.
+eksāmens | exam | 📄 | m | pl=eksāmeni | Rīt man ir eksāmens. | I have an exam tomorrow.
+## school | Skolā | At school | 🏫
+skolēns | pupil | 🧒 | m | pl=skolēni; f=skolniece | Skolēni ir klasē. | The pupils are in the classroom.
+klase | class, classroom | 🏫 | f | pl=klases | Mūsu klase ir liela. | Our class is big.
+kurss | course | 📘 | m | pl=kursi | Kurss sākas janvārī. | The course starts in January.
+mājasdarbs | homework | 📒 | m | pl=mājasdarbi | Mājasdarbs ir grūts. | The homework is difficult.
+lappuse | page | 📄 | f | pl=lappuses | Atveriet desmito lappusi! | Open page ten!
+tāfele | board | 🧑‍🏫 | f | pl=tāfeles | Skolotājs raksta uz tāfeles. | The teacher is writing on the board.
+burts | letter (of the alphabet) | 🔤 | m | pl=burti | Kāds burts tas ir? | What letter is that?
+teikums | sentence | 📏 | m | pl=teikumi | Uzrakstiet trīs teikumus! | Write three sentences!
+starpbrīdis | break | 🔔 | m | pl=starpbrīži | Starpbrīdis ir desmit minūtes garš. | The break is ten minutes long.
+matemātika | mathematics | ➗ | f | | Man patīk matemātika. | I like mathematics.
+vēsture | history | 🏺 | f | | Vēsture ir interesanta. | History is interesting.
+bērnība | childhood | 🧸 | f | | Es atceros savu bērnību. | I remember my childhood.
+## job | Darbs | Work | 💼
+darbs | work, job | 💼 | m | pl=darbi | Man ir jauns darbs. | I have a new job.
+kolēģis | colleague | 🧑‍💼 | m | pl=kolēģi; f=kolēģe | Mans kolēģis ir programmētājs. | My colleague is a programmer.
+priekšnieks | boss | 👔 | m | pl=priekšnieki; f=priekšniece | Priekšnieks ir birojā. | The boss is in the office.
+direktors | director | 🏢 | m | pl=direktori; f=direktore | Skolas direktors ir stingrs. | The school director is strict.
+uzņēmums | company | 🏬 | m | pl=uzņēmumi | Es strādāju mazā uzņēmumā. | I work in a small company.
+alga | salary | 💶 | f | pl=algas | Alga ir laba. | The salary is good.
+sapulce | meeting (at work) | 👥 | f | pl=sapulces | Sapulce ir desmitos. | The meeting is at ten.
+meklēt | to look for | 🔎 | v | meklēju, meklē, meklē | Viņa meklē darbu. | She is looking for a job.
+pelnīt | to earn | 💰 | v | pelnu, pelni, pelna | Viņš labi pelna. | He earns well.
+pieredze | experience | 🌟 | f | | Man ir piecu gadu pieredze. | I have five years of experience.
+sludinājums | advertisement | 📰 | m | pl=sludinājumi | Es lasu darba sludinājumus. | I am reading job adverts.
+pensionārs | pensioner | 👴 | m | pl=pensionāri; f=pensionāre | Mans vectēvs ir pensionārs. | My grandfather is a pensioner.
+## morejobs | Citas profesijas | More jobs | 🧑‍🚒
+friziere | hairdresser (woman) | 💇 | f | pl=frizieres; m=frizieris | Friziere griež matus. | The hairdresser is cutting hair.
+medmāsa | nurse | 👩‍⚕️ | f | pl=medmāsas | Medmāsa palīdz ārstam. | The nurse helps the doctor.
+advokāts | lawyer | ⚖️ | m | pl=advokāti; f=advokāte | Mums vajag advokātu. | We need a lawyer.
+grāmatvede | accountant (woman) | 🧮 | f | pl=grāmatvedes; m=grāmatvedis | Mana māsa ir grāmatvede. | My sister is an accountant.
+žurnālists | journalist | 🎙️ | m | pl=žurnālisti; f=žurnāliste | Žurnālists raksta rakstu. | The journalist is writing an article.
+mākslinieks | artist | 🧑‍🎨 | m | pl=mākslinieki; f=māksliniece | Mākslinieks glezno jūru. | The artist is painting the sea.
+dziedātājs | singer | 🎤 | m | pl=dziedātāji; f=dziedātāja | Dziedātājs dzied latviski. | The singer sings in Latvian.
+pastnieks | postman | 📬 | m | pl=pastnieki; f=pastniece | Pastnieks nes vēstules. | The postman is bringing letters.
+zemnieks | farmer | 🧑‍🌾 | m | pl=zemnieki; f=zemniece | Zemnieks strādā laukos. | The farmer works in the countryside.
+ugunsdzēsējs | firefighter | 🧑‍🚒 | m | pl=ugunsdzēsēji; f=ugunsdzēsēja | Mans tēvs ir ugunsdzēsējs. | My father is a firefighter.
+zinātnieks | scientist | 🧑‍🔬 | m | pl=zinātnieki; f=zinātniece | Viņa vīrs ir zinātnieks. | Her husband is a scientist.
+apkopēja | cleaner (woman) | 🧹 | f | pl=apkopējas; m=apkopējs | Apkopēja tīra biroju. | The cleaner is cleaning the office.
+## office | Birojā | At the office | 🖨️
+vēstule | letter (post) | ✉️ | f | pl=vēstules | Es saņemu vēstuli. | I am receiving a letter.
+e-pasts | e-mail | 📧 | m | pl=e-pasti | Lūdzu, atsūtiet e-pastu! | Please send an e-mail!
+printeris | printer | 🖨️ | m | pl=printeri | Printeris nestrādā. | The printer is not working.
+klaviatūra | keyboard | ⌨️ | f | pl=klaviatūras | Mana klaviatūra ir melna. | My keyboard is black.
+ekrāns | screen | 🖥️ | m | pl=ekrāni | Ekrāns ir liels. | The screen is big.
+parole | password | 🔐 | f | pl=paroles | Es aizmirsu paroli. | I forgot the password.
+mājaslapa | website | 🌐 | f | pl=mājaslapas | Mēs veidojam mājaslapu. | We are making a website.
+sūtīt | to send | 📤 | v | sūtu, sūti, sūta | Es sūtu e-pastu. | I am sending an e-mail.
+saņemt | to receive | 📥 | v | saņemu, saņem, saņem | Viņa saņem algu piektdien. | She gets her salary on Friday.
+paraksts | signature | ✍️ | m | pl=paraksti | Šeit vajag parakstu. | A signature is needed here.
+problēma | problem | ⚠️ | f | pl=problēmas | Mums ir maza problēma. | We have a small problem.
+ideja | idea | 💡 | f | pl=idejas | Tā ir lieliska ideja! | That is a great idea!
+## future | Mani plāni | My plans | 🚀
+sapnis | dream | 💫 | m | pl=sapņi | Mans sapnis ir māja pie jūras. | My dream is a house by the sea.
+nākotne | future | 🔮 | f | | Bērni ir mūsu nākotne. | Children are our future.
+mērķis | goal, aim | 🎯 | m | pl=mērķi | Mans mērķis ir runāt latviski. | My goal is to speak Latvian.
+cerēt | to hope | 🤞 | v | ceru, ceri, cer | Es ceru, ka rīt būs saule. | I hope that it will be sunny tomorrow.
+turpināt | to continue | ⏭️ | v | turpinu, turpini, turpina | Es turpinu mācīties. | I continue to study.
+kļūt | to become | 🦋 | v | kļūstu, kļūsti, kļūst | Viņa grib kļūt par ārsti. | She wants to become a doctor.
+mēģināt | to try | 🧗 | v | mēģinu, mēģini, mēģina | Mēģini vēlreiz! | Try again!
+pabeigt | to finish, to complete | ✔️ | v | pabeidzu, pabeidz, pabeidz | Es gribu pabeigt kursu. | I want to finish the course.
+gatavs | ready | 🏁 | adj | f=gatava | Vai tu esi gatavs? | Are you ready?
+lieliski | great, excellent | 🌟 | adv | | Lieliski! Tu labi runā latviski. | Excellent! You speak Latvian well.
+soli pa solim | step by step | 👣 | phr | | Mēs mācāmies soli pa solim. | We learn step by step.
+Latvijā | in Latvia | flag:lv | adv | | Es gribu dzīvot Latvijā. | I want to live in Latvia.

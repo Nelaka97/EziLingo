@@ -1,0 +1,79 @@
+## hobbies | Vaļasprieki | Hobbies | 🎣
+vaļasprieks | hobby | 🎯 | m | pl=vaļasprieki | Mans vaļasprieks ir mūzika. | My hobby is music.
+patikt | to like, to please | ❤️ | v | man patīk, tev patīk, viņam patīk | Man patīk ceļot. | I like travelling.
+spēlēt | to play (a game, an instrument) | 🎮 | v | spēlēju, spēlē, spēlē | Viņš spēlē ģitāru. | He plays the guitar.
+dziedāt | to sing | 🎤 | v | dziedu, dziedi, dzied | Latvieši daudz dzied. | Latvians sing a lot.
+dejot | to dance | 💃 | v | dejoju, dejo, dejo | Vai tu gribi dejot? | Do you want to dance?
+zīmēt | to draw | 🖍️ | v | zīmēju, zīmē, zīmē | Bērns zīmē ezīti. | The child is drawing a little hedgehog.
+makšķerēt | to fish | 🎣 | v | makšķerēju, makšķerē, makšķerē | Vectēvs makšķerē ezerā. | Grandfather is fishing in the lake.
+sēņot | to pick mushrooms | 🍄 | v | sēņoju, sēņo, sēņo | Rudenī mēs braucam sēņot. | In autumn we go mushroom picking.
+ogot | to pick berries | 🫐 | v | ogoju, ogo, ogo | Vecmāmiņai patīk ogot. | Grandmother likes picking berries.
+adīt | to knit | 🧶 | v | adu, adi, ada | Viņa ada cimdus. | She is knitting mittens.
+ceļot | to travel | 🌍 | v | ceļoju, ceļo, ceļo | Mēs daudz ceļojam. | We travel a lot.
+spēlēties | to play (children) | 🧸 | v | spēlējos, spēlējies, spēlējas | Bērni spēlējas dārzā. | The children are playing in the garden.
+## culture | Mūzika un māksla | Music and art | 🎨
+mūzika | music | 🎵 | f | | Man patīk latviešu mūzika. | I like Latvian music.
+dziesma | song | 🎶 | f | pl=dziesmas | Šī ir skaista dziesma. | This is a beautiful song.
+koris | choir | 🎼 | m | pl=kori | Mana māsa dzied korī. | My sister sings in a choir.
+koncerts | concert | 🎻 | m | pl=koncerti | Koncerts sākas septiņos. | The concert starts at seven.
+izstāde | exhibition | 🖼️ | f | pl=izstādes | Muzejā ir jauna izstāde. | There is a new exhibition at the museum.
+glezna | painting | 🖌️ | f | pl=gleznas | Glezna ir pie sienas. | The painting is on the wall.
+māksla | art | 🎨 | f | pl=mākslas | Vai tev patīk māksla? | Do you like art?
+filma | film | 🎞️ | f | pl=filmas | Tā bija laba filma. | It was a good film.
+opera | opera | 🎭 | f | pl=operas | Opera ir Rīgas centrā. | The opera is in the centre of Riga.
+izrāde | performance, show | 🎪 | f | pl=izrādes | Izrāde beidzas desmitos. | The performance ends at ten.
+ģitāra | guitar | 🎸 | f | pl=ģitāras | Man ir veca ģitāra. | I have an old guitar.
+klavieres | piano | 🎹 | f | | Anna spēlē klavieres. | Anna plays the piano.
+deja | dance | 🩰 | f | pl=dejas | Tā ir latviešu deja. | It is a Latvian dance.
+## months | Mēneši | Months | 🗓️
+janvāris | January | ⛄ | m | | Janvāris ir auksts mēnesis. | January is a cold month.
+februāris | February | ❄️ | m | | Februāris ir īss. | February is short.
+marts | March | 🌱 | m | | Martā sākas pavasaris. | Spring begins in March.
+aprīlis | April | 🌦️ | m | | Aprīlī bieži līst. | It often rains in April.
+maijs | May | 🌷 | m | | Maijā zied puķes. | Flowers bloom in May.
+jūnijs | June | 🌼 | m | | Jūnijā ir Jāņi. | Midsummer is in June.
+jūlijs | July | 🏖️ | m | | Jūlijā ir silts. | It is warm in July.
+augusts | August | 🌾 | m | | Augustā es braucu uz jūru. | In August I go to the sea.
+septembris | September | 🎒 | m | | Septembrī bērni iet skolā. | In September the children go to school.
+oktobris | October | 🍂 | m | | Oktobrī lapas ir dzeltenas. | In October the leaves are yellow.
+novembris | November | 🕯️ | m | | Novembrī ir Latvijas dzimšanas diena. | Latvia's birthday is in November.
+decembris | December | 🎄 | m | | Decembrī ir Ziemassvētki. | Christmas is in December.
+## seasons | Gadalaiki un svētki | Seasons and holidays | 🍁
+gadalaiks | season | 🔄 | m | pl=gadalaiki | Kāds ir tavs mīļākais gadalaiks? | What is your favourite season?
+pavasaris | spring | 🌸 | m | pl=pavasari | Pavasarī dzied putni. | In spring the birds sing.
+vasara | summer | ☀️ | f | pl=vasaras | Vasara Latvijā ir īsa. | Summer in Latvia is short.
+rudens | autumn | 🍁 | m | pl=rudeņi | Rudens ir krāsains. | Autumn is colourful.
+ziema | winter | ☃️ | f | pl=ziemas | Ziemā mēs slēpojam. | In winter we ski.
+svētki | holiday, celebration | 🎉 | m | | Šodien ir svētki! | Today is a holiday!
+Jāņi | Midsummer (23–24 June) | 🔥 | m | | Jāņos mēs dziedam un dejojam. | At Midsummer we sing and dance.
+Ziemassvētki | Christmas | 🎄 | m | | Priecīgus Ziemassvētkus! | Merry Christmas!
+Lieldienas | Easter | 🐣 | f | | Lieldienās mēs krāsojam olas. | At Easter we colour eggs.
+Jaunais gads | New Year | 🎆 | m | | Laimīgu Jauno gadu! | Happy New Year!
+apsveicu | congratulations | 🥳 | phr | | Apsveicu dzimšanas dienā! | Happy birthday!
+vaiņags | wreath | 💐 | m | pl=vaiņagi | Jāņos sievietes nēsā vaiņagus. | At Midsummer women wear wreaths.
+## plans | Ko darīsim? | Making plans | 📱
+brīvais laiks | free time | 🛋️ | m | | Ko tu dari brīvajā laikā? | What do you do in your free time?
+ballīte | party | 🎈 | f | pl=ballītes | Sestdien būs ballīte. | There will be a party on Saturday.
+ciemiņš | visitor, guest at home | 🚪 | m | pl=ciemiņi | Šovakar mums būs ciemiņi. | We will have guests tonight.
+tikšanās | meeting | 📅 | f | | Tikšanās ir divos. | The meeting is at two.
+aicināt | to invite | 💌 | v | aicinu, aicini, aicina | Es aicinu tevi uz kino. | I am inviting you to the cinema.
+plānot | to plan | 📋 | v | plānoju, plāno, plāno | Mēs plānojam ceļojumu. | We are planning a trip.
+varbūt | maybe | 🤷 | adv | | Varbūt rīt būs saule. | Maybe it will be sunny tomorrow.
+protams | of course | 😉 | phr | | Protams, es nākšu! | Of course I will come!
+šovakar | tonight, this evening | 🌙 | adv | | Ko tu dari šovakar? | What are you doing tonight?
+labprāt | gladly, with pleasure | 😊 | adv | | Es labprāt iešu uz koncertu. | I will gladly go to the concert.
+diemžēl | unfortunately | 😕 | adv | | Diemžēl es nevaru. | Unfortunately, I can't.
+kluss | quiet | 🤫 | adj | f=klusa | Bibliotēka ir klusa. | The library is quiet.
+## feelings | Jūtas un raksturs | Feelings and character | 😊
+priecīgs | happy, glad | 😄 | adj | f=priecīga | Bērns ir priecīgs. | The child is happy.
+bēdīgs | sad | 😢 | adj | f=bēdīga | Kāpēc tu esi bēdīgs? | Why are you sad?
+noguris | tired | 😩 | adj | f=nogurusi | Es šodien esmu noguris. | I am tired today.
+dusmīgs | angry | 😠 | adj | f=dusmīga | Kaimiņš ir dusmīgs. | The neighbour is angry.
+laimīgs | happy, lucky | 🥰 | adj | f=laimīga | Mēs esam laimīgi. | We are happy.
+jautrs | cheerful, fun | 🥳 | adj | f=jautra | Ballīte bija jautra. | The party was fun.
+mierīgs | calm | 😌 | adj | f=mierīga | Jūra šodien ir mierīga. | The sea is calm today.
+gudrs | clever | 🦉 | adj | f=gudra | Ezītis ir gudrs. | The little hedgehog is clever.
+draudzīgs | friendly | 🤗 | adj | f=draudzīga | Mūsu suns ir draudzīgs. | Our dog is friendly.
+mīlēt | to love | 💞 | v | mīlu, mīli, mīl | Es mīlu savu ģimeni. | I love my family.
+smieties | to laugh | 😂 | v | smejos, smejies, smejas | Bērni smejas. | The children are laughing.
+raudāt | to cry | 😭 | v | raudu, raudi, raud | Kāpēc bērns raud? | Why is the child crying?

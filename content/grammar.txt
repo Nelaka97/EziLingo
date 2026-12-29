@@ -1,0 +1,539 @@
+# g-but | 1 | Būt | To be | ✨
+big: One verb opens almost every first conversation. Learn its six forms and you can say who you are, where you are and what you do.
+part: Now | Each person has its own form, so Latvians can leave out es or tu. The form for viņš, viņa, viņi and viņas is always ir.
+table: Person | Yes | No
+row: es | esmu | neesmu
+row: tu | esi | neesi
+row: viņš, viņa, viņi | ir | nav
+row: mēs | esam | neesam
+row: jūs | esat | neesat
+ex: Es [esmu] students. | I am a student.
+ex: Viņa [nav] ārste. | She is not a doctor.
+part: Questions | Put Vai at the start to ask a yes or no question. The word order stays the same.
+ex: [Vai] tu esi no Rīgas? | Are you from Riga?
+part: My name is | Mani sauc means "they call me". The little word changes with the person: mani, tevi, viņu, mūs, jūs, viņus.
+ex: [Mani] sauc Nora. | My name is Nora.
+ex: Kā [jūs] sauc? | What is your name? (polite)
+q: Es ___ skolotājs. | esmu | esi, ir, esat | I am a teacher. | es goes with esmu.
+q: Mēs ___ mājās. | esam | esat, esmu, ir | We are at home. | mēs goes with esam.
+q: Vai tu ___ no Latvijas? | esi | esat, ir, esmu | Are you from Latvia? | tu goes with esi.
+q: Viņi ___ studenti. | ir | esam, esat, esi | They are students. | viņi always takes ir.
+q: Viņa ___ aktrise, viņa ir ārste. | nav | neesmu, neesi, neesat | She is not an actress, she is a doctor. | The negative of ir is nav.
+q: Vai jūs ___ Ozola kungs? | esat | esam, esi, esmu | Are you Mr Ozols? | Polite jūs goes with esat.
+q: Kā ___ sauc? – Mani sauc Ilze. | tevi | tu, tavs, tev | What is your name? – My name is Ilze. | With sauc you need the object form: tevi.
+q: ___ viņš ir pavārs? | Vai | Kas, Kur, Kā | Is he a cook? | Vai starts a yes or no question.
+# g-gender | 1 | Vīriešu un sieviešu dzimte | Masculine and feminine | 🧑‍🤝‍🧑
+big: Every Latvian noun is masculine or feminine, and the last letter usually tells you which. The same letter also shows you how to make the plural.
+part: Look at the last letter | Words in -s, -š, -is and -us are masculine. Words in -a and -e are feminine. A few feminine words end in -s, such as govs, nakts and pils.
+table: Gender | One | Many
+row: masculine | draug[s] | draug[i]
+row: masculine | brāl[is] | brāļ[i]
+row: feminine | mās[a] | mās[as]
+row: feminine | up[e] | up[es]
+part: Jobs come in pairs | A man is skolotājs and a woman is skolotāja. Change the ending and you have the other word.
+table: Man | Woman | English
+row: skolotāj[s] | skolotāj[a] | teacher
+row: ārst[s] | ārst[e] | doctor
+row: celtniek[s] | celtniec[e] | builder
+ex: Viņš ir skolotāj[s], un viņa ir skolotāj[a]. | He is a teacher and she is a teacher.
+ex: Viņi ir student[i]. | They are students.
+q: Pēteris ir ___. | ārsts | ārste, ārstes, ārsti | Pēteris is a doctor. | One man: the ending is -s.
+q: Ilze ir ___. | skolotāja | skolotājs, skolotāji, skolotājas | Ilze is a teacher. | One woman: the ending is -a.
+q: Anna un Līga ir ___. | studentes | studenti, studente, students | Anna and Līga are students. | Two women: -e becomes -es.
+q: Jānis un Anna ir ___. | studenti | studentes, students, studente | Jānis and Anna are students. | A mixed group takes the masculine plural -i.
+q: Man ir divi ___. | brāļi | brālis, brālim, brāli | I have two brothers. | brālis becomes brāļi: the l turns soft.
+q: Man ir divas ___. | māsas | māsa, māsu, māsi | I have two sisters. | -a becomes -as.
+q: Oskars ir ___. | pārdevējs | pārdevēja, pārdevēji, pārdevējas | Oskars is a shop assistant. | One man: -ējs.
+q: Mākslas muzejā strādā divi ___. | gidi | gids, gide, gidu | Two guides work at the art museum. | divi asks for the plural -i.
+# g-loc | 2 | Kur? Lokatīvs | Where? The place ending | 📍
+big: English says "in Riga" with an extra word. Latvian just stretches the last vowel: Rīga becomes Rīgā. That long ending means in, at or on.
+part: Make the ending long | Find the ending and swap it. You do not need a word for "in".
+table: Ending | Basic word | Where?
+row: -a | Rīg[a] | Rīg[ā]
+row: -e | up[e] | up[ē]
+row: -s | park[s] | park[ā]
+row: -is | skap[is] | skap[ī]
+row: -us | tirg[us] | tirg[ū]
+row: plural -i | lauk[i] | lauk[os]
+row: plural -as | māj[as] | māj[ās]
+ex: Es dzīvoju Rīg[ā]. | I live in Riga.
+ex: Mēs esam park[ā]. | We are in the park.
+part: Time uses it too | The same ending answers "when?" with months and seasons.
+ex: Vasar[ā] ir silts. | It is warm in summer.
+ex: Kursi sākas janvār[ī]. | The course starts in January.
+q: Laura dzīvo ___. | Liepājā | Liepāja, Liepājas, Liepāju | Laura lives in Liepāja. | Where? -a becomes long -ā.
+q: Viņš strādā ___. | slimnīcā | slimnīca, slimnīcu, slimnīcas | He works in a hospital. | Where? -a becomes -ā.
+q: Bērni ir ___. | parkā | parks, parku, parka | The children are in the park. | -s becomes -ā.
+q: Mētelis ir ___. | skapī | skapis, skapi, skapja | The coat is in the wardrobe. | -is becomes long -ī.
+q: Mēs iepērkamies ___. | tirgū | tirgus, tirgu, tirgum | We shop at the market. | -us becomes long -ū.
+q: Studenti ir ___. | universitātē | universitāte, universitāti, universitātes | The students are at the university. | -e becomes long -ē.
+q: Mana vecmāmiņa dzīvo ___. | laukos | lauki, laukus, lauku | My grandmother lives in the countryside. | lauki is plural, so the ending is -os.
+q: Mans dēls ir ___. | skolā | skola, skolu, skolas | My son is at school. | -a becomes -ā.
+# g-live | 2 | Dzīvot, strādāt, runāt | I live, I work, I speak | 🗣️
+big: Three useful verbs follow one simple pattern. Add -ju for "I" and take everything off for "you" and "he". With no you can also say where you come from.
+part: The endings | Drop -t from the dictionary form. Then add the ending for the person.
+table: Person | dzīvot | strādāt | runāt
+row: es | dzīvo[ju] | strādā[ju] | runā[ju]
+row: tu | dzīvo | strādā | runā
+row: viņš, viņa, viņi | dzīvo | strādā | runā
+row: mēs | dzīvo[jam] | strādā[jam] | runā[jam]
+row: jūs | dzīvo[jat] | strādā[jat] | runā[jat]
+ex: Es strādā[ju] bankā. | I work in a bank.
+part: Saying no | Put ne- in front of the verb and write it as one word.
+ex: Es [ne]runāju krieviski. | I do not speak Russian.
+part: Where from? | After no, a feminine -a becomes -as, and a masculine -s becomes -a.
+ex: Es esmu no Latvij[as]. | I am from Latvia.
+ex: Viņš nāk no veikal[a]. | He is coming from the shop.
+q: Es ___ Rīgā. | dzīvoju | dzīvo, dzīvojam, dzīvojat | I live in Riga. | es takes -ju.
+q: Vai tu ___ latviski? | runā | runāju, runājam, runājat | Do you speak Latvian? | tu has no ending here.
+q: Mēs ___ birojā. | strādājam | strādājat, strādā, strādāju | We work in an office. | mēs takes -jam.
+q: Kur jūs ___? | dzīvojat | dzīvojam, dzīvoju, dzīvo | Where do you live? | jūs takes -jat.
+q: Mana māsa ___ skolā. | strādā | strādāju, strādājat, strādājam | My sister works at a school. | "She" has no ending here.
+q: Oksana ir no ___. | Ukrainas | Ukraina, Ukrainā, Ukrainu | Oksana is from Ukraine. | After no, -a becomes -as.
+q: Es ___ angliski. Es runāju latviski. | nerunāju | nerunā, nerunājam, nerunājat | I do not speak English. I speak Latvian. | ne- plus the es form.
+q: Mans draugs ir no ___. | Somijas | Somijā, Somija, Somiju | My friend is from Finland. | After no, -a becomes -as.
+# g-acc | 3 | Ko tu redzi? Akuzatīvs | What do you see? The object ending | 👀
+big: When something happens to a thing (you see it, buy it, read it), its ending changes. For most words that ending is simply -u or -i.
+part: One thing | Words with -a and -s both take -u. Words with -e and -is both take -i.
+table: Ending | Basic word | I see ...
+row: -a | māj[a] | māj[u]
+row: -s | park[s] | park[u]
+row: -e | up[e] | up[i]
+row: -is | brāl[is] | brāl[i]
+ex: Es redzu baznīc[u]. | I see a church.
+ex: Viņa lasa avīz[i]. | She is reading a newspaper.
+part: Many things | Masculine plural -i becomes -us. Feminine plural does not change at all.
+ex: Es redzu kok[us] un puķ[es]. | I see trees and flowers.
+part: Uz means "to" with this ending | Use uz and the object ending to say where you are going.
+ex: Mēs ejam uz teātr[i]. | We are going to the theatre.
+q: Es redzu ___. | jūru | jūra, jūrā, jūrai | I see the sea. | Object: -a becomes -u.
+q: Tūristi apmeklē ___. | muzeju | muzejs, muzejā, muzeji | Tourists visit the museum. | Object: -s becomes -u.
+q: Viņš lasa ___. | grāmatu | grāmata, grāmatā, grāmatai | He is reading a book. | Object: -a becomes -u.
+q: Es fotografēju ___. | upi | upe, upē, upei | I am photographing the river. | Object: -e becomes -i.
+q: Vai tu redzi ___? | kaķi | kaķis, kaķim, kaķī | Do you see the cat? | Object: -is becomes -i.
+q: Mēs ejam uz ___. | parku | parks, parkā, parkam | We are going to the park. | uz (to) takes the object ending.
+q: Mežā es redzu ___. | putnus | putni, putniem, putnos | I see birds in the forest. | Plural object: -i becomes -us.
+q: Vakarā es satieku ___. | draugu | draugs, draugam, draugā | In the evening I am meeting a friend. | Object: -s becomes -u.
+# g-adj | 3 | Liels suns, liela māja | Describing words match | 🎨
+big: A describing word copies the noun next to it. If the noun is feminine, the adjective is feminine. If there are many, the adjective is plural too.
+part: Four forms | Think of four boxes: one or many, masculine or feminine.
+table: Number | Masculine | Feminine
+row: one | liel[s] suns | liel[a] māja
+row: many | liel[i] suņi | liel[as] mājas
+ex: Man ir meln[s] kaķis. | I have a black cat.
+ex: Tā ir vec[a] baznīca. | That is an old church.
+ex: Koki ir zaļ[i]. | The trees are green.
+part: Kāds? Kāda? | Ask "what is it like?" with kāds for masculine words and kāda for feminine words.
+ex: [Kāda] ir tava mašīna? – Sarkana. | What is your car like? – Red.
+q: Rīga ir ___ pilsēta. | liela | liels, lieli, lielas | Riga is a big city. | pilsēta is feminine, one: -a.
+q: Man ir ___ suns. | mazs | maza, mazi, mazas | I have a small dog. | suns is masculine, one: -s.
+q: Puķes ir ___. | skaistas | skaists, skaista, skaisti | The flowers are beautiful. | puķes: feminine, many: -as.
+q: Koki ir ___. | augsti | augsts, augsta, augstas | The trees are tall. | koki: masculine, many: -i.
+q: Jūra ir ___. | zila | zils, zili, zilas | The sea is blue. | jūra is feminine: -a.
+q: Šis ir ___ muzejs. | interesants | interesanta, interesanti, interesantas | This is an interesting museum. | muzejs is masculine: -s.
+q: Tomāti ir ___. | sarkani | sarkans, sarkana, sarkanas | The tomatoes are red. | tomāti: masculine, many: -i.
+q: ___ ir tava māja? | Kāda | Kāds, Kādi, Kādas | What is your house like? | māja is feminine: kāda.
+# g-have | 4 | Man ir | I have | 🎁
+big: Latvian has no everyday verb for "to have". You say "to me is": Man ir suns. The owner takes a special "to whom" form, and the thing stays as it is.
+part: To me, to you | These small words come back all the time, so learn them by heart.
+table: Who | To whom | I have ...
+row: es | man | man ir
+row: tu | tev | tev ir
+row: viņš | viņam | viņam ir
+row: viņa | viņai | viņai ir
+row: mēs | mums | mums ir
+row: jūs | jums | jums ir
+row: viņi | viņiem | viņiem ir
+ex: [Man] ir brālis. | I have a brother.
+ex: Vai [jums] ir bērni? | Do you have children?
+part: Names and people | A masculine -s becomes -am, -is becomes -im, a feminine -a becomes -ai and -e becomes -ei.
+ex: Ann[ai] ir kaķis. | Anna has a cat.
+ex: Tēv[am] ir jauna mašīna. | Father has a new car.
+part: Age | Age uses the same pattern: "to me are thirty years".
+ex: [Man] ir trīsdesmit gadu. | I am thirty years old.
+q: ___ ir divi bērni. | Man | Es, Mani, Mans | I have two children. | "To me is": man ir.
+q: Vai ___ ir suns? | tev | tu, tevi, tavs | Do you have a dog? | tu becomes tev.
+q: ___ ir liela ģimene. | Mums | Mēs, Mūs, Mūsu | We have a big family. | mēs becomes mums.
+q: ___ ir astoņi gadi. | Viņai | Viņa, Viņu, Viņas | She is eight years old. | Age uses "to her": viņai.
+q: ___ ir jauns dators. | Brālim | Brālis, Brāli, Brāļa | My brother has a new computer. | brālis becomes brālim.
+q: ___ ir divas māsas. | Laurai | Laura, Lauru, Lauras | Laura has two sisters. | Laura becomes Laurai.
+q: Vai ___ ir brīvs dzīvoklis? | jums | jūs, jūsu, jūsējais | Do you have a free flat? | jūs becomes jums.
+q: ___ ir maza istaba. | Viņam | Viņš, Viņu, Viņa | He has a small room. | viņš becomes viņam.
+# g-gen | 4 | Zem galda, pie loga | Whose? Under what? | 🗝️
+big: One ending does two jobs. It shows who owns something (Annas māja, Anna's house) and it follows small place words such as pie, zem and aiz.
+part: The ending | Feminine words add -s. Masculine -s becomes -a.
+table: Ending | Basic word | of ...
+row: -a | mamm[a] | mamm[as]
+row: -e | virtuv[e] | virtuv[es]
+row: -s | tēv[s] | tēv[a]
+row: -is | brāl[is] | brāļ[a]
+ex: Šī ir tēv[a] mašīna. | This is father's car.
+ex: Ann[as] istaba ir maza. | Anna's room is small.
+part: Place words | pie (by), zem (under), aiz (behind), uz (on) and no (from) all take this ending.
+ex: Kaķis guļ zem gald[a]. | The cat is sleeping under the table.
+ex: Grāmata ir uz gult[as]. | The book is on the bed.
+q: Suns guļ zem ___. | galda | galds, galdu, galdā | The dog is sleeping under the table. | After zem, -s becomes -a.
+q: Krēsls ir pie ___. | loga | logs, logu, logam | The chair is by the window. | After pie, -s becomes -a.
+q: Šī ir ___ soma. | mammas | mamma, mammai, mammu | This is mum's bag. | Owner: -a becomes -as.
+q: Dārzs ir aiz ___. | mājas | māja, māju, mājā | The garden is behind the house. | After aiz, -a becomes -as.
+q: Telefons ir uz ___. | gultas | gultā, gulta, gultai | The phone is on the bed. | uz meaning "on": -a becomes -as.
+q: Tas ir mana ___ dators. | brāļa | brālis, brālim, brāli | That is my brother's computer. | brālis becomes brāļa, with a soft ļ.
+q: Lampa ir uz ___. | plaukta | plaukts, plauktā, plauktam | The lamp is on the shelf. | uz meaning "on": -s becomes -a.
+q: ___ vārds ir Pēteris. | Tēva | Tēvs, Tēvam, Tēvu | Father's name is Pēteris. | Owner: -s becomes -a.
+# g-transport | 5 | Uz darbu ar autobusu | To work by bus | 🚌
+big: One sentence frame takes you everywhere: braucu + uz + place + ar + transport. Both the place and the transport take the same object ending.
+part: The frame | uz means "to" and ar means "by" or "with".
+ex: Es braucu [uz] darb[u] [ar] autobus[u]. | I go to work by bus.
+ex: Mēs braucam [uz] Siguld[u] [ar] vilcien[u]. | We are going to Sigulda by train.
+part: Iet or braukt? | Use iet when you walk and braukt when you ride or drive. Use lidot for planes.
+table: Person | iet | braukt | lidot
+row: es | eju | braucu | lidoju
+row: tu | ej | brauc | lido
+row: viņš, viņa, viņi | iet | brauc | lido
+row: mēs | ejam | braucam | lidojam
+row: jūs | ejat | braucat | lidojat
+ex: Es [eju] uz skolu kājām. | I walk to school.
+part: Uz has two meanings | uz + object ending means "to". uz + of-ending means "on".
+ex: Es eju uz tirg[u]. | I am going to the market.
+ex: Atslēga ir uz gald[a]. | The key is on the table.
+q: Es braucu uz darbu ar ___. | vilcienu | vilciens, vilcienā, vilciena | I go to work by train. | ar takes the object ending.
+q: Viņa brauc uz ___ ar autobusu. | Cēsīm | Cēsis, Cēsīs, Cēsu | She is going to Cēsis by bus. | Cēsis is plural, so after uz it is Cēsīm.
+q: Mēs ___ uz Romu ar lidmašīnu. | lidojam | ejam, lidoju, lido | We are flying to Rome by plane. | mēs + plane: lidojam.
+q: Bērni ___ uz skolu kājām. | iet | brauc, eju, ejat | The children go to school on foot. | On foot is iet.
+q: Vai jūs braucat ar ___? | mašīnu | mašīna, mašīnā, mašīnas | Are you going by car? | ar takes the object ending.
+q: Es ___ uz Jūrmalu ar velosipēdu. | braucu | eju, brauc, lidoju | I am going to Jūrmala by bicycle. | A bicycle is a vehicle: braukt.
+q: Vai šis tramvajs brauc uz ___? | centru | centrs, centrā, centra | Does this tram go to the centre? | uz (to) takes the object ending.
+q: Kaķis sēž uz ___. | krēsla | krēslu, krēsls, krēslam | The cat is sitting on the chair. | uz meaning "on" takes -a.
+# g-ordinal | 5 | Pirmais, otrais, trešais | First, second, third | 🥇
+big: Buses, floors, dates and lessons are all "the fourth" or "the tenth" in Latvian. These number words end in -ais for masculine and -ā for feminine.
+part: Two endings | Match the noun, just like other describing words.
+table: Number | Masculine | Feminine
+row: 1. | pirm[ais] | pirm[ā]
+row: 2. | otr[ais] | otr[ā]
+row: 3. | treš[ais] | treš[ā]
+row: 4. | ceturt[ais] | ceturt[ā]
+row: 5. | piekt[ais] | piekt[ā]
+row: 10. | desmit[ais] | desmit[ā]
+ex: Tas ir piekt[ais] autobuss. | That is the number five bus.
+ex: Šī ir pirm[ā] pietura. | This is the first stop.
+part: On the floor, by the bus | "On the third floor" ends in -ajā. "By the third bus" ends in -o.
+ex: Es dzīvoju treš[ajā] stāvā. | I live on the third floor.
+ex: Brauciet ar sest[o] tramvaju! | Take the number six tram!
+q: Tas ir ___ autobuss. | ceturtais | ceturtā, četri, ceturto | That is the number four bus. | autobuss is masculine: -ais.
+q: Šī ir ___ pietura. | otrā | otrais, divi, otro | This is the second stop. | pietura is feminine: -ā.
+q: Mans birojs ir ___ stāvā. | piektajā | piektais, pieci, piekto | My office is on the fifth floor. | On a floor: -ajā.
+q: Es braucu ar ___ tramvaju. | trešo | trešais, trīs, trešajā | I take the number three tram. | After ar: -o.
+q: Pirmdiena ir ___ diena. | pirmā | pirmais, viens, pirmo | Monday is the first day. | diena is feminine: -ā.
+q: Lasiet ___ lappusi! | desmito | desmitā, desmit, desmitais | Read page ten! | Object: -o.
+q: Mēs dzīvojam ___ stāvā. | pirmajā | pirmais, pirmo, viens | We live on the first floor. | On a floor: -ajā.
+q: Šis ir mans ___ kurss. | otrais | otrā, divi, otrajā | This is my second course. | kurss is masculine: -ais.
+# g-time | 6 | Cik ir pulkstenis? | What time is it? | 🕰️
+big: Telling the time needs only the numbers you know. The surprise is half past: Latvian looks ahead, so 6:30 is pusseptiņi, half of the seventh hour.
+part: What time is it? | Start with Pulkstenis ir. For minutes, join them with un.
+table: Clock | Latvian
+row: 7:00 | Pulkstenis ir septiņi.
+row: 7:10 | Pulkstenis ir septiņi un desmit minūtes.
+row: 7:30 | Pulkstenis ir pusastoņi.
+ex: Pulkstenis ir trīs. | It is three o'clock.
+ex: Pulkstenis ir [pus]deviņi. | It is half past eight.
+part: At what time? | "At seven" ends in -os: septiņos. "At one" is vienos and "at three" is trijos.
+table: It is ... | At ...
+row: divi | div[os]
+row: trīs | trij[os]
+row: seši | seš[os]
+row: pusastoņi | pusastoņ[os]
+row: desmit | desmit[os]
+ex: Es ceļos septiņ[os]. | I get up at seven.
+part: On what day? | Use the day with -dien: pirmdien, otrdien, svētdien.
+ex: Tiekamies [sestdien] divos! | Let's meet on Saturday at two!
+q: Es ceļos ___. | sešos | seši, sešus, sešas | I get up at six. | At what time? -os.
+q: 8:30 = Pulkstenis ir ___. | pusdeviņi | pusastoņi, deviņi, pusdeviņos | It is half past eight. | Half looks ahead to nine: pusdeviņi.
+q: Koncerts sākas ___. | septiņos | septiņi, septiņas, septiņus | The concert starts at seven. | At what time? -os.
+q: 5:00 = Pulkstenis ir ___. | pieci | piecos, piecas, piecus | It is five o'clock. | Just the number: pieci.
+q: Tikšanās ir ___. | divos | divi, divas, divus | The meeting is at two. | At what time? divos.
+q: Es strādāju no ___ līdz piektdienai. | pirmdienas | pirmdiena, pirmdienā, pirmdienu | I work from Monday to Friday. | After no: -a becomes -as.
+q: ___ mēs braucam uz jūru. | Sestdien | Sestdiena, Sestdienas, Sestais | On Saturday we are going to the sea. | On a day: sestdien.
+q: 6:30 = Pulkstenis ir ___. | pusseptiņi | pusseši, seši, pusseptiņos | It is half past six. | Half looks ahead to seven: pusseptiņi.
+# g-reflexive | 6 | Mazgāju un mazgājos | Three kinds of verbs | 🪥
+big: Verbs come in families. Some say -u and -am (es ēdu), some say -u and -ām (es lasu), and verbs in -ties end in -os because you do them to yourself.
+part: Short verbs | These have short endings, and the middle often changes.
+table: Person | ēst | dzert | lasīt
+row: es | ēd[u] | dzer[u] | las[u]
+row: tu | ēd | dzer | las[i]
+row: viņš, viņa, viņi | ēd | dzer | las[a]
+row: mēs | ēd[am] | dzer[am] | las[ām]
+row: jūs | ēd[at] | dzer[at] | las[āt]
+ex: No rīta es dzer[u] kafiju. | In the morning I drink coffee.
+part: Verbs in -ties | The action comes back to you: mazgāt (to wash something), mazgāties (to wash yourself).
+table: Person | celties | mazgāties | mācīties
+row: es | ceļ[os] | mazgāj[os] | māc[os]
+row: tu | cel[ies] | mazgāj[ies] | māc[ies]
+row: viņš, viņa, viņi | ceļ[as] | mazgāj[as] | māc[ās]
+row: mēs | ceļ[amies] | mazgāj[amies] | māc[āmies]
+row: jūs | ceļ[aties] | mazgāj[aties] | māc[āties]
+ex: Es mazgāj[u] traukus. | I am washing the dishes.
+ex: Es mazgāj[os] vannasistabā. | I am washing in the bathroom.
+q: Es ___ septiņos. | ceļos | celies, ceļas, ceļamies | I get up at seven. | es with -ties verbs: -os.
+q: Mēs ___ latviski. | mācāmies | mācās, mācos, mācāties | We are learning Latvian. | mēs: -āmies.
+q: Viņš ___ avīzi. | lasa | lasu, lasi, lasām | He is reading a newspaper. | lasīt: viņš lasa.
+q: Ko tu ___ brokastīs? | ēd | ēdu, ēdam, ēdat | What do you eat for breakfast? | ēst: tu ēd.
+q: Mēs ___ tēju. | dzeram | dzeru, dzer, dzerat | We are drinking tea. | mēs: -am.
+q: Bērni ___ vannasistabā. | mazgājas | mazgājos, mazgājies, mazgājamies | The children are washing in the bathroom. | viņi: -as.
+q: Es ___ traukus. | mazgāju | mazgājos, mazgājas, mazgājam | I am washing the dishes. | You wash something, so no -ties: mazgāju.
+q: Vai jūs ___ grāmatas? | lasāt | lasa, lasām, lasu | Do you read books? | jūs: -āt.
+# g-amount | 7 | Kilograms ābolu | A kilo of apples | ⚖️
+big: After an amount, Latvian uses the "of" ending. It works after kilograms, glass, daudz (many) and also when there is none of something.
+part: One thing or stuff | Milk, bread and tea stay singular: -s becomes -a, and -a becomes -as.
+ex: Litrs pien[a], lūdzu! | A litre of milk, please!
+ex: Glāze sul[as], lūdzu! | A glass of juice, please!
+part: Many things | Apples and eggs are plural. Nearly all of them end in -u.
+table: Many | A kilo of ...
+row: āboli | ābol[u]
+row: banāni | banān[u]
+row: tomāti | tomāt[u]
+row: olas | ol[u]
+row: kartupeļi | kartupeļ[u]
+ex: Kilograms ābol[u] maksā divus eiro. | A kilo of apples costs two euros.
+part: Many and few | daudz (many), maz (few) and cik (how many) work the same way.
+ex: Tirgū ir daudz cilvēk[u]. | There are many people at the market.
+q: Vienu litru ___, lūdzu! | piena | piens, pienu, pienam | One litre of milk, please! | After an amount: -s becomes -a.
+q: Kilograms ___ maksā trīs eiro. | tomātu | tomāti, tomāts, tomātus | A kilogram of tomatoes costs three euros. | Many things: -u.
+q: Man ir daudz ___. | draugu | draugi, draugus, draugs | I have many friends. | After daudz: -u.
+q: Es gribu glāzi ___. | ūdens | ūdenim, ūdenī, ūdeņi | I want a glass of water. | ūdens keeps the same form here.
+q: Tasi ___, lūdzu! | tējas | tēja, tēju, tējai | A cup of tea, please! | After an amount: -a becomes -as.
+q: Cik ___ tev ir? | grāmatu | grāmatas, grāmata, grāmatām | How many books do you have? | After cik: -u.
+q: Kilograms ___, lūdzu! | banānu | banāni, banāns, banāniem | A kilogram of bananas, please! | Many things: -u.
+q: Pudele ___ ir uz galda. | sulas | sula, sulu, sulai | A bottle of juice is on the table. | After an amount: -a becomes -as.
+# g-need | 7 | Man vajag šo! | I need this one! | 👉
+big: Two tools make shopping easy. Man vajag means "I need", and šis or tas lets you point at things: this one here, that one there.
+part: I need | Use man, tev, viņam with vajag. The thing you need takes the object ending.
+ex: Man vajag jaun[u] mētel[i]. | I need a new coat.
+ex: Vai jums vajag maisiņ[u]? | Do you need a bag?
+part: This and that | šis is near you and tas is further away. They match the noun.
+table: Which | Masculine | Feminine
+row: this | šis krekls | šī kleita
+row: that | tas krekls | tā kleita
+row: these | šie krekli | šīs kleitas
+row: those | tie krekli | tās kleitas
+ex: Cik maksā [šis] krekls? | How much does this shirt cost?
+ex: [Šī] kleita ir skaista. | This dress is beautiful.
+part: Too big, too small | Put par in front of the adjective: par lielu, par mazu.
+ex: Šis krekls man ir [par mazu]. | This shirt is too small for me.
+q: ___ vajag jaunas kurpes. | Man | Es, Mans, Mani | I need new shoes. | vajag goes with man.
+q: Cik maksā ___ kleita? | šī | šis, šie, šo | How much does this dress cost? | kleita is feminine: šī.
+q: ___ krekls ir par lielu. | Šis | Šī, Šīs, Šie | This shirt is too big. | krekls is masculine: šis.
+q: ___ zābaki ir dārgi. | Šie | Šis, Šī, Šīs | These boots are expensive. | zābaki: masculine, many: šie.
+q: Man vajag siltu ___. | cepuri | cepure, cepurei, cepures | I need a warm hat. | The thing you need: -e becomes -i.
+q: ___ kurpes ir skaistas. | Tās | Tie, Tas, Tā | Those shoes are beautiful. | kurpes: feminine, many: tās.
+q: Vai ___ vajag čeku? | jums | jūs, jūsu, jūsos | Do you need a receipt? | vajag goes with jums.
+q: Šīs bikses ir ___ garām. | par | pa, pie, pēc | These trousers are too long. | "Too" is par.
+# g-taste | 8 | Man garšo | I like this food | 😋
+big: To say you like a food, turn the sentence round: "to me tastes good soup". The person takes the man, tev, viņam form and the food stays in its basic form.
+part: The frame | garšo never changes. It is the same for one soup or many pancakes.
+ex: [Man] garšo zupa. | I like soup.
+ex: [Bērniem] garšo pankūkas. | The children like pancakes.
+part: Saying no | Add ne- to garšo.
+ex: Viņai [ne]garšo zivs. | She does not like fish.
+part: Asking | Ask with Vai or with Kas.
+ex: Kas [tev] garšo? | What food do you like?
+ex: Vai [jums] garšo siers? | Do you like cheese?
+q: ___ garšo šokolāde. | Man | Es, Mani, Mans | I like chocolate. | To me tastes: man.
+q: Vai ___ garšo rupjmaize? | tev | tu, tevi, tavs | Do you like rye bread? | tu becomes tev.
+q: Man garšo ___. | siers | sieru, siera, sieram | I like cheese. | The food stays in its basic form.
+q: Viņam ___ gaļa. Viņš ir veģetārietis. | negaršo | garšo, negaršoju, nav | He does not like meat. He is a vegetarian. | ne- plus garšo.
+q: ___ garšo saldējums. | Bērniem | Bērni, Bērnus, Bērnu | The children like ice cream. | Many people: -iem.
+q: Man garšo ___. | pankūkas | pankūku, pankūkām, pankūkās | I like pancakes. | The food stays in its basic form.
+q: ___ garšo kafija bez cukura. | Mums | Mēs, Mūs, Mūsu | We like coffee without sugar. | mēs becomes mums.
+q: Kas ___ garšo? | jums | jūs, jūsu, jūsos | What food do you like? | jūs becomes jums.
+# g-with | 8 | Ar cukuru, bez cukura | With and without | ☕
+big: Small words decide the ending of the next word. Learn each one together with its partner ending and most of Latvian grammar falls into place.
+part: Two teams | One team takes the object ending. The other team takes the of-ending.
+table: Team | Words | Example
+row: object ending | ar, par, uz (to), pa | ar cukur[u]
+row: of-ending | bez, no, pie, zem, aiz, uz (on) | bez cukur[a]
+ex: Tēja [ar] citron[u], lūdzu! | Tea with lemon, please!
+ex: Kafija [bez] pien[a], lūdzu! | Coffee without milk, please!
+part: The happy rule for plurals | When the next word is plural, every one of these words takes the same ending: -iem or -ām.
+ex: Pankūkas ar og[ām]. | Pancakes with berries.
+ex: Zupa bez burkān[iem]. | Soup without carrots.
+q: Tēja ar ___, lūdzu! | medu | medus, medum, medū | Tea with honey, please! | ar takes the object ending: medu.
+q: Kafija bez ___, lūdzu! | cukura | cukurs, cukuru, cukuram | Coffee without sugar, please! | bez: -s becomes -a.
+q: Maize ar ___. | sieru | siers, siera, sierā | Bread with cheese. | ar: -s becomes -u.
+q: Zupa bez ___. | gaļas | gaļa, gaļu, gaļā | Soup without meat. | bez: -a becomes -as.
+q: Rīsi ar ___. | dārzeņiem | dārzeņi, dārzeņus, dārzeņos | Rice with vegetables. | Plural after ar: -iem.
+q: Pankūkas ar ___. | ievārījumu | ievārījums, ievārījuma, ievārījumam | Pancakes with jam. | ar: -s becomes -u.
+q: Es ēdu zupu ar ___. | karoti | karote, karotes, karotei | I eat soup with a spoon. | ar: -e becomes -i.
+q: Es dzīvoju kopā ar ___. | draugiem | draugi, draugus, draugos | I live together with friends. | Plural after ar: -iem.
+# g-like | 9 | Man patīk ceļot | I like travelling | ❤️
+big: Man patīk works exactly like man garšo, but for everything that is not food. After it you can put a thing or a whole action.
+part: Things | The thing stays in its basic form, because it is the thing that pleases you.
+ex: Man patīk [mūzika]. | I like music.
+ex: Vai tev patīk šī [filma]? | Do you like this film?
+part: Actions | Use the dictionary form of the verb, the one with -t or -ties.
+ex: Man patīk [dziedāt]. | I like singing.
+ex: Annai patīk [mācīties]. | Anna likes studying.
+part: Food or fun? | Use garšo for taste and patīk for everything else.
+table: English | Latvian
+row: I like honey. | Man garšo medus.
+row: I like winter. | Man patīk ziema.
+q: Man patīk ___. | dejot | dejoju, dejo, dejojam | I like dancing. | After patīk use the dictionary form.
+q: ___ patīk hokejs. | Viņam | Viņš, Viņu, Viņa | He likes ice hockey. | To him pleases: viņam.
+q: Man ___ šī dziesma. | patīk | garšo, patikt, esmu | I like this song. | A song is not food: patīk.
+q: Man ___ āboli. | garšo | patikt, garšot, ēdu | I like apples. | Food and taste: garšo.
+q: Vai tev patīk ___? | ceļot | ceļo, ceļoju, ceļojat | Do you like travelling? | After patīk use the dictionary form.
+q: Bērniem patīk ___ ārā. | spēlēties | spēlējas, spēlējos, spēlējies | Children like playing outside. | The dictionary form ends in -ties.
+q: ___ patīk lasīt. | Mammai | Mamma, Mammu, Mammas | Mum likes reading. | mamma becomes mammai.
+q: Mums ___ aukstas ziemas. | nepatīk | nepatikt, negaršo, neesam | We do not like cold winters. | ne- plus patīk.
+# g-past | 9 | Vakar es biju... | Talking about yesterday | ⏪
+big: The past is friendlier than the present. Nearly every verb takes the same endings: -u, -i, -a, -ām, -āt. Learn them once and use them everywhere.
+part: Būt in the past | Start with the most useful one.
+table: Person | būt | strādāt | braukt
+row: es | bij[u] | strādāj[u] | brauc[u]
+row: tu | bij[i] | strādāj[i] | brauc[i]
+row: viņš, viņa, viņi | bij[a] | strādāj[a] | brauc[a]
+row: mēs | bij[ām] | strādāj[ām] | brauc[ām]
+row: jūs | bij[āt] | strādāj[āt] | brauc[āt]
+ex: Vakar mēs bij[ām] teātrī. | Yesterday we were at the theatre.
+ex: Viņa strādāj[a] bankā. | She worked in a bank.
+part: Verbs that change inside | A few common ones simply have to be learned.
+table: Now | Yesterday | English
+row: es eju | es gāju | I go, I went
+row: es redzu | es redzēju | I see, I saw
+row: es pērku | es pirku | I buy, I bought
+row: es dzeru | es dzēru | I drink, I drank
+ex: Vakar es [gāju] uz kino. | Yesterday I went to the cinema.
+q: Vakar es ___ mājās. | biju | esmu, būšu, bija | Yesterday I was at home. | es in the past: biju.
+q: Vakar mēs ___ koncertā. | bijām | esam, būsim, bijāt | Yesterday we were at a concert. | mēs in the past: bijām.
+q: Agrāk viņa ___ skolā. | strādāja | strādā, strādās, strādāju | She used to work at a school. | viņa in the past: -ja.
+q: Vai tu vakar ___ darbā? | biji | esi, būsi, bija | Were you at work yesterday? | tu in the past: biji.
+q: Vakar es ___ uz teātri. | gāju | eju, iešu, gāja | Yesterday I went to the theatre. | iet: eju now, gāju yesterday.
+q: Viņi vakar ___ uz Rīgu. | brauca | brauc, brauks, braucu | They went to Riga yesterday. | viņi in the past: -a.
+q: Filma ___ ļoti laba. | bija | biji, biju, bijām | The film was very good. | It was: bija.
+q: Vakar jūs ___ dejas skolotāju. | satikāt | satiekat, satiksiet, satiku | Yesterday you met the dance teacher. | jūs in the past: -āt.
+# g-modal | 10 | Gribu, varu, drīkstu | I want, I can, I may | 💪
+big: Three small verbs unlock hundreds of sentences. Say gribu (I want), varu (I can) or drīkstu (I may), then add any verb in its dictionary form.
+part: The endings | They follow the same pattern.
+table: Person | gribēt | varēt | drīkstēt
+row: es | grib[u] | var[u] | drīkst[u]
+row: tu | grib[i] | var[i] | drīkst[i]
+row: viņš, viņa, viņi | grib | var | drīkst
+row: mēs | grib[am] | var[am] | drīkst[am]
+row: jūs | grib[at] | var[at] | drīkst[at]
+ex: Es gribu [ceļot]. | I want to travel.
+ex: Vai jūs varat man [palīdzēt]? | Can you help me?
+part: May one? | Leave out the person to ask about rules in general.
+ex: Vai šeit [drīkst] sēdēt? | May one sit here?
+q: Es ___ braukt uz Kuldīgu. | gribu | grib, gribi, gribam | I want to go to Kuldīga. | es: gribu.
+q: Vai tu ___ man palīdzēt? | vari | varu, var, varat | Can you help me? | tu: vari.
+q: Mēs gribam ___ biļetes. | pirkt | pērkam, pērk, pirka | We want to buy tickets. | After gribēt use the dictionary form.
+q: Šeit ___ smēķēt. | nedrīkst | nedrīkstēt, nevari, nedrīksti | You may not smoke here. | A general rule: nedrīkst.
+q: Viņi ___ ceļot vasarā. | grib | gribu, gribat, gribi | They want to travel in summer. | viņi: grib.
+q: Es nevaru ___ savu pasi. | atrast | atrodu, atrod, atrada | I can't find my passport. | After varēt use the dictionary form.
+q: Vai jūs ___ runāt lēnāk? | varat | varam, var, varu | Can you speak more slowly? | jūs: varat.
+q: Vai šeit drīkst ___? | fotografēt | fotografē, fotografēju, fotografējam | May one take photos here? | After drīkst use the dictionary form.
+# g-future | 10 | Rīt es braukšu | Talking about tomorrow | ⏩
+big: The future has one clear sound: s. Listen for -šu when it is "I" and -s for nearly everyone else.
+part: Būt in the future | Learn this one first: it also makes weather forecasts.
+table: Person | būt | strādāt | braukt
+row: es | bū[šu] | strādā[šu] | brauk[šu]
+row: tu | bū[si] | strādā[si] | brauk[si]
+row: viņš, viņa, viņi | bū[s] | strādā[s] | brauk[s]
+row: mēs | bū[sim] | strādā[sim] | brauk[sim]
+row: jūs | bū[siet] | strādā[siet] | brauk[siet]
+ex: Rīt bū[s] silts. | It will be warm tomorrow.
+ex: Vasarā mēs brauk[sim] uz Igauniju. | In summer we will go to Estonia.
+part: From the dictionary form | Take off -t and add the ending: runāt, runāšu. The verb iet becomes iešu.
+ex: Es ie[šu] uz tirgu. | I will go to the market.
+q: Rīt es ___ mājās. | būšu | esmu, biju, būs | Tomorrow I will be at home. | es in the future: -šu.
+q: Rīt ___ lietus. | būs | bija, būsi, būšu | There will be rain tomorrow. | It will be: būs.
+q: Vasarā mēs ___ uz Liepāju. | brauksim | braucām, brauksiet, braukšu | In summer we will go to Liepāja. | mēs in the future: -sim.
+q: Vai tu rīt ___? | strādāsi | strādāji, strādāšu, strādās | Will you work tomorrow? | tu in the future: -si.
+q: Viņa nākamgad ___ universitātē. | studēs | studēja, studēšu, studēsi | She will study at university next year. | viņa in the future: -s.
+q: Es ___ uz veikalu pēc darba. | iešu | gāju, ies, iesi | I will go to the shop after work. | iet: es iešu.
+q: Kad jūs ___ mājās? | būsiet | bijāt, būsim, būsi | When will you be at home? | jūs in the future: -siet.
+q: Drīz es labi ___ latviski! | runāšu | runāju, runās, runāsi | Soon I will speak Latvian well! | es in the future: -šu.
+# g-hurts | 11 | Man sāp galva | My head hurts | 🤕
+big: You already know this pattern from man ir, man garšo and man patīk. Now use it at the doctor's: the person is "to whom" and the body part is the subject.
+part: What hurts? | sāp is the same for one thing or many.
+ex: [Man] sāp galva. | I have a headache.
+ex: [Viņam] sāp kājas. | His legs hurt.
+part: How do you feel? | The same frame works with silti (warm), auksti (cold), labi (well) and slikti (unwell).
+ex: Man ir [auksti]. | I am cold.
+ex: Vai jums ir [slikti]? | Do you feel unwell?
+part: All four together | One small word, four everyday sentences.
+table: Latvian | English
+row: Man ir bērns. | I have a child.
+row: Man garšo zupa. | I like soup.
+row: Man patīk sports. | I like sport.
+row: Man sāp zobs. | I have toothache.
+q: ___ sāp mugura. | Man | Es, Mani, Mana | My back hurts. | To me hurts: man.
+q: Kas ___ sāp? | jums | jūs, jūsu, jūsos | What hurts? | jūs becomes jums.
+q: Bērnam sāp ___. | vēders | vēderu, vēderā, vēdera | The child has a stomach ache. | The body part stays in its basic form.
+q: ___ sāp zobs. | Tētim | Tētis, Tēti, Tēta | Dad has toothache. | tētis becomes tētim.
+q: Man ir ___. Kur ir mana jaka? | auksti | auksts, auksta, aukstas | I am cold. Where is my jacket? | Feelings end in -i here: auksti.
+q: Viņai ___ kakls. | sāp | sāpēt, sāpu, ir | She has a sore throat. | sāp never changes here.
+q: ___ sāp kājas. | Vecmāmiņai | Vecmāmiņa, Vecmāmiņu, Vecmāmiņas | Grandmother's legs hurt. | -a becomes -ai.
+q: Man vajag ___ pret klepu. | zāles | zālēm, zālē, zāļu | I need medicine for a cough. | zāles: the plural object does not change.
+# g-command | 11 | Nāc! Lūdzu, sēdieties! | Asking people to do things | 📣
+big: To tell a friend what to do, use the tu form. For one person politely, or for several people, add -iet. Add lūdzu and it is always kind.
+part: To a friend | It usually sounds the same as the tu form in the present.
+table: Verb | To a friend | Polite or to many
+row: runāt | runā! | runā[jiet]!
+row: lasīt | lasi! | las[iet]!
+row: iet | ej! | ej[iet]!
+row: gaidīt | gaidi! | gaid[iet]!
+row: dot | dod! | dod[iet]!
+ex: Lūdzu, runā[jiet] lēnāk! | Please speak more slowly!
+ex: [Nāc] šurp! | Come here!
+part: Don't! | Put ne- in front.
+ex: [Ne]skrien! | Don't run!
+ex: [Ne]aizmirsti atslēgas! | Don't forget the keys!
+q: Lūdzu, ___ lēnāk! (jūs) | runājiet | runā, runāju, runājam | Please speak more slowly! | Polite: -jiet.
+q: Anna, ___ šurp! | nāc | nāciet, nāku, nākam | Anna, come here! | To one friend: nāc.
+q: ___ taisni un tad pa labi! (jūs) | Ejiet | Ej, Eju, Ejam | Go straight ahead and then right! | Polite: ejiet.
+q: Bērni, ___ rokas! | mazgājiet | mazgā, mazgāju, mazgājam | Children, wash your hands! | Several people: -jiet.
+q: Dace, ___ telefonu! | neaizmirsti | neaizmirstu, neaizmirst, aizmirsti | Dace, don't forget the phone! | ne- plus the tu form.
+q: Lūdzu, ___ tekstu! (jūs) | lasiet | lasi, lasu, lasām | Please read the text! | Polite: -iet.
+q: Lūdzu, ___ man karti! (tu) | dod | dodiet, dodu, dodam | Please give me the map! | To a friend: dod.
+q: Lūdzu, ___ piecas minūtes! (jūs) | gaidiet | gaidi, gaidu, gaidām | Please wait five minutes! | Polite: -iet.
+# g-no | 12 | Man nav laika | Saying no | 🚫
+big: Latvian says no twice and feels no shame. Put ne- on the verb, and if you use a word like nekad (never) or nekas (nothing), keep ne- on the verb as well.
+part: Ne- on the verb | Always one word. The only special one is ir, which becomes nav.
+ex: Es [ne]strādāju svētdien. | I don't work on Sunday.
+ex: Viņš [nav] mājās. | He is not at home.
+part: I don't have | After nav the missing thing takes the of-ending: laiks becomes laika, nauda becomes naudas.
+ex: Man nav laik[a]. | I have no time.
+ex: Mums nav maiz[es]. | We have no bread.
+part: Double no | nekad (never), nekas (nothing) and neviens (nobody) all need ne- on the verb too.
+ex: Es [nekad ne]smēķēju. | I never smoke.
+q: Man nav ___. | laika | laiks, laiku, laikam | I have no time. | After nav: -s becomes -a.
+q: Viņai nav ___. | mašīnas | mašīna, mašīnu, mašīnai | She has no car. | After nav: -a becomes -as.
+q: Es nekad ___ alu. | nedzeru | dzeru, nedzer, nav | I never drink beer. | nekad needs ne- on the verb too.
+q: Priekšnieks ___ birojā. | nav | neir, nē, nebūt | The boss is not in the office. | ir becomes nav.
+q: Mēs ___ sestdien. | nestrādājam | nestrādā, nav strādāt, nestrādāju | We don't work on Saturday. | ne- plus the mēs form.
+q: Ledusskapī nav ___. | piena | piens, pienu, pienam | There is no milk in the fridge. | After nav: -s becomes -a.
+q: Man nav ___. | brāļa | brālis, brāli, brālim | I don't have a brother. | brālis becomes brāļa.
+q: Neviens ___ atbildi. | nezina | zina, nezinu, nezināt | Nobody knows the answer. | neviens needs ne- on the verb too.
+# g-must | 12 | Man jāmācās | I have to | ✅
+big: To say you have to do something, use man again and put jā- in front of the verb. It never changes for the person, so there is only one form to learn.
+part: Build it | Take the viņš form and add jā-: strādā becomes jāstrādā.
+table: He ... | Must ... | English
+row: strādā | [jā]strādā | work
+row: mācās | [jā]mācās | study
+row: pērk | [jā]pērk | buy
+row: iet | [jā]iet | go
+row: ir | [jā]būt | be
+ex: Man [jā]iet mājās. | I have to go home.
+ex: Mums [jā]runā latviski. | We have to speak Latvian.
+part: The thing stays basic | The thing you must buy or read stays in its basic form.
+ex: Man jāpērk [maize]. | I have to buy bread.
+part: Don't have to | Say nav before jā-.
+ex: Rīt man [nav jā]strādā. | I don't have to work tomorrow.
+q: Man ___ uz darbu. | jāiet | iet, eju, jāeju | I have to go to work. | jā- plus the viņš form: jāiet.
+q: ___ jāmācās. | Tev | Tu, Tevi, Tavs | You have to study. | jā- goes with tev.
+q: Mums ___ maize. | jāpērk | jāpirkt, pērkam, jāpērkam | We have to buy bread. | jā- plus pērk.
+q: Man jālasa ___. | grāmata | grāmatu, grāmatai, grāmatā | I have to read a book. | The thing stays in its basic form.
+q: Viņam rīt ___ agri. | jāceļas | jāceļos, celties, ceļos | He has to get up early tomorrow. | jā- plus ceļas.
+q: Svētdien man ___ jāstrādā. | nav | neesmu, nē, nevis | I don't have to work on Sunday. | Not have to: nav jā-.
+q: ___ jāzvana ārstam. | Mammai | Mamma, Mammu, Mammas | Mum has to call the doctor. | mamma becomes mammai.
+q: Jums ___ desmitos. | jābūt šeit | jāir šeit, esat šeit, būt šeit | You have to be here at ten. | ir becomes jābūt.

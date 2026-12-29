@@ -1,0 +1,79 @@
+## body | Ķermenis | The body | 🧍
+ķermenis | body | 🧍 | m | pl=ķermeņi | Sports ir labs ķermenim. | Sport is good for the body.
+galva | head | 🗣️ | f | pl=galvas | Man sāp galva. | I have a headache.
+roka | hand, arm | ✋ | f | pl=rokas | Bērns mazgā rokas. | The child is washing their hands.
+kāja | leg, foot | 🦵 | f | pl=kājas | Man sāp kāja. | My leg hurts.
+mugura | back (of the body) | 🎒 | f | pl=muguras | Tētim sāp mugura. | Dad's back hurts.
+vēders | stomach, belly | 🤢 | m | pl=vēderi | Man sāp vēders. | I have a stomach ache.
+kakls | neck, throat | 🦒 | m | pl=kakli | Viņai sāp kakls. | She has a sore throat.
+pirksts | finger | 👆 | m | pl=pirksti | Rokai ir pieci pirksti. | A hand has five fingers.
+sirds | heart | ❤️ | f | pl=sirdis | Viņam ir laba sirds. | He has a good heart.
+celis | knee | 🦵 | m | pl=ceļi | Man sāp celis. | My knee hurts.
+plecs | shoulder | 💪 | m | pl=pleci | Putns sēž uz pleca. | A bird is sitting on the shoulder.
+asinis | blood | 🩸 | f | | Asinis ir sarkanas. | Blood is red.
+## face | Seja | The face | 🙂
+seja | face | 🙂 | f | pl=sejas | Es mazgāju seju. | I am washing my face.
+acs | eye | 👁️ | f | pl=acis | Viņai ir zilas acis. | She has blue eyes.
+auss | ear | 👂 | f | pl=ausis | Zaķim ir garas ausis. | The hare has long ears.
+deguns | nose | 👃 | m | pl=deguni | Ezītim ir mazs deguns. | The little hedgehog has a small nose.
+mute | mouth | 👄 | f | pl=mutes | Lūdzu, atveriet muti! | Please open your mouth!
+zobs | tooth | 🦷 | m | pl=zobi | Man sāp zobs. | I have toothache.
+mati | hair | 💇 | m | | Viņam ir īsi mati. | He has short hair.
+bārda | beard | 🧔 | f | pl=bārdas | Vectēvam ir balta bārda. | Grandfather has a white beard.
+brilles | glasses | 👓 | f | | Kur ir manas brilles? | Where are my glasses?
+gaišs | light, fair, bright | 🔆 | adj | f=gaiša | Istaba ir gaiša. | The room is bright.
+tumšs | dark | 🌑 | adj | f=tumša | Viņai ir tumši mati. | She has dark hair.
+smaidīt | to smile | 😁 | v | smaidu, smaidi, smaida | Bērns smaida. | The child is smiling.
+## health | Pie ārsta | At the doctor's | 🩺
+vesels | healthy | 💚 | adj | f=vesela | Es esmu vesels. | I am healthy.
+slims | ill, sick | 🤒 | adj | f=slima | Mans dēls ir slims. | My son is ill.
+sāpēt | to hurt | 🤕 | v | man sāp, tev sāp, viņam sāp | Kas jums sāp? | What hurts?
+slimība | illness | 🦠 | f | pl=slimības | Gripa ir slimība. | The flu is an illness.
+klepus | cough | 😷 | m | | Man ir klepus. | I have a cough.
+iesnas | runny nose, cold | 🤧 | f | | Viņai ir iesnas. | She has a runny nose.
+drudzis | fever | 🌡️ | m | | Bērnam ir drudzis. | The child has a fever.
+gripa | flu | 🤒 | f | | Ziemā daudziem ir gripa. | In winter many people have the flu.
+zāles | medicine; grass | 💊 | f | | Man vajag zāles pret klepu. | I need medicine for a cough.
+tablete | tablet, pill | 💊 | f | pl=tabletes | Dzeriet vienu tableti dienā! | Take one tablet a day!
+recepte | prescription, recipe | 📝 | f | pl=receptes | Ārsts raksta recepti. | The doctor is writing a prescription.
+zobārsts | dentist | 🦷 | m | pl=zobārsti; f=zobārste | Rīt es eju pie zobārsta. | Tomorrow I am going to the dentist.
+## sport | Sports | Sport | ⚽
+sports | sport | 🏅 | m | | Man patīk sports. | I like sport.
+sportot | to do sports | 🏋️ | v | sportoju, sporto, sporto | Mēs sportojam divreiz nedēļā. | We do sports twice a week.
+skriet | to run | 🏃 | v | skrienu, skrien, skrien | No rīta es skrienu parkā. | In the morning I run in the park.
+peldēt | to swim | 🏊 | v | peldu, peldi, peld | Viņš labi peld. | He swims well.
+slēpot | to ski | ⛷️ | v | slēpoju, slēpo, slēpo | Es slēpoju Siguldā. | I ski in Sigulda.
+slidot | to skate | ⛸️ | v | slidoju, slido, slido | Bērni slido uz ezera. | The children are skating on the lake.
+vingrot | to exercise | 🤸 | v | vingroju, vingro, vingro | Es vingroju katru rītu. | I exercise every morning.
+hokejs | ice hockey | 🏒 | m | | Latviešiem patīk hokejs. | Latvians like ice hockey.
+futbols | football | ⚽ | m | | Viņi spēlē futbolu. | They are playing football.
+basketbols | basketball | 🏀 | m | | Mans dēls spēlē basketbolu. | My son plays basketball.
+bumba | ball | 🏐 | f | pl=bumbas | Bumba ir dārzā. | The ball is in the garden.
+komanda | team | 🤝 | f | pl=komandas | Mūsu komanda ir laba. | Our team is good.
+uzvarēt | to win | 🏆 | v | uzvaru, uzvari, uzvar | Latvija uzvar! | Latvia is winning!
+## looks | Izskats | Appearance | 🪞
+vīrietis | man | 👨 | m | pl=vīrieši | Vīrietis lasa avīzi. | The man is reading a newspaper.
+sieviete | woman | 👩 | f | pl=sievietes | Sieviete gaida tramvaju. | The woman is waiting for the tram.
+zēns | boy | 👦 | m | pl=zēni | Zēns spēlē futbolu. | The boy is playing football.
+meitene | girl | 👧 | f | pl=meitenes | Meitene zīmē māju. | The girl is drawing a house.
+mazulis | baby | 👶 | m | pl=mazuļi | Mazulis guļ. | The baby is sleeping.
+tievs | thin, slim | 🥢 | adj | f=tieva | Viņš ir garš un tievs. | He is tall and slim.
+resns | fat, thick | 🐷 | adj | f=resna | Mūsu kaķis ir resns. | Our cat is fat.
+stiprs | strong | 🦾 | adj | f=stipra | Lācis ir stiprs. | The bear is strong.
+glīts | pretty, handsome | 💅 | adj | f=glīta | Tā ir glīta kleita. | It is a pretty dress.
+līdzīgs | similar | 👯 | adj | f=līdzīga | Dēls ir līdzīgs tēvam. | The son looks like his father.
+moderns | modern, fashionable | 🕶️ | adj | f=moderna | Tev ir moderns mētelis. | You have a fashionable coat.
+ātrs | fast | 🐇 | adj | f=ātra | Zaķis ir ātrs. | The hare is fast.
+## healthy | Veselīga dzīve | A healthy life | 🥗
+dzīve | life | 🌱 | f | pl=dzīves | Dzīve ir skaista! | Life is beautiful!
+veselība | health | 💚 | f | | Veselība ir svarīga. | Health is important.
+veselīgs | healthy (good for you) | 🥦 | adj | f=veselīga | Dārzeņi ir veselīgi. | Vegetables are healthy.
+smēķēt | to smoke | 🚭 | v | smēķēju, smēķē, smēķē | Šeit nedrīkst smēķēt. | You may not smoke here.
+staigāt | to walk, to stroll | 🚶 | v | staigāju, staigā, staigā | Vecmāmiņa daudz staigā. | Grandmother walks a lot.
+miegs | sleep | 💤 | m | | Labs miegs ir svarīgs. | Good sleep is important.
+elpot | to breathe | 🌬️ | v | elpoju, elpo, elpo | Elpojiet mierīgi! | Breathe calmly!
+gaiss | air | 🍃 | m | | Mežā ir svaigs gaiss. | There is fresh air in the forest.
+svarīgs | important | ❗ | adj | f=svarīga | Tas ir svarīgs jautājums. | It is an important question.
+esi vesels | bless you; be healthy | 🤧 | phr | f=esi vesela | Esi vesels! Paldies! | Bless you! Thank you!
+pirts | sauna | 🧖 | f | pl=pirtis | Sestdien mēs ejam pirtī. | On Saturday we go to the sauna.
+zāle | hall, gym; grass | 🏟️ | f | pl=zāles | Sporta zāle ir atvērta. | The gym is open.

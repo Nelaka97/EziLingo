@@ -1,0 +1,78 @@
+## lands | Valstis | Countries | 🗺️
+Latvija | Latvia | flag:lv | f | | Latvija ir skaista valsts. | Latvia is a beautiful country.
+Lietuva | Lithuania | flag:lt | f | | Lietuva ir blakus Latvijai. | Lithuania is next to Latvia.
+Igaunija | Estonia | flag:ee | f | | Viņi dzīvo Igaunijā. | They live in Estonia.
+Somija | Finland | flag:fi | f | | Mans draugs ir no Somijas. | My friend is from Finland.
+Zviedrija | Sweden | flag:se | f | | Mēs braucam uz Zviedriju. | We are going to Sweden.
+Vācija | Germany | flag:de | f | | Vācija ir liela valsts. | Germany is a big country.
+Polija | Poland | flag:pl | f | | Viņa strādā Polijā. | She works in Poland.
+Ukraina | Ukraine | flag:ua | f | | Oksana ir no Ukrainas. | Oksana is from Ukraine.
+Francija | France | flag:fr | f | | Parīze ir Francijā. | Paris is in France.
+Itālija | Italy | flag:it | f | | Itālijā ir silts. | It is warm in Italy.
+Spānija | Spain | flag:es | f | | Es gribu braukt uz Spāniju. | I want to go to Spain.
+Anglija | England | flag:gb-eng | f | | Londona ir Anglijā. | London is in England.
+## nations | Tautības | Nationalities | 🧑‍🌾
+latvietis | Latvian (man) | flag:lv | m | pl=latvieši; f=latviete | Jānis ir latvietis. | Jānis is Latvian.
+lietuvietis | Lithuanian (man) | flag:lt | m | pl=lietuvieši; f=lietuviete | Jons ir lietuvietis. | Jonas is Lithuanian.
+igaunis | Estonian (man) | flag:ee | m | pl=igauņi; f=igauniete | Mārts ir igaunis. | Mart is Estonian.
+soms | Finn (man) | flag:fi | m | pl=somi; f=somiete | Viņš ir soms, viņa ir somiete. | He is a Finn, she is a Finn.
+vācietis | German (man) | flag:de | m | pl=vācieši; f=vāciete | Mans kolēģis ir vācietis. | My colleague is German.
+polis | Pole (man) | flag:pl | m | pl=poļi; f=poliete | Vai jūs esat polis? | Are you Polish?
+ukrainis | Ukrainian (man) | flag:ua | m | pl=ukraiņi; f=ukrainiete | Viņš ir ukrainis no Kijivas. | He is a Ukrainian from Kyiv.
+anglis | Englishman | flag:gb-eng | m | pl=angļi; f=angliete | Džons ir anglis. | John is English.
+spānis | Spaniard (man) | flag:es | m | pl=spāņi; f=spāniete | Pablo ir spānis. | Pablo is a Spaniard.
+krievs | Russian (man) | 🪆 | m | pl=krievi; f=krieviete | Mans kaimiņš ir krievs. | My neighbour is Russian.
+ārzemnieks | foreigner (man) | 🌍 | m | pl=ārzemnieki; f=ārzemniece | Es esmu ārzemnieks. | I am a foreigner.
+tūrists | tourist | 📸 | m | pl=tūristi; f=tūriste | Vecrīgā ir daudz tūristu. | There are many tourists in Old Riga.
+## langs | Valodas | Languages | 💬
+valoda | language | 💬 | f | pl=valodas | Latviešu valoda ir skaista. | The Latvian language is beautiful.
+latviski | in Latvian | flag:lv | adv | | Es mazliet runāju latviski. | I speak a little Latvian.
+angliski | in English | flag:gb | adv | | Vai jūs runājat angliski? | Do you speak English?
+krieviski | in Russian | 🪆 | adv | | Mana vecmāmiņa runā krieviski. | My grandmother speaks Russian.
+vāciski | in German | flag:de | adv | | Viņš labi runā vāciski. | He speaks German well.
+somiski | in Finnish | flag:fi | adv | | Mēs nerunājam somiski. | We don't speak Finnish.
+runāt | to speak | 🗣️ | v | runāju, runā, runā | Lūdzu, runājiet lēnāk! | Please speak more slowly!
+saprast | to understand | 💡 | v | saprotu, saproti, saprot | Es saprotu latviski. | I understand Latvian.
+zināt | to know | 🧠 | v | zinu, zini, zina | Es zinu šo vārdu. | I know this word.
+teikt | to say | 💭 | v | saku, saki, saka | Kā to teikt latviski? | How do you say that in Latvian?
+mazliet | a little | 🤏 | adv | | Es mazliet saprotu. | I understand a little.
+kopā | together | 🫂 | adv | | Mēs mācāmies kopā. | We study together.
+## work | Kur tu strādā? | Where do you work? | 🏢
+dzīvot | to live | 🏡 | v | dzīvoju, dzīvo, dzīvo | Es dzīvoju Rīgā. | I live in Riga.
+strādāt | to work | 💼 | v | strādāju, strādā, strādā | Kur tu strādā? | Where do you work?
+būt | to be | ✨ | v | esmu, esi, ir | Es gribu būt ārsts. | I want to be a doctor.
+skola | school | 🏫 | f | pl=skolas | Bērni ir skolā. | The children are at school.
+universitāte | university | 🎓 | f | pl=universitātes | Laura studē universitātē. | Laura studies at a university.
+slimnīca | hospital | 🏥 | f | pl=slimnīcas | Ārste strādā slimnīcā. | The doctor works in a hospital.
+veikals | shop | 🏪 | m | pl=veikali | Veikals ir atvērts. | The shop is open.
+kafejnīca | café | ☕ | f | pl=kafejnīcas | Mēs esam kafejnīcā. | We are in a café.
+restorāns | restaurant | 🍽️ | m | pl=restorāni | Pavārs strādā restorānā. | The cook works in a restaurant.
+birojs | office | 🖥️ | m | pl=biroji | Mans birojs ir centrā. | My office is in the centre.
+banka | bank | 🏦 | f | pl=bankas | Viņa strādā bankā. | She works in a bank.
+rūpnīca | factory | 🏭 | f | pl=rūpnīcas | Mans tēvs strādā rūpnīcā. | My father works in a factory.
+## when | Kad? | When? | ⏳
+tagad | now | ⏰ | adv | | Es tagad esmu mājās. | I am at home now.
+šodien | today | 📆 | adv | | Šodien ir pirmdiena. | Today is Monday.
+vakar | yesterday | ⏪ | adv | | Vakar es biju darbā. | Yesterday I was at work.
+rīt | tomorrow | ⏩ | adv | | Rīt mēs būsim Liepājā. | Tomorrow we will be in Liepāja.
+agrāk | earlier, before | 🕰️ | adv | | Agrāk viņš dzīvoja Cēsīs. | He used to live in Cēsis.
+šeit | here | 📍 | adv | | Es dzīvoju šeit. | I live here.
+tur | there | 👉 | adv | | Tur ir mana skola. | My school is over there.
+arī | also, too | ➕ | adv | | Es arī esmu no Rīgas. | I am from Riga too.
+bet | but | ↔️ | conj | | Es dzīvoju Rīgā, bet strādāju Jūrmalā. | I live in Riga, but I work in Jūrmala.
+un | and | 🔗 | conj | | Anna un Pēteris ir draugi. | Anna and Pēteris are friends.
+vai | or; (starts a yes/no question) | ❓ | conj | | Tēja vai kafija? | Tea or coffee?
+jau | already | ✔️ | adv | | Es jau esmu mājās. | I am already at home.
+## ask | Jautājumi | Question words | ❓
+kas | who, what | 🕵️ | pron | | Kas tas ir? | What is that?
+kur | where | 📍 | adv | | Kur tu dzīvo? | Where do you live?
+kad | when | 📅 | adv | | Kad ir koncerts? | When is the concert?
+kā | how | 🤔 | adv | | Kā tevi sauc? | What is your name?
+kāpēc | why | 🧐 | adv | | Kāpēc tu mācies latviski? | Why are you learning Latvian?
+cik | how much, how many | 🔢 | adv | | Cik tas maksā? | How much does it cost?
+kāds | what kind of (masculine) | 🎨 | pron | f=kāda | Kāds šodien ir laiks? | What is the weather like today?
+kurš | which (masculine) | 👈 | pron | f=kura | Kurš autobuss brauc uz centru? | Which bus goes to the centre?
+no kurienes | from where | 🧭 | phr | | No kurienes jūs esat? | Where are you from?
+jautājums | question | ❔ | m | pl=jautājumi | Man ir jautājums. | I have a question.
+atbilde | answer | 💬 | f | pl=atbildes | Tā ir pareiza atbilde. | That is the right answer.
+tāpēc ka | because | 👉 | conj | | Es mācos, tāpēc ka dzīvoju Latvijā. | I study because I live in Latvia.

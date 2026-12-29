@@ -1,0 +1,78 @@
+## morning | Mans rīts | My morning | 🌅
+rīts | morning | 🌅 | m | pl=rīti | Šis ir skaists rīts. | This is a beautiful morning.
+mosties | to wake up | ⏰ | v | mostos, mosties, mostas | Es mostos sešos. | I wake up at six.
+celties | to get up | 🛏️ | v | ceļos, celies, ceļas | Es ceļos septiņos. | I get up at seven.
+mazgāties | to wash oneself | 🚿 | v | mazgājos, mazgājies, mazgājas | Viņš mazgājas vannasistabā. | He is washing in the bathroom.
+ģērbties | to get dressed | 👕 | v | ģērbjos, ģērbies, ģērbjas | Bērni ātri ģērbjas. | The children are getting dressed quickly.
+tīrīt | to clean | 🪥 | v | tīru, tīri, tīra | Es tīru zobus. | I am brushing my teeth.
+brokastis | breakfast | 🥣 | f | | Brokastīs es ēdu putru. | I eat porridge for breakfast.
+ēst | to eat | 🍴 | v | ēdu, ēd, ēd | Mēs ēdam virtuvē. | We are eating in the kitchen.
+dzert | to drink | 🥤 | v | dzeru, dzer, dzer | No rīta es dzeru kafiju. | In the morning I drink coffee.
+no rīta | in the morning | 🌄 | adv | | No rīta es klausos radio. | In the morning I listen to the radio.
+agri | early | 🐓 | adv | | Vectēvs ceļas ļoti agri. | Grandfather gets up very early.
+vēlu | late | 🦉 | adv | | Sestdien es ceļos vēlu. | On Saturday I get up late.
+## dayverbs | Ko tu dari? | What are you doing? | 🏃
+darīt | to do | ✅ | v | daru, dari, dara | Ko tu dari vakarā? | What are you doing in the evening?
+lasīt | to read | 📖 | v | lasu, lasi, lasa | Viņa lasa grāmatu. | She is reading a book.
+rakstīt | to write | ✍️ | v | rakstu, raksti, raksta | Es rakstu vēstuli. | I am writing a letter.
+klausīties | to listen | 🎧 | v | klausos, klausies, klausās | Mēs klausāmies mūziku. | We are listening to music.
+gatavot | to cook, to prepare | 🍳 | v | gatavoju, gatavo, gatavo | Tētis gatavo vakariņas. | Dad is making dinner.
+mazgāt | to wash | 🧼 | v | mazgāju, mazgā, mazgā | Es mazgāju traukus. | I am washing the dishes.
+zvanīt | to call, to phone | 📞 | v | zvanu, zvani, zvana | Es zvanu mammai. | I am calling mum.
+gulēt | to sleep | 😴 | v | guļu, guli, guļ | Bērns guļ gultā. | The child is sleeping in bed.
+atpūsties | to rest | 🏖️ | v | atpūšos, atpūties, atpūšas | Svētdien mēs atpūšamies. | On Sunday we rest.
+palīdzēt | to help | 🆘 | v | palīdzu, palīdzi, palīdz | Vai tu vari man palīdzēt? | Can you help me?
+sākt | to start | ▶️ | v | sāku, sāc, sāk | Es sāku strādāt deviņos. | I start work at nine.
+beigt | to finish | 🏁 | v | beidzu, beidz, beidz | Viņa beidz darbu piecos. | She finishes work at five.
+## daytime | Diena un nakts | Day and night | 🌗
+diena | day | 🌞 | f | pl=dienas | Lai jauka diena! | Have a nice day!
+vakars | evening | 🌆 | m | pl=vakari | Šis ir silts vakars. | This is a warm evening.
+nakts | night | 🌃 | f | pl=naktis | Nakts ir tumša. | The night is dark.
+stunda | hour, lesson | ⏳ | f | pl=stundas | Filma ir divas stundas gara. | The film is two hours long.
+minūte | minute | ⏱️ | f | pl=minūtes | Pagaidi piecas minūtes! | Wait five minutes!
+nedēļa | week | 📆 | f | pl=nedēļas | Es strādāju visu nedēļu. | I work all week.
+mēnesis | month, moon | 🗓️ | m | pl=mēneši | Šis mēnesis ir auksts. | This month is cold.
+pusdienas | lunch | 🍲 | f | | Pusdienas ir vienos. | Lunch is at one.
+vakariņas | dinner, supper | 🍝 | f | | Vakariņas ir gatavas. | Dinner is ready.
+vakarā | in the evening | 🌙 | adv | | Vakarā es skatos televizoru. | In the evening I watch television.
+naktī | at night | 🌌 | adv | | Naktī visi guļ. | At night everyone is asleep.
+pusnakts | midnight | 🕛 | f | | Ir jau pusnakts! | It is already midnight!
+## weekdays | Nedēļas dienas | Days of the week | 📅
+pirmdiena | Monday | #P | f | pl=pirmdienas | Pirmdiena ir pirmā diena. | Monday is the first day.
+otrdiena | Tuesday | #O | f | pl=otrdienas | Otrdien es eju uz kursiem. | On Tuesday I go to my course.
+trešdiena | Wednesday | #T | f | pl=trešdienas | Šodien ir trešdiena. | Today is Wednesday.
+ceturtdiena | Thursday | #C | f | pl=ceturtdienas | Ceturtdien man ir tikšanās. | I have a meeting on Thursday.
+piektdiena | Friday | #Pk | f | pl=piektdienas | Beidzot ir piektdiena! | It is Friday at last!
+sestdiena | Saturday | #S | f | pl=sestdienas | Sestdien mēs braucam uz jūru. | On Saturday we are going to the sea.
+svētdiena | Sunday | #Sv | f | pl=svētdienas | Svētdien es nestrādāju. | I don't work on Sunday.
+brīvdiena | day off | 🏖️ | f | pl=brīvdienas | Rīt ir brīvdiena. | Tomorrow is a day off.
+darbdiena | working day | 💼 | f | pl=darbdienas | Piektdiena ir darbdiena. | Friday is a working day.
+katru dienu | every day | 🔁 | adv | | Es mācos katru dienu. | I study every day.
+aizvakar | the day before yesterday | ⏮️ | adv | | Aizvakar es biju teātrī. | The day before yesterday I was at the theatre.
+parīt | the day after tomorrow | ⏭️ | adv | | Parīt būs koncerts. | The day after tomorrow there will be a concert.
+## howoften | Cik bieži? | How often? | 🔁
+vienmēr | always | ♾️ | adv | | Viņa vienmēr dzer tēju. | She always drinks tea.
+parasti | usually | 📊 | adv | | Parasti es ceļos septiņos. | I usually get up at seven.
+bieži | often | 🔂 | adv | | Mēs bieži ejam uz kino. | We often go to the cinema.
+dažreiz | sometimes | 🎲 | adv | | Dažreiz es strādāju mājās. | Sometimes I work at home.
+reti | rarely | 🦄 | adv | | Viņš reti brauc ar mašīnu. | He rarely goes by car.
+nekad | never | 🚫 | adv | | Es nekad nedzeru kafiju. | I never drink coffee.
+vēlreiz | once more, again | 🔄 | adv | | Lūdzu, vēlreiz! | Once more, please!
+pēc tam | after that, then | ⏩ | adv | | Es ēdu un pēc tam eju gulēt. | I eat and then go to sleep.
+vispirms | first of all | 1️⃣ | adv | | Vispirms es mazgājos. | First I wash.
+drīz | soon | 🔜 | adv | | Drīz būs vasara. | It will be summer soon.
+visi | all, everyone | 🙌 | pron | f=visas | Visi ir mājās. | Everyone is at home.
+nekas nav | there is nothing | 🫙 | phr | | Ledusskapī nekas nav. | There is nothing in the fridge.
+## housework | Mājas darbi | Housework | 🧹
+trauki | dishes | 🍽️ | m | | Trauki ir tīri. | The dishes are clean.
+veļa | laundry | 🧺 | f | | Es mazgāju veļu. | I am doing the laundry.
+putekļsūcējs | vacuum cleaner | 🌪️ | m | pl=putekļsūcēji | Putekļsūcējs ir skapī. | The vacuum cleaner is in the cupboard.
+ledusskapis | fridge | 🧊 | m | pl=ledusskapji | Piens ir ledusskapī. | The milk is in the fridge.
+atkritumi | rubbish | 🗑️ | m | | Lūdzu, iznes atkritumus! | Please take out the rubbish!
+ziepes | soap | 🧼 | f | | Ziepes ir vannasistabā. | The soap is in the bathroom.
+kārtot | to tidy up | 🧹 | v | kārtoju, kārto, kārto | Sestdien es kārtoju istabu. | On Saturday I tidy my room.
+gludināt | to iron | 👔 | v | gludinu, gludini, gludina | Viņš gludina kreklu. | He is ironing a shirt.
+laistīt | to water | 🪴 | v | laistu, laisti, laista | Vecmāmiņa laista puķes. | Grandmother is watering the flowers.
+tīrs | clean | ✨ | adj | f=tīra | Virtuve ir tīra. | The kitchen is clean.
+netīrs | dirty | 🐷 | adj | f=netīra | Mašīna ir netīra. | The car is dirty.
+aizņemts | busy | 📵 | adj | f=aizņemta | Šodien es esmu aizņemts. | I am busy today.

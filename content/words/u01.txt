@@ -1,0 +1,78 @@
+## greet | Sveicieni | Greetings | 👋
+labdien | hello, good day | 🌤️ | phr | | Labdien! Kā jums klājas? | Hello! How are you?
+labrīt | good morning | 🌅 | phr | | Labrīt! Kafija ir gatava. | Good morning! The coffee is ready.
+labvakar | good evening | 🌆 | phr | | Labvakar, Ozola kungs! | Good evening, Mr Ozols!
+ar labu nakti | good night | 🌙 | phr | | Ar labu nakti! Līdz rītam! | Good night! See you tomorrow!
+sveiks | hi (to a man) | 👋 | phr | f=sveika | Sveiks, Andri! | Hi, Andris!
+čau | hi, bye (informal) | ✌️ | phr | | Čau! Kā iet? | Hi! How's it going?
+uz redzēšanos | goodbye | 🚪 | phr | | Uz redzēšanos! Bija patīkami. | Goodbye! It was pleasant.
+atā | bye | 🙋 | phr | | Atā! Līdz rītam! | Bye! See you tomorrow!
+visu labu | all the best | 🍀 | phr | | Visu labu, uz redzēšanos! | All the best, goodbye!
+līdz rītam | see you tomorrow | 📅 | phr | | Paldies, līdz rītam! | Thank you, see you tomorrow!
+laipni lūdzam | welcome | 🎉 | phr | | Laipni lūdzam Latvijā! | Welcome to Latvia!
+prieks iepazīties | nice to meet you | 🤝 | phr | | Prieks iepazīties! Mani sauc Laura. | Nice to meet you! My name is Laura.
+## polite | Pieklājīgi vārdi | Polite words | 🙏
+jā | yes | ✅ | phr | | Jā, es esmu students. | Yes, I am a student.
+nē | no | ❌ | phr | | Nē, es neesmu ārsts. | No, I am not a doctor.
+paldies | thank you | 🙏 | phr | | Liels paldies par palīdzību! | Thank you very much for the help!
+lūdzu | please, you're welcome | 🤲 | phr | | Vienu kafiju, lūdzu! | One coffee, please!
+atvainojiet | excuse me, sorry (polite) | 🙇 | phr | | Atvainojiet, kur ir banka? | Excuse me, where is the bank?
+piedod | sorry (informal) | 😔 | phr | | Piedod, es nezinu. | Sorry, I don't know.
+nekas | nothing, it's all right | 👌 | phr | | Tas nekas, viss ir labi. | It's all right, everything is fine.
+labi | well, good, okay | 👍 | adv | | Man iet labi, paldies. | I'm doing well, thank you.
+slikti | badly | 👎 | adv | | Šodien man iet slikti. | Today I'm doing badly.
+ļoti | very | 💯 | adv | | Tas ir ļoti labi. | That is very good.
+lai veicas | good luck | 🍀 | phr | | Lai veicas eksāmenā! | Good luck in the exam!
+es nesaprotu | I don't understand | 🤷 | phr | | Atvainojiet, es nesaprotu. | Sorry, I don't understand.
+## people | Es, tu un mēs | Me, you and us | 🧑‍🤝‍🧑
+es | I | 🙋 | pron | | Es esmu no Rīgas. | I am from Riga.
+tu | you (one friend) | 🫵 | pron | | Vai tu esi Anna? | Are you Anna?
+viņš | he | 👨 | pron | | Viņš ir mans draugs. | He is my friend.
+viņa | she | 👩 | pron | | Viņa ir skolotāja. | She is a teacher.
+mēs | we | 👫 | pron | | Mēs esam mājās. | We are at home.
+jūs | you (polite, or several people) | 👥 | pron | | Vai jūs esat no Latvijas? | Are you from Latvia?
+viņi | they (men or mixed) | 👬 | pron | | Viņi ir studenti. | They are students.
+viņas | they (women) | 👭 | pron | | Viņas ir māsas. | They are sisters.
+vārds | name, word | 🏷️ | m | pl=vārdi | Mans vārds ir Pēteris. | My name is Pēteris.
+uzvārds | surname | 📛 | m | pl=uzvārdi | Kāds ir jūsu uzvārds? | What is your surname?
+cilvēks | person | 🧍 | m | pl=cilvēki | Viņš ir labs cilvēks. | He is a good person.
+draugs | friend | 🤗 | m | pl=draugi; f=draudzene | Tas ir mans draugs. | This is my friend.
+## jobs | Profesijas | Jobs | 👷
+skolotājs | teacher | 🧑‍🏫 | m | pl=skolotāji; f=skolotāja | Mans skolotājs ir Juris. | My teacher is Juris.
+ārsts | doctor | 👨‍⚕️ | m | pl=ārsti; f=ārste | Ārsts strādā slimnīcā. | The doctor works in a hospital.
+students | student | 🎓 | m | pl=studenti; f=studente | Students lasa grāmatu. | The student is reading a book.
+pārdevējs | shop assistant | 🛍️ | m | pl=pārdevēji; f=pārdevēja | Pārdevējs strādā veikalā. | The shop assistant works in a shop.
+pavārs | cook | 👨‍🍳 | m | pl=pavāri; f=pavāre | Pavārs gatavo zupu. | The cook is making soup.
+šoferis | driver | 🚚 | m | pl=šoferi; f=šofere | Šoferis brauc uz Rīgu. | The driver is going to Riga.
+policists | police officer | 👮 | m | pl=policisti; f=policiste | Policists stāv uz ielas. | The police officer is standing in the street.
+viesmīlis | waiter | 🤵 | m | pl=viesmīļi; f=viesmīle | Viesmīlis nes kafiju. | The waiter is bringing coffee.
+aktieris | actor | 🎭 | m | pl=aktieri; f=aktrise | Aktieris strādā teātrī. | The actor works in a theatre.
+inženieris | engineer | 👷 | m | pl=inženieri; f=inženiere | Mans brālis ir inženieris. | My brother is an engineer.
+celtnieks | builder | 🧱 | m | pl=celtnieki; f=celtniece | Celtnieks ceļ māju. | The builder is building a house.
+programmētājs | programmer | 💻 | m | pl=programmētāji; f=programmētāja | Es esmu programmētājs. | I am a programmer.
+## num10 | Skaitļi 1–10 | Numbers 1–10 | 🔢
+viens | one | 1️⃣ | num | f=viena | Man ir viens brālis. | I have one brother.
+divi | two | 2️⃣ | num | f=divas | Man ir divi suņi. | I have two dogs.
+trīs | three | 3️⃣ | num | | Te ir trīs āboli. | Here are three apples.
+četri | four | 4️⃣ | num | f=četras | Istabā ir četri krēsli. | There are four chairs in the room.
+pieci | five | 5️⃣ | num | f=piecas | Tas maksā piecus eiro. | It costs five euros.
+seši | six | 6️⃣ | num | f=sešas | Grupā ir seši studenti. | There are six students in the group.
+septiņi | seven | 7️⃣ | num | f=septiņas | Nedēļā ir septiņas dienas. | There are seven days in a week.
+astoņi | eight | 8️⃣ | num | f=astoņas | Pulkstenis ir astoņi. | It is eight o'clock.
+deviņi | nine | 9️⃣ | num | f=deviņas | Veikalā ir deviņi cilvēki. | There are nine people in the shop.
+desmit | ten | 🔟 | num | | Man ir desmit eiro. | I have ten euros.
+nulle | zero | 0️⃣ | num | pl=nulles | Šodien ir nulle grādu. | Today it is zero degrees.
+skaitlis | number | 🔢 | m | pl=skaitļi | Septiņi ir labs skaitlis. | Seven is a good number.
+## num20 | Skaitļi 11–20 | Numbers 11–20 | 🧮
+vienpadsmit | eleven | #11 | num | | Klasē ir vienpadsmit bērni. | There are eleven children in the class.
+divpadsmit | twelve | #12 | num | | Gadā ir divpadsmit mēneši. | There are twelve months in a year.
+trīspadsmit | thirteen | #13 | num | | Viņai ir trīspadsmit gadu. | She is thirteen years old.
+četrpadsmit | fourteen | #14 | num | | Divas nedēļas ir četrpadsmit dienas. | Two weeks are fourteen days.
+piecpadsmit | fifteen | #15 | num | | Autobuss brauc pēc piecpadsmit minūtēm. | The bus leaves in fifteen minutes.
+sešpadsmit | sixteen | #16 | num | | Manam brālim ir sešpadsmit gadu. | My brother is sixteen years old.
+septiņpadsmit | seventeen | #17 | num | | Man ir septiņpadsmit eiro. | I have seventeen euros.
+astoņpadsmit | eighteen | #18 | num | | Viņam ir astoņpadsmit gadu. | He is eighteen years old.
+deviņpadsmit | nineteen | #19 | num | | Es dzīvoju deviņpadsmitajā dzīvoklī. | I live in flat nineteen.
+divdesmit | twenty | #20 | num | | Biļete maksā divdesmit eiro. | The ticket costs twenty euros.
+numurs | number (phone, house, room) | 📞 | m | pl=numuri | Kāds ir tavs telefona numurs? | What is your phone number?
+gads | year | 🗓️ | m | pl=gadi | Gadā ir četri gadalaiki. | There are four seasons in a year.
