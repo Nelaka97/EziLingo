@@ -61,7 +61,7 @@ The texts are plain files in `content/`: `words/` (one file per town), `grammar.
 
 ```sh
 npm run content                          # rebuilds src/data
-pip install "sherpa-onnx<2" soundfile    # once, also needs ffmpeg
+pip install "sherpa-onnx<2" numpy        # once, also needs ffmpeg
 python3 tools/build-audio.py <voice folder> [pack names]   # records new or changed sentences
 npm test                                 # tells you if a recording is missing
 ```

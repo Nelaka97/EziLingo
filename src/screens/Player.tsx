@@ -90,7 +90,7 @@ export function Player({ title, unit, queue: first, mode, onQuit, onFinish, summ
       <header className="player-top">
         <button type="button" className="round" aria-label="Leave the lesson" onClick={() => setAsking(true)}><Icon name="close" /></button>
         <Belt share={passed / asked} />
-        <span className={`combo ${combo >= 3 ? 'hot' : ''}`} aria-label={`${combo} right in a row`} key={combo}>{combo >= 3 && <Flame size={18} />}{combo >= 2 && `${combo}×`}</span>
+        <span role="img" className={`combo ${combo >= 3 ? 'hot' : ''}`} aria-label={`${combo} right in a row`} key={combo}>{combo >= 3 && <Flame size={18} />}{combo >= 2 && `${combo}×`}</span>
       </header>
       <h1 className="sr">{title}</h1>
       <div className="stage" key={at}><StepView step={cur.step} retry={!!cur.retry} verdict={verdict} answer={answer} next={next} /></div>

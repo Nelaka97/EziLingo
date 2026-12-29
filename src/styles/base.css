@@ -4,7 +4,7 @@
   --body: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
   --ink: #1e2a5a; --ink-2: #4a5687; --paper: #fff; --field: #e6f1ff; --edge: #c7d8f2;
   --bilberry: #4b3bcb; --bilberry-d: #33269a; --night: #2a2075; --lingon: #d92550; --lingon-d: #a31437;
-  --chanterelle: #ffb21a; --moss: #0f8250; --moss-d: #0a5c38; --baltic: #0b7fb8;
+  --chanterelle: #ffb21a; --moss: #0f8250; --moss-d: #0a5c38; --baltic: #0a6ea1;
   --right: #d9f7e4; --wrong: #ffe1e6;
   --main: var(--bilberry); --deep: var(--bilberry-d); --soft: #ecebff; --sky: #8ecbff; --sky2: #e0f3ff;
   --r: 22px; --tabs: 72px; --safe: env(safe-area-inset-bottom, 0px);

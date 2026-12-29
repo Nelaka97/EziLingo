@@ -3,17 +3,17 @@ import type { ReactNode } from 'react'
 export interface Look { top: string; bottom: string; main: string; deep: string; soft: string }
 /** One colour family per town. main is for buttons (white text is readable on it), soft is a page tint. */
 export const looks: Look[] = [
-  { top: '#ff9a5a', bottom: '#ffe0a3', main: '#d9480f', deep: '#a83206', soft: '#fff1e2' },
-  { top: '#2bb3f0', bottom: '#c9f1ff', main: '#0b7fb8', deep: '#085d88', soft: '#e3f6ff' },
-  { top: '#19b7b1', bottom: '#d3fbe9', main: '#0b8580', deep: '#07615d', soft: '#e0f8f3' },
+  { top: '#ff9a5a', bottom: '#ffe0a3', main: '#c4400a', deep: '#962f04', soft: '#fff1e2' },
+  { top: '#2bb3f0', bottom: '#c9f1ff', main: '#0a6ea1', deep: '#075074', soft: '#e3f6ff' },
+  { top: '#19b7b1', bottom: '#d3fbe9', main: '#08756f', deep: '#05534f', soft: '#e0f8f3' },
   { top: '#f58bb0', bottom: '#ffe3d6', main: '#c92a63', deep: '#961b47', soft: '#ffeaf0' },
   { top: '#4a7df0', bottom: '#cfe6ff', main: '#2f5fd8', deep: '#2145a3', soft: '#e8f0ff' },
   { top: '#ffc02e', bottom: '#fff3c0', main: '#a86400', deep: '#7d4a00', soft: '#fff6d8' },
-  { top: '#8ad14f', bottom: '#effbc9', main: '#3f8a1c', deep: '#2d6613', soft: '#eefadd' },
+  { top: '#8ad14f', bottom: '#effbc9', main: '#37791a', deep: '#2d6613', soft: '#eefadd' },
   { top: '#4ec3ff', bottom: '#e0f9d8', main: '#1b7f4d', deep: '#115c37', soft: '#e4f8ea' },
   { top: '#8a63f2', bottom: '#ffd1ec', main: '#6b3fd9', deep: '#4c2aa3', soft: '#f1eaff' },
   { top: '#f2637e', bottom: '#ffdfb0', main: '#c22f4c', deep: '#922036', soft: '#ffeceb' },
-  { top: '#ff8e3c', bottom: '#ffeab0', main: '#b9540b', deep: '#8a3c05', soft: '#fff0de' },
+  { top: '#ff8e3c', bottom: '#ffeab0', main: '#ad4d08', deep: '#8a3c05', soft: '#fff0de' },
   { top: '#3557c9', bottom: '#b9d5ff', main: '#3a4fc4', deep: '#293a96', soft: '#e9edff' },
 ]
 export const look = (unit: number) => looks[unit - 1]

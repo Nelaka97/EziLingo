@@ -195,3 +195,4 @@ kbd { display: none; flex: none; width: 30px; height: 30px; place-items: center;
 }
 .ask .link { font: 600 0.95rem/1 var(--body); margin-left: 8px; color: var(--deep); }
 @media (min-width: 900px) { .rain { max-width: none; } .drop { max-width: 230px; min-height: 104px; font-size: 1.5rem; padding-top: 22px; } .rain-target .hog { width: 150px; height: 150px; } .rain-target p { font-size: 1.7rem; } .rain { --fall: calc(100dvh - 240px); } }
+.player { overflow-x: clip; }

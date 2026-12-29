@@ -19,7 +19,7 @@
 .toast small { color: var(--ink-2); }
 
 /* ---------- home ---------- */
-.home { display: grid; gap: 26px; padding-bottom: 24px; }
+.home { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px; padding-bottom: 24px; }
 .hero { position: relative; overflow: hidden; display: grid; padding: 18px 16px 0; background: var(--sky2); }
 .hero .scene { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero-text { position: relative; z-index: 2; background: #fff; border-radius: 28px; padding: 18px 20px 20px; display: grid; gap: 10px; justify-items: start; box-shadow: 0 7px 0 rgba(30, 24, 95, 0.22); }
@@ -32,7 +32,7 @@
 .hero-next { color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: center; font-size: 0.97rem; }
 .hero-hog { position: relative; z-index: 1; width: 210px; height: 200px; justify-self: end; margin: 4px 0 -4px; }
 .quick { display: grid; gap: 14px; padding: 0 16px; }
-.tile-link { --t: var(--baltic); --td: #075b86; display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 20px; background: var(--t); box-shadow: 0 6px 0 var(--td); color: #fff; text-decoration: none; line-height: 1.35; transition: transform 0.08s, box-shadow 0.08s; }
+.tile-link { --t: var(--baltic); --td: #074f75; display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 20px; background: var(--t); box-shadow: 0 6px 0 var(--td); color: #fff; text-decoration: none; line-height: 1.35; transition: transform 0.08s, box-shadow 0.08s; }
 .tile-link:active { transform: translateY(6px); box-shadow: none; }
 .tile-link b { font: 700 1.2rem/1.2 var(--display); }
 .tile-link > .pic, .tile-n { flex: none; font-size: 2rem; min-width: 46px; text-align: center; }
@@ -330,3 +330,7 @@
   .hud { padding-left: 100px; }
   .hero { min-height: 300px; padding-top: 70px; }
 }
+@media (min-width: 1100px) { .hero { grid-template-columns: minmax(0, 1.3fr) minmax(240px, 1fr); } .hero-text { max-width: 600px; width: 100%; justify-self: end; } }
+@media (max-width: 350px) { .logo b { display: none; } .wbtn { gap: 8px; font-size: 0.95rem; } }
+.tabs svg { flex: none; }
+@media (max-height: 480px) and (min-width: 600px) { .logo .hog { width: 44px; height: 44px; } .logo { left: 20px; top: 6px; } .stage .card .card-pic { grid-row: auto; font-size: 3rem; } }
