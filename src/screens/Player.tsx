@@ -7,6 +7,7 @@ import { clearGoal, earn, recordWord, useGame } from '../lib/store'
 import { spoken } from '../lib/spoken'
 import { checkTyping, normal, plural, shuffle, tokens } from '../lib/util'
 import { sfx } from '../lib/sfx'
+import { here, track, trackAnswer } from '../lib/track'
 import { Belt, Berry, Btn, Confetti, CountUp, Dialog, Flame, Icon, Picture, Speak } from '../ui/bits'
 import { Hedgehog } from '../ui/Hedgehog'
 import { lookVars } from '../ui/Scene'
@@ -44,6 +45,7 @@ export function Player({ title, unit, queue: first, mode, onQuit, onFinish, summ
     setVerdict(null)
     if (at + 1 >= queue.length) {
       const { right, total } = score.current
+      track('done', here(), total ? (right / total) * 100 : 100)
       onFinish?.({ right, total, share: total ? right / total : 1 })
       if (!useGame.getState().goalReached) sfx.win()
     }
@@ -54,7 +56,7 @@ export function Player({ title, unit, queue: first, mode, onQuit, onFinish, summ
   const answer = useCallback((v: Verdict, words: Word[] = []) => {
     if (verdict) return
     setVerdict(v)
-    if (!cur.retry) { score.current.total++; if (v.ok) score.current.right++ }
+    if (!cur.retry) { trackAnswer(v.ok, 'word' in cur.step ? cur.step.word.id : undefined); score.current.total++; if (v.ok) score.current.right++ }
     if (v.ok) { sfx.right(combo); setCombo(combo + 1); earn(cur.final ? 10 : 5, 1) } else { sfx.wrong(); setCombo(0); navigator.vibrate?.(60) }
     if (cur.final) for (const w of words) {
       if (mode === 'learn' ? v.ok : mode === 'review') recordWord(w.id, v.ok)

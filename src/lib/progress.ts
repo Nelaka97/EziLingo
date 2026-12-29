@@ -8,7 +8,7 @@ export const MAX_BOX = 6
 export const KNOWN_BOX = 5
 
 export const fresh = (): GameState => ({
-  version: 1, started: false, name: '', goal: 10, startUnit: 1, sound: true, music: false, autoplay: true, slow: false, board: false,
+  version: 1, started: false, name: '', goal: 10, startUnit: 1, sound: true, music: false, autoplay: true, slow: false, board: false, activity: true,
   xp: 0, berries: 0, streak: 0, bestStreak: 0, streakDay: 0, freezes: 1,
   words: {}, lessons: {}, days: {}, owned: [], outfit: {}, badges: {}, best: {}, updatedAt: 0,
 })

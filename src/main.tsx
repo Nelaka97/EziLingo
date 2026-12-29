@@ -5,5 +5,8 @@ import './styles/base.css'
 import './styles/screens.css'
 import './styles/player.css'
 import { App } from './App'
+import { watchErrors } from './lib/track'
+
+watchErrors()
 
 createRoot(document.getElementById('root')!).render(<App />)

@@ -4,6 +4,7 @@ import { dialogues, grammar, place, topicById, wordById } from '../lib/data'
 import { challengeSession, choose, gap, learnSession, reviewSession, sentenceSession, starsFor } from '../lib/session'
 import { currentUnit, dueWords, nextWords, remainingToday } from '../lib/progress'
 import { earn, finishLesson, snapshot, useGame } from '../lib/store'
+import { here, track } from '../lib/track'
 import { hush, say } from '../lib/audio'
 import { sfx } from '../lib/sfx'
 import { plural, sample, shuffle, strip } from '../lib/util'
@@ -146,7 +147,7 @@ export function Talk({ unit }: { unit: number }) {
     sfx.right(at); setTried([]); earn(5, 1)
     void say(d.id, o.lv).then(() => setTimeout(() => {
       setAt((n) => n + 1)
-      if (at + 1 >= d.lines.length) { if (!snapshot().lessons[d.id]) earn(30, 10); finishLesson(d.id, stars); sfx.win() }
+      if (at + 1 >= d.lines.length) { if (!snapshot().lessons[d.id]) earn(30, 10); finishLesson(d.id, stars); track('done', here(), (total / (total + misses)) * 100); sfx.win() }
     }, 250))
   }
   const back = () => leave(`/town/${unit}`)

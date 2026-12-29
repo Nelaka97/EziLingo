@@ -53,7 +53,32 @@ Without it, progress is saved in each person's browser. With it, progress follow
 
 These four values are public identifiers that every visitor's browser receives. The rules in step 3 are what protects the data.
 
-What is stored: the person's game progress, and only if they switch on the weekly board, their first name, points, streak and hedgehog outfit. "Delete my account" in the game removes all of it.
+What is stored: the person's game progress, their Google name and email, a record of their visits for the owner's panel (next section), and only if they switch on the weekly board, their first name, points, streak and hedgehog outfit. "Delete my account" in the game removes all of it.
+
+## The owner's panel
+
+Open `/admin/` on your site, for example `https://ezilingo.pages.dev/admin/`. To look around first with made-up people, open `/admin/?demo`. That works without Firebase.
+
+It shows who is online and where everyone is on the journey, sign-ups and daily activity, a page for each person (progress, hard words, lessons, devices, every visit), a searchable activity log, which lessons and words are hard, devices, errors on people's devices, and a place to post a message to everyone. You can block people, delete their records, and download the people and activity lists.
+
+Set it up after Google sign-in:
+
+1. **Firestore Database, Rules:** paste in the newest [`firestore.rules`](firestore.rules) and publish. Do this again whenever that file changes.
+2. **Firestore Database, Data:** start a collection named `admins`. Add a document whose **ID is your Google email address in lower case**. The console asks for a field, so add `owner` with any text. Your address stays in your database and not in this repository.
+3. **Authentication, Sign-in method:** turn on **Anonymous** too if you want to see people who play without signing in. They appear as "Guest" with a code, without a name. Leave it off to record only signed-in people.
+4. Open `/admin/` and sign in with that Google account.
+
+The database rules check the owner on every read, so finding the page is not enough to see anything. Only the Firebase console can add owners.
+
+People are told what is recorded on the welcome screen and under **Me**, where they can switch it off. That deletes their visits. If you share the game widely in the EU, check what the GDPR asks of you, such as a privacy notice with your contact details. **Settings** in the panel can delete old visits.
+
+A visit is saved about once a minute while someone plays. The free Firebase plan allows 20,000 writes and 50,000 reads a day, which is plenty for a group of friends. Each time you open the panel it reads one row per person and one per visit in the chosen period.
+
+To check the rules after changing them (needs Java 21):
+
+```sh
+npx firebase-tools@14 emulators:exec --project demo-ezilingo "node tools/check-rules.mjs"
+```
 
 ## Change the course
 
@@ -70,7 +95,7 @@ The voice folder is `vits-piper-lv_LV-aivars-medium` from the [sherpa-onnx relea
 
 ## How it is built
 
-Vite, React and TypeScript, with no server. `src/lib` holds the learning rules (daily words, reviews, streaks), `src/screens` the pages and games, `src/ui` the drawings and buttons, and `src/cloud` the optional Firebase part, which is only downloaded when it is set up.
+Vite, React and TypeScript, with no server. `src/lib` holds the learning rules (daily words, reviews, streaks), `src/screens` the pages and games, `src/ui` the drawings and buttons, `src/cloud` the optional Firebase part, which is only downloaded when it is set up, and `src/admin` the owner's panel, a separate page that players never download.
 
 ## Credits
 

@@ -1,9 +1,10 @@
 import { create } from 'zustand'
 import type { GameState, Outfit } from './types'
-import { advance, emptyDay, extendStreak, fresh, parseState, remainingToday } from './progress'
+import { advance, emptyDay, extendStreak, fresh, levelOf, parseState, remainingToday } from './progress'
 import { dayKey, dayNumber } from './time'
 import { newBadges, type Badge } from './badges'
 import { shopItem } from './shop'
+import { track } from './track'
 
 const KEY = 'ezilingo'
 function load(): GameState {
@@ -35,6 +36,7 @@ export function update(change: (s: GameState) => Partial<GameState>, touch = tru
   if (touch) next.updatedAt = Date.now()
   const earned = newBadges(next)
   if (earned.length) {
+    if (touch) earned.forEach((b) => track('badge', b.id))
     const day = dayNumber()
     next = { ...next, badges: { ...next.badges, ...Object.fromEntries(earned.map((b) => [b.id, day])) }, berries: next.berries + earned.length * 15 }
   }
@@ -52,6 +54,8 @@ function log(s: GameState, add: { new?: number; reviews?: number; xp?: number },
 }
 
 export function earn(xp: number, berries: number) {
+  const before = levelOf(snapshot().xp)
+  if (levelOf(snapshot().xp + xp) > before) track('level', undefined, levelOf(snapshot().xp + xp))
   update((s) => ({ xp: s.xp + xp, berries: s.berries + berries, days: log(s, { xp }, dayNumber()) }))
 }
 /** Saves the result for one word. Learning the last word of the day's amount completes the goal. */
@@ -73,19 +77,21 @@ export function recordWord(id: string, right: boolean) {
     }
     return next
   })
-  if (reached) useGame.setState({ goalReached: true })
+  if (reached) { track('goal', undefined, snapshot().goal); useGame.setState({ goalReached: true }) }
 }
 export function finishLesson(id: string, stars: number) {
   update((s) => ({ lessons: { ...s.lessons, [id]: { stars: Math.max(stars, s.lessons[id]?.stars ?? 0), day: dayNumber() } } }))
 }
 /** Returns true when this is a new best score. */
 export function recordScore(game: string, score: number) {
+  track('score', game, score)
   const better = score > (snapshot().best[game] ?? 0)
   if (better) update((s) => ({ best: { ...s.best, [game]: score } }))
   return better
 }
 export function buy(id: string) {
   const item = shopItem(id)
+  if (snapshot().berries >= item.price) track('buy', id)
   update((s) => {
     if (s.berries < item.price) return {}
     if (item.slot === 'freeze') return s.freezes >= 3 ? {} : { berries: s.berries - item.price, freezes: s.freezes + 1 }
@@ -98,5 +104,6 @@ export function wear(slot: keyof Outfit, id?: string) { update((s) => ({ outfit:
 /** Changing the daily amount. If today's words already reach the new amount, the day counts. */
 export function setGoal(goal: number) {
   const day = dayNumber()
+  if (goal !== snapshot().goal) track('aim', undefined, goal)
   update((s) => ({ goal, ...((s.days[dayKey(day)]?.new ?? 0) >= goal && s.streakDay < day ? { ...extendStreak(s, day), berries: s.berries + 20 } : {}) }))
 }

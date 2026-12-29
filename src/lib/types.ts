@@ -51,6 +51,8 @@ export interface GameState {
   autoplay: boolean
   slow: boolean
   board: boolean
+  /** may the owner see how the game is used on this device? */
+  activity: boolean
   xp: number
   berries: number
   streak: number
