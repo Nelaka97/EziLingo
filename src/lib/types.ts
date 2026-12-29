@@ -53,6 +53,8 @@ export interface GameState {
   board: boolean
   /** may the owner see how the game is used on this device? */
   activity: boolean
+  /** when that was last chosen (milliseconds), so the latest choice wins on every device */
+  activityAt: number
   xp: number
   berries: number
   streak: number

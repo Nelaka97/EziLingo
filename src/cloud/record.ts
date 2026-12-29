@@ -69,7 +69,7 @@ async function write() {
     const batch = writeBatch(db)
     const about = {
       kind: guest ? 'guest' : 'google', name: guest ? '' : (u.displayName || u.providerData[0]?.displayName || s.name).slice(0, 80), email: guest ? '' : u.email ?? '',
-      seen: serverTimestamp(), at: here().slice(0, 60), progress: summaryOf(s), activity: s.activity,
+      seen: serverTimestamp(), at: s.activity ? here().slice(0, 60) : '', progress: summaryOf(s), activity: s.activity,
       ...(s.activity ? { device: (device ??= thisDevice()) } : {}), ...(!guest && !joined ? { joined: serverTimestamp() } : {}),
     }
     const first = s.activity && !v.made && !v.more
@@ -102,7 +102,8 @@ export function flush(): Promise<void> {
 }
 
 function tick() {
-  if (!user) return
+  // With sharing off, the row changes only when they arrive and leave.
+  if (!user || !snapshot().activity) return
   const playing = document.visibilityState === 'visible' && Date.now() - lastInput < IDLE
   if (playing && visit) visit.secs += TICK / 1000
   collect()

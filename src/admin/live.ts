@@ -4,7 +4,7 @@ import { addDoc, collection, connectFirestoreEmulator, deleteDoc, doc, getDoc, g
 import { firebaseConfig } from '../cloud/config'
 import { parseState } from '../lib/progress'
 import { dayKey, dayNumber, mondayOf } from '../lib/time'
-import { readLine, readPerson, readVisit } from './read'
+import { readLine, readPerson, readVisit, tidyState } from './read'
 import { VISIT_LIMIT, type Data, type Person, type Source } from './types'
 
 const app = initializeApp(firebaseConfig)
@@ -58,7 +58,7 @@ export function liveSource(email: string): Source {
       ]
       return () => stops.forEach((f) => f())
     },
-    async progress(uid) { const s = await getDoc(doc(db, 'users', uid)); try { return s.exists() ? parseState(JSON.parse(String(s.data().data))) : null } catch { return null } },
+    async progress(uid) { const s = await getDoc(doc(db, 'users', uid)); try { const got = s.exists() ? parseState(JSON.parse(String(s.data().data))) : null; return got && tidyState(got) } catch { return null } },
     async visitsOf(uid) { return (await getDocs(query(collection(db, 'visits'), where('uid', '==', uid), limit(1000)))).docs.map((x) => readVisit(x.id, x.data())).sort((a, b) => b.start - a.start) },
     async admins() { return (await getDocs(collection(db, 'admins'))).docs.map((x) => x.id) },
     async block(p, on) {

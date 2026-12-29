@@ -45,6 +45,9 @@ export function update(change: (s: GameState) => Partial<GameState>, touch = tru
 }
 export const replaceState = (s: GameState) => update(() => s, false)
 export const resetState = () => { useGame.setState({ ...fresh(), toast: [], goalReached: false }); update(() => ({})) }
+/** Starting over keeps the choice about sharing. */
+export const startOver = () => { const { activity, activityAt } = snapshot(); resetState(); update(() => ({ activity, activityAt })) }
+export const setSharing = (activity: boolean) => update(() => ({ activity, activityAt: Date.now() }))
 export const clearToast = () => useGame.setState((s) => ({ toast: s.toast.slice(1) }))
 export const clearGoal = () => useGame.setState({ goalReached: false })
 

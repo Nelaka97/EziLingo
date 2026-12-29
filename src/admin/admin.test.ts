@@ -1,6 +1,7 @@
 import { describe as group, expect, it } from 'vitest'
 import { readDevice } from '../lib/device'
-import { readPerson, readVisit } from './read'
+import { fresh, merge } from '../lib/progress'
+import { readPerson, readVisit, tidyState } from './read'
 import { sample } from './demo'
 import { csv, daily, dayOf, describe, hardWords, isLesson, lastDays, lessons, overview, problems, rows, tally, titleOf } from './stats'
 
@@ -16,6 +17,18 @@ group('records from browsers', () => {
     const v = readVisit('v', { events: [null, 'x', { k: 'page', t: -5, v: { evil: 1 } }, { t: 1 }], missed: { a: 'x' }, answers: 1, right: 50 })
     expect(v.events).toEqual([{ t: 0, k: 'page', v: '' }]); expect(v.right).toBe(1)
     expect(() => rows([v]).map((r) => describe(r.ev))).not.toThrow()
+  })
+  it('keeps dates and progress drawable', () => {
+    const v = readVisit('v', { start: now, events: [{ t: 1e300, k: 'page', v: '/' }] })
+    expect(() => rows([v]).map((r) => new Date(r.at).toISOString())).not.toThrow()
+    const s = tidyState({ ...fresh(), lessons: { 'g-but': null, d3: { stars: 99, day: 'x' }, d99: {} }, days: { '2026-01-01': { new: 'x' } } } as never)
+    expect(s.lessons).toEqual({ 'g-but': { stars: 0, day: 0 }, d3: { stars: 3, day: 0 } }); expect(s.days['2026-01-01'].new).toBe(0)
+  })
+  it('lets only a later choice switch sharing back on', () => {
+    const off = { ...fresh(), activity: false, activityAt: 5, updatedAt: 10 }
+    const played = { ...fresh(), updatedAt: 99 }
+    expect(merge(off, played).activity).toBe(false); expect(merge(played, off).activity).toBe(false)
+    expect(merge(off, { ...played, activityAt: 6 }).activity).toBe(true)
   })
   it('reads devices', () => {
     const of = (ua: string, touch = 0) => { const d = readDevice(ua, touch, 1, 1); return `${d.type} ${d.os} ${d.browser}` }

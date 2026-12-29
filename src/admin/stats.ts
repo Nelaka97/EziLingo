@@ -30,7 +30,7 @@ export function titleOf(path: string): { sort: Sort; text: string; emoji: string
   return { sort: 'page', text: a === 'town' && town ? `the town of ${town.name}` : pages[a] ?? path, emoji: '👣' }
 }
 export const isLesson = (path: string) => titleOf(path).sort !== 'page'
-export const doing = (path: string) => { const t = titleOf(path); return t.sort === 'page' ? `Looking at ${t.text}` : t.text }
+export const doing = (path: string) => { if (!path) return 'Not shared'; const t = titleOf(path); return t.sort === 'page' ? `Looking at ${t.text}` : t.text }
 
 export type Group = 'lessons' | 'games' | 'wins' | 'account' | 'pages' | 'problems'
 export const groupNames: Record<Group, string> = { lessons: 'Lessons', games: 'Games', wins: 'Goals and badges', account: 'Visits and accounts', pages: 'Pages opened', problems: 'Problems' }

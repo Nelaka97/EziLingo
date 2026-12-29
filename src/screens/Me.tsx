@@ -3,7 +3,7 @@ import { badges } from '../lib/badges'
 import { places, words } from '../lib/data'
 import { knownCount, learnedCount, levelOf, liveStreak, merge, parseState, rankOf, ranks, xpFor } from '../lib/progress'
 import { shop, type ShopItem } from '../lib/shop'
-import { buy, replaceState, resetState, setGoal, snapshot, storageWorks, update, useGame, wear } from '../lib/store'
+import { buy, replaceState, setGoal, setSharing, snapshot, startOver, storageWorks, update, useGame, wear } from '../lib/store'
 import { setMusic, sfx, unlockAudio } from '../lib/sfx'
 import { plural } from '../lib/util'
 import { cloudReady } from '../cloud/config'
@@ -70,7 +70,7 @@ function Account() {
           <label className="switch"><input type="checkbox" checked={s.board} disabled={!s.name} onChange={(e) => { const board = e.target.checked; update(() => ({ board })); run((m) => m.setBoard(board)) }} /><span>Show me on the weekly board. Everyone who signs in can see your name “{s.name || '…'}”, points and hedgehog.</span></label>
           {s.board && <Board />}
           <div className="row row-left"><Btn kind="plain" onClick={() => run((m) => m.leaveAccount())}>Sign out</Btn><Btn kind="quiet" onClick={() => setAsking(true)}>Delete my account</Btn></div></>}
-      <label className="switch"><input type="checkbox" checked={s.activity} onChange={(e) => { const activity = e.target.checked; update(() => ({ activity })); run((m) => m.setActivity(activity)) }} /><span><b>Share how I use the game</b><br />It helps the owner improve it. Turning this off also deletes what was recorded about your visits.</span></label>
+      <label className="switch"><input type="checkbox" checked={s.activity} onChange={(e) => { const activity = e.target.checked; setSharing(activity); run((m) => m.setActivity(activity)) }} /><span><b>Share how I use the game</b><br />It helps the owner improve it. Turning this off also deletes what was recorded about your visits.</span></label>
       <p><Recorded /></p>
       {error && <p className="error" role="alert">{error}</p>}
       {asking && <Dialog title="Delete your account?" onClose={() => setAsking(false)}><p>This deletes your saved progress, your visits and your row on the weekly board from the server. Progress on this device stays. Google will ask you to confirm.</p><div className="row"><Btn kind="plain" onClick={() => setAsking(false)}>Keep it</Btn><Btn onClick={() => { setAsking(false); run((m) => m.deleteAccount()) }}>Delete account</Btn></div></Dialog>}
@@ -132,7 +132,7 @@ function Settings() {
         <div><h3>Your progress file</h3><p className="hint">{signedIn ? 'Your progress is saved in your account. You can also keep a copy.' : 'Your progress is saved in this browser. Keep a copy, or move it to another device.'}</p><div className="row row-left"><Btn kind="plain" onClick={save}>Save a copy</Btn><Btn kind="plain" onClick={() => file.current?.click()}>Open a copy</Btn></div><input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => { void open(e.target.files?.[0]); e.target.value = '' }} />{!storageWorks() && <p className="error">This browser does not allow saving. Save a copy before you close the page.</p>}<p role="status">{msg}</p><Btn kind="quiet" onClick={() => setAsking(true)}>Start over</Btn></div>
       </div>
       <p className="credits">The voice is computer-made from the open <a href="https://huggingface.co/RaivisDejus/Piper-lv_LV-Aivars-medium" rel="noreferrer" target="_blank">Aivars voice</a>. It is good for practice, but your teacher is the final word on pronunciation.</p>
-      {asking && <Dialog title="Start over?" onClose={() => setAsking(false)}><p>This deletes your words, berries, badges and streak{signedIn ? ' on this device. Your account still has its copy, and it will come back when the game saves next. Sign out first to keep them apart' : ' from this browser'}. You cannot undo it.</p><div className="row"><Btn kind="plain" onClick={() => setAsking(false)}>Keep my progress</Btn><Btn onClick={() => { resetState(); location.hash = '/' }}>Delete everything</Btn></div></Dialog>}
+      {asking && <Dialog title="Start over?" onClose={() => setAsking(false)}><p>This deletes your words, berries, badges and streak{signedIn ? ' on this device. Your account still has its copy, and it will come back when the game saves next. Sign out first to keep them apart' : ' from this browser'}. You cannot undo it.</p><div className="row"><Btn kind="plain" onClick={() => setAsking(false)}>Keep my progress</Btn><Btn onClick={() => { startOver(); location.hash = '/' }}>Delete everything</Btn></div></Dialog>}
     </section>
   )
 }

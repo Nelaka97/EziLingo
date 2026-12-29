@@ -4,7 +4,7 @@ import { collection, connectFirestoreEmulator, deleteDoc, doc, getDoc, getDocs, 
 import type { GameState } from '../lib/types'
 import { liveStreak, merge, parseState } from '../lib/progress'
 import { dayKey, dayNumber, mondayOf } from '../lib/time'
-import { replaceState, resetState, snapshot, update, useGame } from '../lib/store'
+import { replaceState, resetState, setSharing, snapshot, useGame } from '../lib/store'
 import { firebaseConfig } from './config'
 import { setCloud, useCloud } from './status'
 import { flush, follow, forget, lastWords, pause, settled } from './record'
@@ -47,7 +47,10 @@ async function sync() {
     if (user?.uid !== uid) return
     sent = snapshot().updatedAt
     // Anything learned while the request was running stays.
+    const shared = snapshot().activity
     replaceState(merge(snapshot(), joined))
+    // Switched off on another device: what this one recorded goes too.
+    if (shared && !snapshot().activity) await forget(uid, false)
     await shareScore(uid)
     setCloud({ state: 'saved' })
   } catch (e) {
@@ -143,9 +146,10 @@ export async function deleteAccount() {
   const u = user
   ready = false
   clearTimeout(pending)
-  update(() => ({ activity: false }))
+  setSharing(false)
   pause()
-  await forget(u.uid, true).catch(() => {})
+  // If this fails the account stays, so nobody is told their records are gone when they are not.
+  await forget(u.uid, true)
   await deleteDoc(playerDoc(u.uid)).catch(() => {})
   await deleteDoc(userDoc(u.uid))
   await deleteUser(u)
@@ -161,12 +165,14 @@ export async function setBoard(on: boolean) { if (!user) return; if (on) await s
 /** The switch under Me. Off: visits so far are deleted, and a guest leaves no trace at all. */
 export async function setActivity(on: boolean) {
   const u = auth.currentUser
-  if (on) { if (u) await flush(); else { asked = false; await beGuest() } return }
+  if (on) { if (u) { await flush(); if (ready) { clearTimeout(pending); await sync() } } else { asked = false; await beGuest() } return }
   if (!u) return
   if (isGuest(u)) { pause(); await forget(u.uid, true); await deleteUser(u); return }
   await settled()
   await forget(u.uid, false)
   await flush()
+  // Tell the account at once, so another device does not start recording again.
+  if (ready) { clearTimeout(pending); await sync() }
 }
 /** A message from the owner to everyone, if there is one. */
 void getDoc(doc(db, 'config', 'notice')).then((d) => {
