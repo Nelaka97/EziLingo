@@ -8,7 +8,7 @@ export const MAX_BOX = 6
 export const KNOWN_BOX = 5
 
 export const fresh = (): GameState => ({
-  version: 1, started: false, name: '', goal: 10, startUnit: 1, sound: true, music: false, autoplay: true, slow: false, board: false,
+  version: 1, started: false, name: '', goal: 10, startUnit: 1, sound: true, music: false, autoplay: true, slow: false, board: false, activity: true, activityAt: 0,
   xp: 0, berries: 0, streak: 0, bestStreak: 0, streakDay: 0, freezes: 1,
   words: {}, lessons: {}, days: {}, owned: [], outfit: {}, badges: {}, best: {}, updatedAt: 0,
 })
@@ -106,6 +106,8 @@ export function merge(a: GameState, b: GameState): GameState {
   const streaky = a.streakDay === b.streakDay ? (a.streak >= b.streak ? a : b) : a.streakDay > b.streakDay ? a : b
   return {
     ...out,
+    // The newest progress must not switch sharing back on: only a later choice may.
+    ...(a.activityAt === b.activityAt ? { activity: a.activity && b.activity } : { activity: (a.activityAt > b.activityAt ? a : b).activity, activityAt: Math.max(a.activityAt, b.activityAt) }),
     started: a.started || b.started, xp: Math.max(a.xp, b.xp), bestStreak: Math.max(a.bestStreak, b.bestStreak),
     streak: streaky.streak, streakDay: streaky.streakDay, freezes: streaky.freezes,
     owned: [...new Set([...a.owned, ...b.owned])], badges: { ...newer.badges, ...older.badges },

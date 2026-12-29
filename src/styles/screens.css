@@ -335,3 +335,8 @@
 .tabs svg { flex: none; }
 @media (max-height: 480px) and (min-width: 600px) { .logo .hog { width: 44px; height: 44px; } .logo { left: 20px; top: 6px; } .stage .card .card-pic { grid-row: auto; font-size: 3rem; } }
 @media (min-width: 1100px) { .tabs a { gap: 10px; } .tabs small { font-size: 0.74rem; } }
+.notice { display: flex; align-items: center; gap: 12px; max-width: 1080px; margin: 14px auto; padding: 10px 14px; border-radius: 20px; background: #fff3d1; border: 2px solid var(--chanterelle); width: calc(100% - 32px); }
+.notice p { flex: 1; overflow-wrap: anywhere; }
+.plain-list { display: grid; gap: 10px; }
+/* beside the berries and level, not under them */
+@media (min-width: 760px) { .notice { width: calc(100% - 300px); margin: 10px 0 12px 20px; } .notice + .page { padding-top: 20px; } }

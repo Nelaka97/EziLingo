@@ -1,28 +1,107 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Each learner can read and write only their own progress.
+    function me(uid) { return request.auth != null && request.auth.uid == uid; }
+    // Signed in with Google. Guests only have a random id.
+    function learner() { return request.auth != null && 'google.com' in request.auth.token.firebase.identities; }
+    // The owner: there is a document in "admins" whose id is this person's Google email address. Only the Firebase console can add one.
+    function admin() {
+      return learner() && request.auth.token.get('email_verified', false) == true
+        && exists(/databases/$(database)/documents/admins/$(request.auth.token.email));
+    }
+    function open(uid) { return !exists(/databases/$(database)/documents/blocked/$(uid)); }
+    function count(n, most) { return n is int && n >= 0 && n <= most; }
+    function text(t, most) { return t is string && t.size() <= most; }
+
+    // Each learner's saved progress. The owner can look at it and delete it, but not change it.
     match /users/{uid} {
-      allow read, delete: if request.auth != null && request.auth.uid == uid;
-      allow create, update: if request.auth != null && request.auth.uid == uid
+      allow read, delete: if me(uid) || admin();
+      allow create, update: if me(uid) && learner() && open(uid)
         && request.resource.data.keys().hasOnly(['data', 'savedAt'])
         && request.resource.data.data is string && request.resource.data.data.size() < 400000
         && request.resource.data.savedAt is number;
     }
     // The weekly board: signed-in learners see it, and everyone writes only their own row.
     match /weeks/{week}/players/{uid} {
-      allow read: if request.auth != null;
-      allow delete: if request.auth != null && request.auth.uid == uid;
-      allow create, update: if request.auth != null && request.auth.uid == uid
+      allow read: if learner();
+      allow delete: if me(uid) || admin();
+      allow create, update: if me(uid) && learner() && open(uid)
         && week.matches('^20[0-9]{2}-[0-9]{2}-[0-9]{2}$')
         && request.resource.data.keys().hasOnly(['name', 'xp', 'streak', 'hat', 'neck', 'face'])
         && request.resource.data.keys().hasAll(['name', 'xp', 'streak', 'hat', 'neck', 'face'])
-        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 24
-        && request.resource.data.xp is int && request.resource.data.xp >= 0 && request.resource.data.xp < 100000
-        && request.resource.data.streak is int && request.resource.data.streak >= 0 && request.resource.data.streak < 10000
-        && request.resource.data.hat is string && request.resource.data.hat.size() < 20
-        && request.resource.data.neck is string && request.resource.data.neck.size() < 20
-        && request.resource.data.face is string && request.resource.data.face.size() < 20;
+        && text(request.resource.data.name, 24) && request.resource.data.name.size() > 0
+        && count(request.resource.data.xp, 99999) && count(request.resource.data.streak, 9999)
+        && text(request.resource.data.hat, 19) && text(request.resource.data.neck, 19) && text(request.resource.data.face, 19);
+    }
+
+    function device(d) {
+      return d is map && d.keys().hasOnly(['type', 'os', 'browser', 'screen', 'lang', 'zone', 'installed'])
+        && d.type in ['phone', 'tablet', 'computer'] && text(d.os, 20) && text(d.browser, 30) && text(d.screen, 20)
+        && text(d.lang, 20) && text(d.zone, 60) && d.installed is bool;
+    }
+    // One row per learner for the owner's panel. People write their own, with the name and email Google confirmed.
+    match /people/{uid} {
+      function row() { return request.resource.data; }
+      function rowOk() {
+        return row().keys().hasOnly(['kind', 'name', 'email', 'first', 'joined', 'seen', 'at', 'visits', 'secs', 'activity', 'device', 'progress'])
+          && row().kind == (learner() ? 'google' : 'guest')
+          && row().email == (learner() ? request.auth.token.get('email', '') : '')
+          && text(row().name, learner() ? 80 : 0)
+          && row().seen == request.time && text(row().at, 60) && row().activity is bool
+          && (!('device' in row()) || device(row().device))
+          && row().progress is map && row().progress.size() <= 20;
+      }
+      allow read: if me(uid) || admin();
+      allow delete: if me(uid) || admin();
+      allow create: if me(uid) && open(uid) && rowOk() && row().first == request.time
+        && row().get('joined', request.time) == request.time && count(row().visits, 1) && count(row().secs, 86400);
+      allow update: if me(uid) && open(uid) && rowOk() && row().first == resource.data.first
+        && row().get('joined', request.time) == resource.data.get('joined', request.time)
+        && row().visits is int && row().visits - resource.data.visits >= 0 && row().visits - resource.data.visits <= 1
+        && row().secs is int && row().secs >= resource.data.secs && row().secs - resource.data.secs <= 86400;
+    }
+    // One row per visit. It can grow, but what was written stays written.
+    match /visits/{id} {
+      function row() { return request.resource.data; }
+      function visitOk() {
+        return row().keys().hasOnly(['uid', 'start', 'last', 'secs', 'events', 'answers', 'right', 'missed', 'device', 'more'])
+          && row().uid == request.auth.uid && row().last == request.time && count(row().secs, 86400)
+          && row().events is list && row().events.size() <= 300
+          && count(row().answers, 100000) && count(row().right, row().answers)
+          && row().missed is map && row().missed.size() <= 150 && device(row().device) && row().more is bool;
+      }
+      allow read, delete: if request.auth != null && (resource.data.uid == request.auth.uid || admin());
+      allow create: if request.auth != null && open(request.auth.uid) && visitOk() && row().start == request.time;
+      allow update: if request.auth != null && resource.data.uid == request.auth.uid && open(request.auth.uid) && visitOk()
+        && row().start == resource.data.start && row().device == resource.data.device && row().more == resource.data.more
+        && row().secs >= resource.data.secs && row().events.size() >= resource.data.events.size();
+    }
+
+    // The owner's own things.
+    match /admins/{email} {
+      allow get: if admin() || (learner() && request.auth.token.get('email', '') == email);
+      allow list: if admin();
+      allow write: if false;
+    }
+    match /blocked/{uid} {
+      allow get: if me(uid) || admin();
+      allow list, delete: if admin();
+      allow create, update: if admin() && request.resource.data.keys().hasOnly(['at', 'by'])
+        && request.resource.data.at == request.time && request.resource.data.by == request.auth.token.email;
+    }
+    // The message shown to everyone in the game. Anyone can read it, only the owner writes it.
+    match /config/notice {
+      allow get: if true;
+      allow delete: if admin();
+      allow create, update: if admin() && request.resource.data.keys().hasOnly(['id', 'text', 'at'])
+        && text(request.resource.data.id, 40) && text(request.resource.data.text, 400) && request.resource.data.at == request.time;
+    }
+    // What was done in the panel. Nobody can change or remove a line.
+    match /adminlog/{id} {
+      allow read: if admin();
+      allow create: if admin() && request.resource.data.keys().hasOnly(['at', 'by', 'what', 'who'])
+        && request.resource.data.at == request.time && request.resource.data.by == request.auth.token.email
+        && text(request.resource.data.what, 60) && text(request.resource.data.who, 200);
     }
   }
 }

@@ -8,22 +8,13 @@ import { currentUnit } from '../lib/progress'
 import { earn, recordScore, snapshot, useGame } from '../lib/store'
 import { sfx } from '../lib/sfx'
 import { pick, plural, sample, shuffle } from '../lib/util'
+import { games } from '../lib/games'
 import { leave } from '../lib/router'
 import { Berry, Btn, Confetti, CountUp, Icon, Picture, Speak } from '../ui/bits'
 import { Hedgehog } from '../ui/Hedgehog'
 import { lookVars, Scene } from '../ui/Scene'
 import { pool } from './Lessons'
 
-export const games = [
-  { id: 'rain', lv: 'Ogu lietus', en: 'Berry rain', about: 'Catch the right word before it lands', emoji: '🫐', c: 9 },
-  { id: 'memory', lv: 'Atmiņa', en: 'Memory', about: 'Find the pairs', emoji: '🃏', c: 4 },
-  { id: 'sprint', lv: 'Minūte', en: 'One minute', about: 'True or not? As many as you can', emoji: '⚡', c: 11 },
-  { id: 'gender', lv: 'Viņš vai viņa?', en: 'He or she?', about: 'Sort masculine and feminine words', emoji: '🧺', c: 2 },
-  { id: 'numbers', lv: 'Skaitļi', en: 'Numbers', about: 'Hear a number, tap it in', emoji: '🔢', c: 7 },
-  { id: 'clock', lv: 'Pulkstenis', en: 'The clock', about: 'What time is it?', emoji: '🕰️', c: 6 },
-  { id: 'listen', lv: 'Klausies!', en: 'Listen!', about: 'Pick the word you hear', emoji: '🎧', c: 3 },
-  { id: 'sentences', lv: 'Teikumi', en: 'Sentences', about: 'Put the words in order', emoji: '🧩', c: 10 },
-]
 export function Play() {
   const best = useGame((s) => s.best)
   return (

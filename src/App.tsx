@@ -3,8 +3,9 @@ import { levelOf, liveStreak } from './lib/progress'
 import { clearToast, useGame } from './lib/store'
 import { usePath } from './lib/router'
 import { setMusic, sfx, unlockAudio } from './lib/sfx'
+import { track } from './lib/track'
 import { dialogues, grammar, topicById } from './lib/data'
-import { startCloud } from './cloud/status'
+import { startCloud, useCloud } from './cloud/status'
 import { Berry, Flame, Icon } from './ui/bits'
 import { Hedgehog } from './ui/Hedgehog'
 import { Sign } from './ui/Sign'
@@ -44,6 +45,7 @@ export function App() {
   const [, a = '', b] = path.split('/')
   useEffect(() => { startCloud(); const f = () => { unlockAudio(); setMusic(useGame.getState().music) }; addEventListener('pointerdown', f, { once: true }); return () => removeEventListener('pointerdown', f) }, [])
   useEffect(() => { scrollTo(0, 0) }, [path])
+  useEffect(() => { if (s.started) track('page', path.slice(0, 60)) }, [path, s.started])
   if (!s.started) return <Welcome />
   const full = lesson(a, b)
   const body = full ?? page(a, b)
@@ -57,12 +59,19 @@ export function App() {
             <a href="#/me" className="hud-stats" aria-label={`${liveStreak(s)} day streak, ${s.berries} berries, level ${levelOf(s.xp)}`}><span className={liveStreak(s) ? '' : 'dim'}><Flame lit={liveStreak(s) > 0} />{liveStreak(s)}</span><span key={s.berries} className="pop"><Berry />{s.berries}</span><span className="lvl">Level {levelOf(s.xp)}</span></a>
           </header>
           <nav className="tabs" aria-label="Main">{tabs.map(([to, icon, en, lv]) => <a key={to} href={`#${to}`} aria-current={active === to ? 'page' : undefined} onClick={() => sfx.tap()}><Icon name={icon} size={26} /><span>{en}</span><small lang="lv">{lv}</small></a>)}</nav>
-          <div className="content" key={path}>{body}</div>
+          <div className="content" key={path}><Notice />{body}</div>
         </div>
       )}
       <Toast />
     </>
   )
+}
+/** A message from the owner, written in the panel. */
+function Notice() {
+  const n = useCloud((c) => c.notice)
+  const [hidden, setHidden] = useState(() => { try { return localStorage.getItem('ezilingo-notice') ?? '' } catch { return '' } })
+  if (!n || hidden === n.id) return null
+  return <aside className="notice" aria-label="Message"><Hedgehog size={52} /><p>{n.text}</p><button type="button" className="round" aria-label="Close the message" onClick={() => { sfx.tap(); setHidden(n.id); try { localStorage.setItem('ezilingo-notice', n.id) } catch { /* shown again next time */ } }}><Icon name="close" size={20} /></button></aside>
 }
 function Toast() {
   const t = useGame((s) => s.toast[0])

@@ -4,6 +4,8 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
   base: './',
+  // Two pages: the game, and the owner's panel under /admin/.
+  build: { rolldownOptions: { input: { main: 'index.html', admin: 'admin/index.html' } } },
   plugins: [
     react(),
     VitePWA({
@@ -16,10 +18,13 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,woff2}'],
-        globIgnores: ['**/cloud-*.js'],
+        globIgnores: ['**/cloud-*.js', '**/tslib*.js', 'admin/**', '**/admin-*', '**/live-*.js', '**/demo-*.js'],
+        navigateFallbackDenylist: [/\/admin/],
         // Recordings are kept after they are first used, so finished lessons also work offline.
         runtimeCaching: [{ urlPattern: ({ url }) => /\/audio\/.+\.bin$/.test(url.pathname), handler: 'StaleWhileRevalidate', options: { cacheName: 'audio', cacheableResponse: { statuses: [200] } } }],
       },
     }),
+    // The panel always needs the network, so it is not part of the installable game.
+    { name: 'plain-admin', enforce: 'post', generateBundle: { order: 'post', handler(_, files) { const f = files['admin/index.html']; if (f?.type === 'asset') f.source = String(f.source).replace(/<link rel="manifest"[^>]*>|<script id="vite-plugin-pwa[^>]*><\/script>/g, '') } } },
   ],
 })
