@@ -126,6 +126,7 @@ export function Talk({ unit }: { unit: number }) {
   const [at, setAt] = useState(-1)
   const [tried, setTried] = useState<string[]>([])
   const [misses, setMisses] = useState(0)
+  const [english, setEnglish] = useState(false)
   const line = d.lines[at]
   const options = useMemo(() => (line?.by === 'me' ? shuffle([{ lv: line.lv, en: line.en }, ...line.wrong!]) : []), [line])
   const over = at >= d.lines.length
@@ -160,7 +161,7 @@ export function Talk({ unit }: { unit: number }) {
           <div className="chat" aria-live="polite">{d.lines.slice(0, over ? undefined : line.by === 'them' ? at + 1 : at).map((l, i) => (
             <div key={i} className={`bubble ${l.by}`}>{l.by === 'them' && <strong>{d.who}</strong>}<p><b lang="lv">{l.lv}</b> <Speak pack={d.id} text={l.lv} /></p><p>{l.en}</p></div>
           ))}</div>
-          {!over && line.by === 'me' && <div className="replies"><p className="ask">What do you say?</p>{options.map((o) => <button key={o.lv} type="button" disabled={tried.includes(o.lv)} className={`option reply ${tried.includes(o.lv) ? 'is-wrong' : ''}`} onClick={() => pick(o)}><span lang="lv">{o.lv}</span>{tried.includes(o.lv) && <small>{o.en}</small>}</button>)}</div>}
+          {!over && line.by === 'me' && <div className="replies"><p className="ask">What do you say? <button type="button" className="link" aria-pressed={english} onClick={() => setEnglish(!english)}>{english ? 'Hide English' : 'Show English'}</button></p>{options.map((o) => <button key={o.lv} type="button" disabled={tried.includes(o.lv)} className={`option reply ${tried.includes(o.lv) ? 'is-wrong' : ''}`} onClick={() => pick(o)}><span lang="lv">{o.lv}</span>{(english || tried.includes(o.lv)) && <small>{o.en}</small>}</button>)}</div>}
           {over && <div className="talk-end"><Stars n={stars} big /><p className="lead">{misses ? `You finished the conversation with ${plural(misses, 'miss', 'misses')}.` : `A perfect conversation: ${total} of ${total} right first time.`}</p><div className="row"><Btn kind="plain" onClick={() => { setAt(0); setMisses(0) }}>Say it again</Btn><Btn big onClick={back}>Continue</Btn></div></div>}
         </div>
       )}

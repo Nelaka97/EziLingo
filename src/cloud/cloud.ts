@@ -1,5 +1,5 @@
 import { initializeApp } from 'firebase/app'
-import { browserLocalPersistence, connectAuthEmulator, deleteUser, getAuth, GoogleAuthProvider, onAuthStateChanged, reauthenticateWithPopup, setPersistence, signInWithPopup, signOut, type User } from 'firebase/auth'
+import { browserLocalPersistence, connectAuthEmulator, deleteUser, getAuth, GoogleAuthProvider, onAuthStateChanged, reauthenticateWithCredential, reauthenticateWithPopup, setPersistence, signInWithCredential, signInWithPopup, signOut, type User } from 'firebase/auth'
 import { collection, connectFirestoreEmulator, deleteDoc, doc, getDocs, getFirestore, limit, orderBy, query, runTransaction, setDoc } from 'firebase/firestore/lite'
 import type { GameState } from '../lib/types'
 import { liveStreak, merge, parseState } from '../lib/progress'
@@ -11,7 +11,8 @@ import { setCloud } from './status'
 const app = initializeApp(firebaseConfig)
 const auth = getAuth(app)
 const db = getFirestore(app)
-if (import.meta.env.VITE_FIREBASE_EMULATOR) {
+const testing = !!import.meta.env.VITE_FIREBASE_EMULATOR
+if (testing) {
   connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true })
   connectFirestoreEmulator(db, '127.0.0.1', 8080)
 }
@@ -74,8 +75,10 @@ useGame.subscribe((s) => {
 addEventListener('online', () => { if (ready) void sync() })
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && ready && snapshot().updatedAt !== sent) { clearTimeout(pending); void sync() } })
 
+/** The Google window. With the local emulator, a made-up person signs in without it. */
+const pretend = () => GoogleAuthProvider.credential(localStorage.getItem('test-person') ?? '{"sub":"1","email":"test@example.com","email_verified":true,"name":"Test"}')
 export async function signIn() {
-  try { await signInWithPopup(auth, new GoogleAuthProvider()) } catch (e) {
+  try { await (testing ? signInWithCredential(auth, pretend()) : signInWithPopup(auth, new GoogleAuthProvider())) } catch (e) {
     const code = (e as { code?: string }).code ?? ''
     if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') return
     throw new Error(code === 'auth/popup-blocked' ? 'Your browser blocked the Google window. Allow pop-ups for this page and try again.' : code === 'auth/unauthorized-domain' ? 'This web address is not on the allowed list in Firebase yet.' : 'Google sign-in did not work. Check your connection and try again.', { cause: e })
@@ -84,7 +87,7 @@ export async function signIn() {
 export async function leaveAccount() { clearTimeout(pending); if (snapshot().updatedAt !== sent) await sync(); ready = false; await signOut(auth) }
 export async function deleteAccount() {
   if (!user) return
-  await reauthenticateWithPopup(user, new GoogleAuthProvider())
+  await (testing ? reauthenticateWithCredential(user, pretend()) : reauthenticateWithPopup(user, new GoogleAuthProvider()))
   const u = user
   ready = false
   clearTimeout(pending)

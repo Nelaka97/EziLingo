@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { levelOf, liveStreak } from './lib/progress'
 import { clearToast, useGame } from './lib/store'
 import { usePath } from './lib/router'
@@ -67,7 +67,15 @@ export function App() {
 function Toast() {
   const t = useGame((s) => s.toast[0])
   const goal = useGame((s) => s.goalReached)
-  useEffect(() => { if (!t || goal) return; sfx.goal(); const id = setTimeout(clearToast, 5200); return () => clearTimeout(id) }, [t, goal])
-  if (!t || goal) return null
+  const [show, setShow] = useState(false)
+  // A new sign waits until the current question is over.
+  useEffect(() => {
+    setShow(false)
+    if (!t || goal) return
+    let hide = 0
+    const id = setInterval(() => { if (document.querySelector('.stage, .sprint, .rain, .memory')) return; clearInterval(id); setShow(true); sfx.goal(); hide = window.setTimeout(clearToast, 5200) }, 500)
+    return () => { clearInterval(id); clearTimeout(hide) }
+  }, [t, goal])
+  if (!t || goal || !show) return null
   return <button type="button" className="toast" onClick={clearToast} role="status"><Sign id={t.sign} size={52} /><span><b lang="lv">{t.lv}</b><span>New sign: {t.en}</span><small>{t.how}. +15 berries</small></span></button>
 }

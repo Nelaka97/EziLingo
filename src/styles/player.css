@@ -185,3 +185,13 @@ kbd { display: none; flex: none; width: 30px; height: 30px; place-items: center;
   .sprint { max-width: 760px; } .card-pic { font-size: 3rem; } .mem { height: 24vh; } .memory { grid-template-columns: repeat(6, 1fr); }
   .drop { min-height: 58px; }
 }
+
+/* On tall tablets and desktops a question sits in the middle, not under the ceiling. */
+@media (min-width: 600px) and (min-height: 700px) {
+  .stage > .ask:first-child { margin-top: auto; }
+  .stage > .options:last-child, .stage > .match-grid:last-child { margin-bottom: auto; }
+  .stage > .typing { flex: 1.4; }
+  .stage > .gcard { margin-top: auto; }
+}
+.ask .link { font: 600 0.95rem/1 var(--body); margin-left: 8px; color: var(--deep); }
+@media (min-width: 900px) { .rain { max-width: none; } .drop { max-width: 230px; min-height: 104px; font-size: 1.5rem; padding-top: 22px; } .rain-target .hog { width: 150px; height: 150px; } .rain-target p { font-size: 1.7rem; } .rain { --fall: calc(100dvh - 240px); } }

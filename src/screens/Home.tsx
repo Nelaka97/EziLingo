@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { grammar, place, places, topicById, words } from '../lib/data'
 import { currentUnit, dueWords, learnedCount, nextWords, remainingToday, stopsOf, today, unitProgress } from '../lib/progress'
-import { update, useGame } from '../lib/store'
+import { setGoal, useGame } from '../lib/store'
 import { dayKey, dayNumber, mondayOf } from '../lib/time'
 import { plural } from '../lib/util'
 import { Btn, Dialog, Icon, LinkBtn, Picture } from '../ui/bits'
@@ -108,7 +108,7 @@ export function Home() {
           return <li key={t.unit}><a href={`#/town/${t.unit}`} className={`town ${t.unit === unit ? 'town-now' : ''}`} style={lookVars(t.unit)}><Scene unit={t.unit} /><span className="town-text"><b>{t.unit}. {t.name}</b><span>{t.en}</span></span><span className="town-share">{u.stamp ? <Icon name="star" size={18} /> : null}{Math.round(u.share * 100)}%</span></a></li>
         })}</ol>
       </section>
-      {picking && <Dialog title="Words per day" onClose={() => setPicking(false)}><GoalPicker value={s.goal} onChange={(goal) => update(() => ({ goal }))} /></Dialog>}
+      {picking && <Dialog title="Words per day" onClose={() => setPicking(false)}><GoalPicker value={s.goal} onChange={setGoal} /></Dialog>}
     </main>
   )
 }

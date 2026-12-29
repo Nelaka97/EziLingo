@@ -4,7 +4,7 @@ import { say } from '../lib/audio'
 import { sfx, unlockAudio } from '../lib/sfx'
 import { update } from '../lib/store'
 import { cloudReady } from '../cloud/config'
-import { cloud } from '../cloud/status'
+import { cloud, useCloud } from '../cloud/status'
 import { Btn } from '../ui/bits'
 import { Hedgehog } from '../ui/Hedgehog'
 import { lookVars, Scene } from '../ui/Scene'
@@ -18,6 +18,7 @@ export function Welcome() {
   const [goal, setGoal] = useState(10)
   const [startUnit, setStart] = useState(1)
   const [error, setError] = useState('')
+  const signedIn = useCloud((c) => !!c.user)
   const next = () => { unlockAudio(); setStep(step + 1) }
   const finish = () => { update(() => ({ started: true, name: name.trim(), goal, startUnit })); sfx.win(); location.hash = '/' }
   return (
@@ -31,7 +32,7 @@ export function Welcome() {
             <p className="lead">I collect Latvian words on my spines. Let’s gather {words.length} of them together on a trip around Latvia.</p>
             <label className="field"><b>What is your name?</b><input value={name} maxLength={24} autoComplete="given-name" placeholder="Your first name" onChange={(e) => setName(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter') next() }} /></label>
             <Btn big onClick={() => { next(); void say('w-greet', 'laipni lūdzam') }}>Start</Btn>
-            {cloudReady && <div className="have-account"><p>Already playing on another device?</p><GoogleButton onClick={() => { setError(''); cloud().then((m) => m.signIn()).catch((e: Error) => setError(e.message)) }} />{error && <p className="error" role="alert">{error}</p>}</div>}
+            {cloudReady && !signedIn && <div className="have-account"><p>Already playing on another device?</p><GoogleButton onClick={() => { setError(''); cloud().then((m) => m.signIn()).catch((e: Error) => setError(e.message)) }} />{error && <p className="error" role="alert">{error}</p>}</div>}
           </>}
           {step === 1 && <><h1>How many new words a day? <small>You can change this whenever you like.</small></h1><GoalPicker value={goal} onChange={setGoal} /><Btn big onClick={next}>Choose {goal} a day</Btn></>}
           {step === 2 && <><h1>Where shall we begin? <small>Every town stays open, so you can always go back.</small></h1>

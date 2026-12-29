@@ -3,7 +3,7 @@ import { badges } from '../lib/badges'
 import { places, words } from '../lib/data'
 import { knownCount, learnedCount, levelOf, liveStreak, merge, parseState, rankOf, ranks, xpFor } from '../lib/progress'
 import { shop, type ShopItem } from '../lib/shop'
-import { buy, replaceState, resetState, snapshot, storageWorks, update, useGame, wear } from '../lib/store'
+import { buy, replaceState, resetState, setGoal, snapshot, storageWorks, update, useGame, wear } from '../lib/store'
 import { setMusic, sfx, unlockAudio } from '../lib/sfx'
 import { plural } from '../lib/util'
 import { cloudReady } from '../cloud/config'
@@ -114,7 +114,7 @@ function Settings() {
     <section className="settings">
       <h2><span lang="lv">Iestatījumi</span> <small>Settings</small></h2>
       <div className="set-grid">
-        <div><h3>Words per day</h3><GoalPicker value={s.goal} onChange={(goal) => update(() => ({ goal }))} /></div>
+        <div><h3>Words per day</h3><GoalPicker value={s.goal} onChange={setGoal} /></div>
         <div><label className="field"><b>Your name</b><input value={s.name} maxLength={24} autoComplete="given-name" onChange={(e) => { const name = e.target.value; update(() => ({ name })) }} /></label>
           <label className="field"><b>Start new words from</b><select value={s.startUnit} onChange={(e) => { const startUnit = Number(e.target.value); update(() => ({ startUnit })) }}>{places.map((p) => <option key={p.unit} value={p.unit}>{p.unit}. {p.name}: {p.en}</option>)}</select></label></div>
         <div>{toggle('sound', 'Game sounds', 'Kokle strings and small effects')}{toggle('music', 'Background music', 'A quiet kokle that plays by itself')}{toggle('autoplay', 'Say words aloud', 'Play each new word without a tap')}{toggle('slow', 'Slow speech', 'Say everything more slowly')}</div>

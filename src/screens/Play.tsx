@@ -252,7 +252,7 @@ function ClockGame({ end }: { end: (n: number, line: string) => void }) {
   const next = () => { setPicked(undefined); if (at + 1 >= rounds.length) end(right.current * 6, `${right.current} of ${rounds.length} right.`); else setAt(at + 1) }
   return (
     <div className="sprint">
-      <p className="ask">{at + 1} of {rounds.length}. <span lang="lv">Cik ir pulkstenis?</span></p>
+      <p className="ask">{at + 1} of {rounds.length}. <span lang="lv">Cik ir pulkstenis?</span> <small>What time is it?</small></p>
       <Face h={t.h} m={t.m} />
       <p className="clock-digits">{t.h}:{String(t.m).padStart(2, '0')}</p>
       <div className="options options-one">{options.map((o) => <button key={o} type="button" lang="lv" disabled={!!picked} className={`option ${picked && o === good ? 'is-right' : ''} ${picked === o && o !== good ? 'is-wrong' : ''}`} onClick={() => choose(o)}><span>{o}</span></button>)}</div>

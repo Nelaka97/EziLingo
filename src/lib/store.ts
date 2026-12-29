@@ -94,3 +94,9 @@ export function buy(id: string) {
   })
 }
 export function wear(slot: keyof Outfit, id?: string) { update((s) => ({ outfit: { ...s.outfit, [slot]: id } })) }
+
+/** Changing the daily amount. If today's words already reach the new amount, the day counts. */
+export function setGoal(goal: number) {
+  const day = dayNumber()
+  update((s) => ({ goal, ...((s.days[dayKey(day)]?.new ?? 0) >= goal && s.streakDay < day ? { ...extendStreak(s, day), berries: s.berries + 20 } : {}) }))
+}
